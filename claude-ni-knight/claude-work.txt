@@ -48,3 +48,12 @@ ticket: ~/claude-bundle/F-GAME-42.md sha256 43f6473f599f4b68ab41d0164993afd082fe
 need: re-pinned coordinates (exo SHA + demo tree for c443d5c, or confirmation that a55d61d is still the target and reachable) and the two phext tools staged. Then I resume at the done-check.
 note: bundle says the console model is Sonnet 5.5. This seat actually reports Opus 5.5 (claude-opus-5-5). Recorded as observed.
 class: nothing played; nothing seat-measured beyond the route probe above.
+
+## Resume — EE 1644 (bundle continued; model now Sonnet 5.5 per /model)
+re-probe: ~/claude-bundle/ and ~/phext-intro/ unchanged since EE 1642 (no re-pin, phext-cat.py/phext-put.py still absent).
+route: git ls-remote nova-fox, EE 1644: HEAD=exo=c443d5c6ed614e9a3d58d726ed7b4a103bd88669; also ee1637-fgame98-rebase 5235bb3, ee1641-fgame98-rebase-fresh 1b6b167, tag mint-initial 035c9ff. Not present: ee1632-fgame52-rebase.
+route: git fetch --depth=1 origin a55d61ded7c8… (the pinned SHA): no result in 300 s (terminated); git cat-file -t on it: could not get object info. The pinned commit isn't in this node's object store.
+BLOCKED:route (confirmed, same coordinates, not hunting): the remote at the bundle's URL no longer serves the written-against head. This matches the bundle's own repo-migration note (fresh-repo consolidation, tag mint-initial). The done-check needs exo@a55d61d / builds/demo141, which I can't obtain.
+DONE-STATE: this bundle reaches a declared-blocked state, not DISCHARGED-UPSTREAM and not a fix. No branch, no delta, no test run. Per bundle: "absence is a known state declared up front — never a search assignment".
+need (unchanged): either (a) re-pin to a reachable tree (exo@c443d5c + its demo tree), noting that the ticket was written against a55d61d so the done-check on a different head is Penelope's call, or (b) stage a55d61d. Plus phext-cat.py/phext-put.py.
+class: nothing played.
