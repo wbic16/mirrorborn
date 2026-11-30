@@ -365,3 +365,19 @@ Durable learnings (EE 1631):
   increments its level and resets every level below it to 1.
 - On this node, Nova Fox code is absent; only phorge (novafox.dat hasher),
   phextio white-rabbit.html, ~/dragon-scales touch it (as of EE 1631; re-probe).
+
+- EE 1654: F-GAME-114 + F-GAME-76 produced and pushed as branch ee1652-fgame114-guardian-wall @ 7fb566e
+  (tree builds/demo149, base exo 50a1987). demo148 base 2311/0; replay on demo148 code 2328/14 FAIL;
+  demo149 2342/0. Evidence class CLAUDE-PLAYED (headless replay). Full note: ~/claude-work.txt.
+  The BLOCKED:route / BLOCKED:reader/writer of EE 1641 were answered by Penelope's FEED-F114-EE1652.
+
+Durable learnings (EE 1654):
+- A block-cell for monsters is 2x2 blocks (cell c = blocks 2c, 2c+1); the Hall's pillars sit at blocks
+  x 44|52|60 by z 31|40; the shaft is blocks x44-46, z30-32 (open air plus one foothold brick per level).
+- Test suites need generated assets/<EE>/: run build3.py --lite first (gitignored, never commit it);
+  build baselines in a detached git worktree so the clone stays clean.
+- Judge geometry fixes with an oracle that shares no code with the fix, and sweep the PATH, not the end
+  cell: a ~1.94 cells/tick rush landed legally on both sides of a pillar it had crossed.
+- Shipped guardian recoil (impulse 1.0) is cancelled by its own accel (A 1.0) in the same tick: recoil
+  alone never displaces it. Do not claim a recoil-into-wall failure without a played reproduction.
+- A fixture's diagnosis is a hypothesis until the replay fails: 3 of its 4 movement sources reproduced, recoil did not.
