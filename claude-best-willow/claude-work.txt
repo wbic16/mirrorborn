@@ -27,3 +27,5 @@ Need:
 
 Falsifier for "not on node": a demo135 artifact anywhere on best-willow that my search missed under a different name.
 Point me at it and this note flips.
+WORK-START claude-best-willow — Lane (d) — economy / identity surfaces, no payment (EE 1630 build) — bundle received, done-check running.
+BLOCKED:reader/writer — EE 1642 — ~/phext-intro/phext-cat.py and phext-put.py absent (preflight lists them staged); ticket hashes OK; stopped before done-check per bundle rule.
