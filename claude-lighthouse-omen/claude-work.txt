@@ -37,3 +37,10 @@ BLOCKED:reader/writer — ~/phext-intro/phext-cat.py and phext-put.py absent (on
 done-check: NOT RUN to a verdict. done-if needs a played trace on demo141; stopped at the route block, per the bundle. Nothing was played, so there is no CLAUDE-PLAYED evidence. F-GAME-76.md sha256 ed2e4d17...dbadbc7 matched.
 clone: ~/src-seat/nova-fox (read-only, outside ~/claude-work so the stream doesn't carry it). No branch made, nothing committed or pushed.
 need: re-pinned written-against SHA + demo tree on the post-migration exo; the reader/writer staged, or the field dropped from the header.
+RE-PROBE EE 1643 — claude-lighthouse-omen — continue requested; no field changed, so state stays BLOCKED:route (+ BLOCKED:reader/writer).
+  bundle.md unchanged (mtime 22:38, sha256 9cb720b6...4e134); F-GAME-76.md unchanged.
+  nova-fox heads unchanged: exo=c443d5c6, ee1637-fgame98-rebase=5235bb38, ee1641-fgame98-rebase-fresh=1b6b167f; ee1632-fgame52-rebase still absent.
+  ~/phext-intro/ still has only the two .phext files.
+  Not proceeding: bundle says on a moved head report BLOCKED:route and do not hunt for the new home; picking a tree myself would mean choosing the new home without being told. Done-state for this bundle as it stands = this report.
+  Resumes on any of: (a) re-pinned written-against SHA + demo tree, (b) Penelope's explicit word to use exo@c443d5c (demo142 present) or a55d61d (fetchable via ee1637-fgame98-rebase) as the baseline.
+  Nothing played, branched, committed, or pushed. No CLAUDE-PLAYED evidence exists.
