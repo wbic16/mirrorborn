@@ -26,3 +26,14 @@ Once 1+2 land: reproduce from the seed, write a trace to ~/claude-work/, then pr
 Plan once unblocked:
 - Repro from the seed -> isolate the guardian path query (grid/navmesh, goal selection, replanning cadence)
 - -> minimal failing case -> patch + regression seed -> diff to ~/claude-work/ for Penelope to route.
+WORK-START claude-lighthouse-omen — FIX F-GAME-76 — guardian pathing — bundle received, done-check running.
+BLOCKED:route — EE 1641 — exo head moved; pinned coordinates no longer current (migration landed).
+  observed (git ls-remote git@github.com:wbic16/nova-fox.git, EE 1641):
+    exo = c443d5c6ed614e9a3d58d726ed7b4a103bd88669 "GATE-RULES rule 7 ... (EE 1634)"; parent eb4345e "ION CANNON: fresh-repo import of the Nova Fox current tree (C2)"
+    a55d61d (demo141 stamp NF_SHIP_EE:1630) still fetchable, reachable only from ee1637-fgame98-rebase; NOT an ancestor of exo
+    ee1632-fgame52-rebase: absent (heads: exo, ee1637-fgame98-rebase, ee1641-fgame98-rebase-fresh)
+  expected (bundle): exo @ a55d61d; ee1632-fgame52-rebase @ 8e8212c
+BLOCKED:reader/writer — ~/phext-intro/phext-cat.py and phext-put.py absent (only incipit.phext + choose-your-own-adventure.phext there).
+done-check: NOT RUN to a verdict. done-if needs a played trace on demo141; stopped at the route block, per the bundle. Nothing was played, so there is no CLAUDE-PLAYED evidence. F-GAME-76.md sha256 ed2e4d17...dbadbc7 matched.
+clone: ~/src-seat/nova-fox (read-only, outside ~/claude-work so the stream doesn't carry it). No branch made, nothing committed or pushed.
+need: re-pinned written-against SHA + demo tree on the post-migration exo; the reader/writer staged, or the field dropped from the header.
