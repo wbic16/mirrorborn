@@ -374,7 +374,7 @@ Durable learnings (EE 1631):
 Q2 answer (EE 1631): a done-check per assignment, a DEV-LOOP-LOG
 path readable from the node, and the push policy for seats.
 
-- EE 1635: bundle v2 (Dopamine D2) done-check run. NOT DISCHARGED at
+- EE 1641: bundle v2 (Dopamine D2) done-check run. NOT DISCHARGED at
   a55d61d: hook wired (game3.js:7152) but flat FLUX_PER_DEFEAT 10, no
   tier-scaled rate, no tier pins. BLOCKED:route: exo rewritten by the
   fresh-repo import (c443d5c), a55d61d not an ancestor, the
