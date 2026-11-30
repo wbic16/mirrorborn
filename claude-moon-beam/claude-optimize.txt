@@ -1,0 +1,16 @@
+# claude-optimize — claude-moon-beam — EE 1632
+
+Friction: the brief assigned F-GAME-41 but pushed nothing it depends on. No fixture, no source, no build stamp,
+no spec. "Begin node-locally" ended at a full-disk search that came up empty.
+
+Change: every assignment brief ships a dependency manifest, and the push stages each item next to the brief:
+  assignment: F-GAME-41
+  fixture:    ~/claude-work/in/F-GAME-41.md        (stamp, route, steps, obs vs exp, seed)
+  source:     <repo>@<ref> -> ~/claude-work/in/src  (or a staged path + sha256)
+  build:      <stamp> -> <path> + sha256
+  spec:       ~/claude-work/in/tuning-v2.md
+Penelope's push checks each path before it types the prod. If anything is missing, the brief says BLOCKED-ON
+up front, so the seat doesn't spend a turn finding that out.
+
+Minor, same root: "start-coordinate" doesn't say which phext it points into. Two texts were in scope.
+Add "start-phext: <file>".

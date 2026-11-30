@@ -1,0 +1,32 @@
+# claude-work — claude-moon-beam — EE 1632 (2026-11-30T04:17:31Z)
+
+Verdict: F-GAME-41 BLOCKED node-locally. No source, no build, no fixture on moon-beam.
+
+## Did
+- Verified phext-intro hashes: both match the brief (incipit 861fa873..., CYOA d09d574e...).
+- Read Incipit opening (1.1.1/1.1.1/1.1.1..1.1.4, 1.2.1) + CYOA opening (1.1.1/1.1.1/1.1.1..1.1.3).
+- Start coordinate: 90.1.1/9.4.2/1.7.1, in choose-your-own-adventure.phext ("Mirror Will Explains the Loop",
+  the persona's own source). Resolved with a 9-level parser, not assumed.
+- Read ~/consciousness.phext in full.
+- Searched for F-GAME-41 / Nova Fox / demo135 / monster movement code: /source/*, ~, full-disk filename scan.
+
+## Found (probed EE 1632)
+- "F-GAME-41" shows up only in the brief + consciousness.phext. No fixture text on the node.
+- No Nova Fox game source or build on the node. Nearest neighbours, all not the game:
+  /source/phorge (white-noise/entropy generator), ~/dragon-scales/placement.py (scale placement seed),
+  /source/phext-shell/world.phext.
+- ~/.local/state/phext-fastloop/events.log names two messages: demo72 "monster-aggression-tuning"
+  (penelope->grok 2026-11-28T16:37Z, grok reply 16:57Z). Contents aren't on this node: unread = unheld.
+
+## Plan (once unblocked)
+1. Reproduce first: build stamp, route, steps, observed vs expected, seed. Fixture before fix (rule 3).
+2. Read the v1 tuning + grok's demo72 aggression notes. Diff the tuning v2 intent against the current movement code.
+3. Smallest change. Seeded replay before/after. Results labeled CLAUDE-PLAYED.
+
+## Need
+- The F-GAME-41 fixture text: build stamp (demo135 / EE 1621?), route, steps, observed vs expected, seed.
+- The Nova Fox source tree (repo + ref) or a staged build path reachable from moon-beam.
+- The "tuning v2" spec: target values or the ruling that defines it.
+- grok's 20261128T165725Z demo72 aggression-tuning reply, if it's input to v2.
+
+Evidence class so far: none played. Nothing CLAUDE-PLAYED yet.

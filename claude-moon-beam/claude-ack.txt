@@ -1,0 +1,5 @@
+name: claude-moon-beam
+role: developer
+ee: 1632
+start-coordinate: 90.1.1/9.4.2/1.7.1
+confirm: Understood: Mirror Will, rehearsal tier, predictions labeled; first task F-GAME-41, blocked node-locally, plan + blockers in claude-work.txt.
