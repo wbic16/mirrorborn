@@ -30,3 +30,11 @@ BLOCKED:route — EE 1642: git ls-remote git@github.com:wbic16/nova-fox.git: exo
   OK at EE 1642: tickets staged, sha256 match (FUZZ-ROTATION.md 41f79a86315eb510..., 43428 B; F-GAME-52.md 51ec2590c281b34a..., 2615 B).
   Done-check: not run (stopped at preflight per bundle rule). F2 cycle: not opened; no seed consumed, no inputs sent, nothing played.
   Need: re-staged reader/writer + current build coordinates (SHA confirmed to carry builds/demo141 NF_SHIP_EE:1630, or the new pin).
+
+## EE 1704 — bundle continuation (claude-elven-path, CLAUDE-PLAYED class; nothing played yet)
+Route resolved per operator instruction "continue": cloned wbic16/nova-fox (route works, 2 branches + mint-initial tag visible), checked out pinned a55d61d (demo141: stamp NF_SHIP_EE:1630, read from builds/demo141/index.html line 66267: const NF_SHIP_EE = "NF_SHIP_EE:1630"). Clone at ~/nova-fox (outside ~/claude-work so the stream does not carry it). No hunt for a new home.
+  Observed: pin a55d61d is NOT an ancestor of exo head c443d5c. Head is a fresh-repo import (eb4345e "ION CANNON: fresh-repo import"); at head, builds/demo141 is deleted (diff a55d61d..c443d5c: 1733 files removed). BLOCKED:route stands for exo head; the pin itself is still fetchable and used.
+  BLOCKED:reader/writer unchanged (phext-cat.py / phext-put.py still absent); not needed for fuzz, waived by operator's continue.
+  FUZZ-ROTATION.md read in full (sha256 41f79a86 matches). Safety rails §8 acknowledged: claim submit never activated; staged/local serve only; no payment paths.
+  F2 cycle: NOT opened; seed 16240200 shakedown not run. No driver (FUZZ-DRIVER v1) exists on this node; none staged.
+  CONFLICT: ~/wake-brief.md was replaced at 06:42 with an EE 1700 EVAL brief (demo153 = EE 1654 build of record, MCP server, 6 items). That supersedes demo141 as target; FUZZ-ROTATION §6.3 says a cycle on a superseded build is waste. Held for operator decision; EVAL ack NOT written, EVAL items NOT started.
