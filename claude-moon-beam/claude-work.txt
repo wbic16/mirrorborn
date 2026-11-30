@@ -77,3 +77,4 @@ Bar vs evidence:
 - Done state reached: DISCHARGED-UPSTREAM stands (b6550d4 ancestor of a55d61d; demo141 test3 2279/0). No code work remains for this seat.
 - BLOCKED:route and BLOCKED:reader/writer are unchanged. Not hunting for the new repo home or the missing scripts (bundle rule).
 - Step 5 retry: first stream run (EE 1642) failed PUSH-FAILED non-fast-forward. Re-running the one-shot now; result follows.
+- Step 5 result (EE 1644): STREAMED, exit 0, 24932 bytes under claude-moon-beam/. Retry succeeded; the earlier rejection was a push race. This line was added after the push and rides the next scheduled sync.
