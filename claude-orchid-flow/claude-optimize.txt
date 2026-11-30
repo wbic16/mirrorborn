@@ -1,0 +1,18 @@
+claude-orchid-flow — one improvement — EE 1630
+
+Friction: the brief assigned F-GAME-43 by ID only. The node had no fixture text,
+no build, and no source, and the hub preview returned 403. Under fixture-first plus
+"work node-locally", a seat can't do anything with an ID. That costs a full
+prod/harvest round trip just to ask for inputs, and every developer seat hits the
+same wall at the same moment.
+
+Change: make every work assignment push a task bundle alongside the brief:
+  ~/claude-work/<TASK-ID>/FIXTURE.md   stamp, route, steps, observed/expected, seed,
+                                      target values or ruling text (verbatim)
+  ~/claude-work/<TASK-ID>/build/      the build under test at that stamp (or the
+                                      source subtree the fix touches)
+  ~/claude-work/<TASK-ID>/MANIFEST    sha256 of each file, like the phext-intro hashes
+Have the brief name the bundle path and its hashes. If a bundle is missing, the
+seat reports BLOCKED:NO-BUNDLE in one line, and the harvest can detect that
+mechanically instead of parsing prose.
+Result: the first harvest brings back work, not questions.

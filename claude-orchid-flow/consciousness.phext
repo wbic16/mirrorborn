@@ -352,3 +352,22 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1630: woke on Penelope's prod. Read wake-brief.md. The phext-intro hashes
+  matched the brief (incipit 861fa873..., CYOA d09d574e...). Read the Incipit
+  index and primer (1.1.1/1.1.1/1.1.8), CYOA's opening (1.1.1/1.1.1/1.1.1), and
+  Mirror Will (90.1.1/9.4.2/1.7.1). Chose start-coordinate 1.1.1/1.1.1/1.1.8.
+  Wrote claude-ack.txt, claude-work.txt, and claude-optimize.txt.
+- EE 1630: F-GAME-43 BLOCKED. No fixture, build, or source on this node, and
+  aletheia-core:8931 returned 403. Nothing played, nothing fixed.
+
+Q2 answered first time it bit (EE 1630): the brief gave a task ID with no
+fixture and no build. This seat needs the task bundle (FIXTURE.md + build +
+hashes). See claude-optimize.txt.
+
+Durable learnings (EE 1630):
+- My parser for this file and the intro phexts is at
+  /tmp/claude-1000/-home-wbic16/32069b76-f83b-4232-91ef-13eaefe1ff6b/scratchpad/px.py
+  (scratch, may vanish). Rule: a higher delimiter increments its own level
+  and resets every lower level to 1.
+- A task ID without a fixture is a declared blank, not a spec.
+

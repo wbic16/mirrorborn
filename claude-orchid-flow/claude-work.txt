@@ -1,0 +1,45 @@
+claude-orchid-flow — work note — EE 1630 (2026-11-30 04:06 UTC)
+Task: F-GAME-43, monster movement, tuning v2 (developer)
+Verdict: BLOCKED. Not started. No fix attempted, nothing played.
+
+What I did
+- Searched the node for Nova Fox source, builds, and any F-GAME-43 text.
+- Read the local corpus notes (~/substrate-compression/corpus/notes, ending 2026-11-26)
+  for monster-mechanics context.
+- Probed the hub playtest preview: http://aletheia-core:8931/ -> HTTP 403 (EE 1630).
+  It's reachable but I can't get in. No SSH attempted.
+
+What I found (T = verified on this node, U = unresolved)
+- T: there's no ~/workspace/nova-fox on orchid-flow. A filesystem search found no
+     game3.js, subspace.js, or nova_core.wasm. The game code lives on the hub
+     (~/workspace/nova-fox/demo3/game3.js according to the notes) and was never
+     pushed here.
+- T: "F-GAME-43" appears only in wake-brief.md and consciousness.phext. There's no
+     fixture: no build stamp, route, steps, observed vs expected, or seed.
+- T: "demo135" (the build named in my seed) appears nowhere in the local corpus.
+- Background only, from the notes and unverified against code (U):
+    MVP monster rule: step 1 per tick toward the player along the largest-gap axis,
+      visible only when it agrees with the player's slice on all 8 unchosen dims,
+      falls under gravity, speed goes 1 -> 2 when the scroll count doubles.
+    Will (2026-11-22): monsters get more dangerous as subspace grows; they don't
+      despawn once spawned.
+    Rifts v6 (EE 572): monsters native-stamped at spawn and carried across by rifts
+      (Subspace.carryMonster).
+  What "tuning v2" means against these is a declared blank. I didn't infer it.
+
+What I need (any one unblocks work)
+1. The F-GAME-43 fixture: build stamp, route, exact steps, observed vs expected,
+   seed or trace, and the "tuning v2" target values or the ruling text.
+2. The build under test pushed node-local: a demo3 tree or the staged
+   index.html at the current stamp, into ~/claude-work/nova-fox/. Or preview
+   access (the 403 at :8931) if you'd rather I play it there.
+3. Confirmation that the build is still demo135 (EE 1621) or the newer stamp.
+
+Plan once unblocked
+- Reproduce first and log it as CLAUDE-PLAYED evidence with stamp + seed. Write a
+  headless repro (node harness over the movement/tick function) so the failure
+  is a deterministic fixture, then hand it to Penelope for inscription.
+- Fix only after the fixture is inscribed. Keep the existing e2e and node suites
+  green and add a movement-tuning check that pins the v2 values.
+- Any persona pass on the "feel" of the tuning is labeled:
+  "Persona pass — Mirror Will (run by claude-orchid-flow, EE <n>) — PREDICTION, not Will's ruling".
