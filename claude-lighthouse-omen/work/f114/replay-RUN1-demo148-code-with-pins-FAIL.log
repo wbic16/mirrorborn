@@ -1,0 +1,34 @@
+== F-GAME-114 + F-GAME-76: the guardian stays out of the Hall's geometry, at every phase, from every movement source ==
+  ok  F-GAME-114 oracle: the Hall's four pillars and the pedestal are solid in the oracle, the open floor is not
+FAIL  F-GAME-114 pursuit, phase 1 (hp 30): through 160 ticks the guardian's body never enters, clips or tunnels the Hall's walls (pillar between it and the fox) cell 26,15 is in the wall set
+FAIL  F-GAME-76 pursuit, phase 1 (hp 30): it paths AROUND the pillar to the fox (closest approach <= 1 cell, not pinned against the column) closest=2 end=26,15
+  ok  F-GAME-114 pursuit past the shaft, phase 1 (hp 30): the body never enters the shaft's footholds or the Hall's walls
+  ok  F-GAME-76 pursuit past the shaft, phase 1 (hp 30): it reaches the fox (closest approach <= 1 cell)
+  ok  F-GAME-114 recoil, phase 1 (hp 30): 24 landed-strike recoils with the pillar at its back never put the body in the wall
+  ok  F-GAME-114 recoil at the outer wall, phase 1 (hp 30): the body never embeds in the Hall's brick edge (a 2x2-block cell, not its odd block alone)
+FAIL  F-GAME-114 pursuit, phase 2 (hp 20): through 160 ticks the guardian's body never enters, clips or tunnels the Hall's walls (pillar between it and the fox) cell 26,15 is in the wall set
+FAIL  F-GAME-76 pursuit, phase 2 (hp 20): it paths AROUND the pillar to the fox (closest approach <= 1 cell, not pinned against the column) closest=2 end=26,15
+FAIL  F-GAME-114 pursuit past the shaft, phase 2 (hp 20): the body never enters the shaft's footholds or the Hall's walls cell 20,16 is in the wall set
+  ok  F-GAME-76 pursuit past the shaft, phase 2 (hp 20): it reaches the fox (closest approach <= 1 cell)
+  ok  F-GAME-114 recoil, phase 2 (hp 20): 24 landed-strike recoils with the pillar at its back never put the body in the wall
+  ok  F-GAME-114 recoil at the outer wall, phase 2 (hp 20): the body never embeds in the Hall's brick edge (a 2x2-block cell, not its odd block alone)
+FAIL  F-GAME-114 pursuit, phase 3 (hp 10): through 160 ticks the guardian's body never enters, clips or tunnels the Hall's walls (pillar between it and the fox) path crossed wall cell 26,15 (tunnelled between 25.00,15.00 and 26.94,15.00)
+  ok  F-GAME-76 pursuit, phase 3 (hp 10): it paths AROUND the pillar to the fox (closest approach <= 1 cell, not pinned against the column)
+FAIL  F-GAME-114 pursuit past the shaft, phase 3 (hp 10): the body never enters the shaft's footholds or the Hall's walls cell 20,16 is in the wall set
+  ok  F-GAME-76 pursuit past the shaft, phase 3 (hp 10): it reaches the fox (closest approach <= 1 cell)
+  ok  F-GAME-114 recoil, phase 3 (hp 10): 24 landed-strike recoils with the pillar at its back never put the body in the wall
+  ok  F-GAME-114 recoil at the outer wall, phase 3 (hp 10): the body never embeds in the Hall's brick edge (a 2x2-block cell, not its odd block alone)
+FAIL  F-GAME-114 rush, phase 2 (hp 20): a rush locked west along the pillar's row never tunnels through the column (the crossed cells are tested, not only the landing cell) path crossed wall cell 26,20 (tunnelled between 27.06,20.00 and 25.12,20.00)
+  ok  F-GAME-114 rush, phase 2 (hp 20): a rush east into the Hall's outer wall spends itself at the brick, never inside it
+FAIL  F-GAME-114 rush, phase 2 (hp 20): a rush north into the Hall's outer wall spends itself at the brick, never inside it cell 27,13 is in the wall set
+FAIL  F-GAME-114 rush, phase 3 (hp 10): a rush locked west along the pillar's row never tunnels through the column (the crossed cells are tested, not only the landing cell) path crossed wall cell 26,20 (tunnelled between 27.06,20.00 and 25.12,20.00)
+  ok  F-GAME-114 rush, phase 3 (hp 10): a rush east into the Hall's outer wall spends itself at the brick, never inside it
+FAIL  F-GAME-114 rush, phase 3 (hp 10): a rush north into the Hall's outer wall spends itself at the brick, never inside it cell 27,13 is in the wall set
+FAIL  F-GAME-114 full-fight replay: one fox circling the Hall, strikes landing every 10 ticks, hp falling through all three phases — no tick leaves the body in the wall set cell 26,15 is in the wall set
+FAIL  F-GAME-114 hardcore ceiling (3.16875): rush-west across the pillar's row and pursuit round it, at phases 2 and 3 — no tick tunnels or enters the wall set cell 26,20 is in the wall set
+FAIL  F-GAME-114 placement sweep: 4 staged pursuits (3 phases x guardian/fox lattice), 182 judged ticks — the body is never in, nor crosses, the wall set start 21,14 fox 24,17 hp 30 tick 1: cell 22,15 is in the wall set
+  ok  F-GAME-96 non-regression: the guardian's recoil still kicks velocity away from the blow at 2.0 x 0.5 and writes no position at the strike instant
+  ok  F-GAME-51 non-regression: the guardian's speed never exceeds the active ceiling on any tick of an open-ground pursuit
+  ok  F-GAME-114: the fix writes no ceilings — MONSTER_CEILING_NORMAL 1.939275 / MONSTER_CEILING_HARDCORE 3.16875 stand
+
+2328 passed, 14 failed

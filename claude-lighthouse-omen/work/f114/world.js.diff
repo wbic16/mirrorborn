@@ -1,0 +1,177 @@
+--- demo148/world.js	2026-11-30 00:42:28.627364346 -0600
++++ demo149/world.js	2026-11-30 00:51:30.130008299 -0600
+@@ -2634,9 +2634,15 @@
+     const fromScroll = `${Math.floor(m.gx / LIFE_N)},${Math.floor(m.gy / LIFE_N)}`;
+     const c1x = Math.round(npx), c1y = Math.round(npy);
+     let blocked = false;
+-    if ((c1x !== m.gx || c1y !== m.gy) && !this._monsterEnterable(m, c1x, c1y)) {
+-      const xOk = c1x === m.gx || this._monsterEnterable(m, c1x, m.gy);
+-      const yOk = c1y === m.gy || this._monsterEnterable(m, m.gx, c1y);
++    // F-GAME-114: the guardian's multi-cell ticks are swept — every
++    // cell the centre crosses must be free, not only the landing cell.
++    // Every other kind keeps the shipped single-destination test.
++    const sweeps = m.kind === "guardian";
++    const crossOk = (ex, ey) => !sweeps || this._guardianSweepClear(m.px, m.py, ex, ey);
++    if (((c1x !== m.gx || c1y !== m.gy) && !this._monsterEnterable(m, c1x, c1y)) ||
++        (sweeps && !crossOk(npx, npy))) {
++      const xOk = (c1x === m.gx || this._monsterEnterable(m, c1x, m.gy)) && crossOk(npx, m.py);
++      const yOk = (c1y === m.gy || this._monsterEnterable(m, m.gx, c1y)) && crossOk(m.px, npy);
+       if (xOk && (!yOk || Math.abs(tx - m.px) >= Math.abs(ty - m.py))) {
+         npy = m.py; nvy = 0;
+       } else if (yOk) {
+@@ -2732,12 +2738,132 @@
+     return true;
+   }
+ 
++  // F-GAME-114 / F-GAME-76 (EE 1652): may the guardian's BODY occupy
++  // this cell? A cell is 2x2 blocks (cell c covers blocks 2c and
++  // 2c+1) and the body stands at floorY+1 and floorY+2, so the cell
++  // is free only when all four columns are inside the Hall's
++  // interior (never the brick ring) and none of the eight blocks is
++  // solid under baseBlockAt — the SAME block read world generation
++  // uses, so the pillars, the Deep Stone's pedestal and the shaft's
++  // footholds are walls to it exactly as they are to the fox. The
++  // Hall's volume is not editable (geoEditRefusal "hall"), so the
++  // answer is static and cached per Subspace. The old test sampled
++  // ONE block (2c+1) against the footprint inset, which let the
++  // brick-edge cell through and knew no geometry inside the Hall.
++  // (The mesh renders at 1.7x; that overhang is the view's, not a
++  // collision rule — pinned as such in the MR note.)
++  _guardianCellFree(gx, gy) {
++    if (!this._hallCellFree) this._hallCellFree = new Map();
++    const key = gx * 4096 + gy;
++    let free = this._hallCellFree.get(key);
++    if (free === undefined) {
++      free = true;
++      const D = DUNGEON;
++      for (let dx = 0; dx < 2 && free; dx++) {
++        for (let dz = 0; dz < 2 && free; dz++) {
++          const x = gx * 2 + dx, z = gy * 2 + dz;
++          if (x < D.x0 + 1 || x > D.x1 - 1 || z < D.z0 + 1 || z > D.z1 - 1) { free = false; break; }
++          for (let y = D.floorY + 1; y <= D.floorY + 2; y++) {
++            if (isSolid(baseBlockAt(this, D.realm, x, y, z))) { free = false; break; }
++          }
++        }
++      }
++      this._hallCellFree.set(key, free);
++    }
++    return free;
++  }
++
++  // F-GAME-114: a guardian tick can move the centre ~2 cells (the
++  // rush: 1.94 normal, 3.17 hardcore), and the constraint pass tested
++  // only the DESTINATION cell — a one-cell column between two legal
++  // cells was jumped clean over, and a diagonal tick could clip a
++  // cell's corner. This visits EXACTLY the cells the straight path
++  // from (x0,y0) to (x1,y1) passes through (cell c spans c-0.5 ..
++  // c+0.5; the path is cut at every cell boundary and each piece's
++  // midpoint names its cell — no sampling step to slip through) and
++  // refuses the path if any crossed cell, other than the cell the
++  // body already holds (and the end cell when skipEnd), is not free.
++  // Geometry only: the F-GAME-44 bubble stays the destination
++  // cell's business.
++  _guardianSweepClear(x0, y0, x1, y1, skipEnd = false) {
++    const dx = x1 - x0, dy = y1 - y0;
++    const sx = Math.round(x0), sy = Math.round(y0);
++    const ex = Math.round(x1), ey = Math.round(y1);
++    const ts = [0, 1];
++    if (dx !== 0) {
++      const lo = Math.min(x0, x1), hi = Math.max(x0, x1);
++      for (let k = Math.floor(lo - 0.5); k + 0.5 < hi; k++) { const b = k + 0.5; if (b > lo) ts.push((b - x0) / dx); }
++    }
++    if (dy !== 0) {
++      const lo = Math.min(y0, y1), hi = Math.max(y0, y1);
++      for (let k = Math.floor(lo - 0.5); k + 0.5 < hi; k++) { const b = k + 0.5; if (b > lo) ts.push((b - y0) / dy); }
++    }
++    ts.sort((a, b) => a - b);
++    for (let i = 0; i + 1 < ts.length; i++) {
++      if (!(ts[i + 1] > ts[i])) continue;
++      const tm = (ts[i] + ts[i + 1]) / 2;
++      const cx = Math.round(x0 + dx * tm), cy = Math.round(y0 + dy * tm);
++      if (cx === sx && cy === sy) continue;
++      if (skipEnd && cx === ex && cy === ey) continue;
++      if (!this._guardianCellFree(cx, cy)) return false;
++    }
++    return true;
++  }
++
++  // F-GAME-76 (EE 1652): where the guardian AIMS this tick. With a
++  // clear line to the target it aims straight at it — exactly the
++  // shipped hunt (and open-ground play is byte-for-byte unchanged).
++  // With geometry on the line (a column, the shaft's footholds) it
++  // takes a breadth-first route over the Hall's free cells (8-way,
++  // no corner cutting, fixed neighbour order — deterministic), then
++  // aims at the FARTHEST route cell it can see in a straight line:
++  // a hunter who knows the room, not a velocity vector pressing a
++  // pillar. No route (the fox is in the shaft above, say) falls
++  // back to the shipped straight aim. It chooses a target only;
++  // _monsterMove's constraint pass still decides where the body goes.
++  _guardianAim(m, tx, ty) {
++    if (this._guardianSweepClear(m.px, m.py, tx, ty, true)) return { x: tx, y: ty };
++    const D = DUNGEON;
++    const gx0 = Math.ceil((D.x0 + 1) / 2), gx1 = Math.floor((D.x1 - 1 - 1) / 2);
++    const gy0 = Math.ceil((D.z0 + 1) / 2), gy1 = Math.floor((D.z1 - 1 - 1) / 2);
++    const startKey = m.gx * 4096 + m.gy, goalKey = tx * 4096 + ty;
++    const from = new Map([[startKey, null]]);
++    const queue = [[m.gx, m.gy]];
++    const N = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
++    let found = false;
++    for (let qi = 0; qi < queue.length && !found; qi++) {
++      const [cx, cy] = queue[qi];
++      for (const [dx, dy] of N) {
++        const nx = cx + dx, ny = cy + dy, nk = nx * 4096 + ny;
++        if (from.has(nk)) continue;
++        if (nx === tx && ny === ty) { from.set(nk, cx * 4096 + cy); found = true; break; }
++        if (nx < gx0 || nx > gx1 || ny < gy0 || ny > gy1) continue;
++        if (!this._guardianCellFree(nx, ny)) continue;
++        if (dx !== 0 && dy !== 0 && !(this._guardianCellFree(cx + dx, cy) && this._guardianCellFree(cx, cy + dy))) continue;
++        from.set(nk, cx * 4096 + cy);
++        queue.push([nx, ny]);
++      }
++    }
++    if (!found) return { x: tx, y: ty };
++    const path = [];
++    for (let k = goalKey; k !== null && k !== startKey; k = from.get(k)) path.push([Math.floor(k / 4096), k % 4096]);
++    path.reverse(); // first step .. goal
++    for (let i = path.length - 2; i >= 0; i--) { // farthest visible route cell (the goal itself already failed above)
++      const [cx, cy] = path[i];
++      if (this._guardianSweepClear(m.px, m.py, cx, cy)) return { x: cx, y: cy };
++    }
++    return { x: path[0][0], y: path[0][1] };
++  }
++
+   _monsterPassable(m, gx, gy) {
+     const bx = gx * 2 + 1, bz = gy * 2 + 1;
+     if (m.kind === "guardian") {
+-      // The guardian keeps the hall.
+-      return bx >= DUNGEON.x0 + 1 && bx <= DUNGEON.x1 - 1 &&
+-        bz >= DUNGEON.z0 + 1 && bz <= DUNGEON.z1 - 1;
++      // The guardian keeps the hall — AS BUILT (F-GAME-114, EE 1652:
++      // "the boss glitched into the wall"). Its collision world was the
++      // Hall's outer rectangle, so a column, the shaft's footholds or
++      // the brick edge never refused it. It now reads the Hall's own
++      // solid blocks (_guardianCellFree).
++      return this._guardianCellFree(gx, gy);
+     }
+     // Surface things walk the surface AS EDITED: a step is fine if
+     // the ground — the replayed record's ground, not generation's
+@@ -3195,7 +3321,8 @@
+         this.log("boss", `${realmById(m.realmId).name} ${m.gx * 2 + 1},${m.gy * 2 + 1}`,
+           "the Shadow wakes — the fight for the Heart begins");
+       } else if (m.gx !== m.hx || m.gy !== m.hy) {
+-        this._monsterMove(m, m.hx, m.hy, 1); // drift back to its post (F-GAME-51: one integration at stalk pace)
++        const home = this._guardianAim(m, m.hx, m.hy); // F-GAME-76: round the room's geometry, not through it
++        this._monsterMove(m, home.x, home.y, 1); // drift back to its post (F-GAME-51: one integration at stalk pace)
+       }
+       return;
+     }
+@@ -3216,7 +3343,8 @@
+       // acceleration (A = 1) does the curving the aim cell used
+       // to fake. Slam reach below reads the derived cell, as
+       // shipped.
+-      this._monsterMove(m, pcx, pcy, phase === 3 ? 2 : 1, { hunt: true });
++      const aim = this._guardianAim(m, pcx, pcy); // F-GAME-76: the fox's cell when seen, else the route round the geometry
++      this._monsterMove(m, aim.x, aim.y, phase === 3 ? 2 : 1, { hunt: true });
+       const nd = Math.max(Math.abs(pcx - m.gx), Math.abs(pcy - m.gy));
+       if (nd <= 1) {
+         b.state = "telegraph"; b.t = 0;

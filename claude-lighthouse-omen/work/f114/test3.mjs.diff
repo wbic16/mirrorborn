@@ -1,0 +1,254 @@
+--- demo148/test3.mjs	2026-11-30 00:42:28.626364376 -0600
++++ demo149/test3.mjs	2026-11-30 00:53:56.640830296 -0600
+@@ -13979,5 +13979,251 @@
+     built98.includes('closest("#authprompt")') && built98.includes("translate(-50%,-50%)"));
+ }
+ 
++
++// --- F-GAME-114 + F-GAME-76 (EE 1652): the guardian's body stays out of the Hall's walls ---
++// Will (EE ~1653, played on demo148): "the boss glitched into the wall and
++// I was able to collect the heart without killing him". The guardian's
++// collision world was the Hall's outer rectangle, not the Hall. These pins
++// stage a replay on the real paths (Subspace.tick -> _guardianTick ->
++// _monsterMove; strikeMonster -> _monsterStrikeRecoil) and judge it with an
++// ORACLE THAT SHARES NO CODE WITH THE FIX: baseBlockAt (world generation's
++// own block read) over the cell's four blocks at the body's two stand
++// levels, plus every sample of the straight path the centre travelled
++// between ticks (so a ~1.9 cells/tick rush cannot tunnel a pillar).
++{
++  console.log("\n== F-GAME-114 + F-GAME-76: the guardian stays out of the Hall's geometry, at every phase, from every movement source ==");
++  const D = DUNGEON;
++  const s0 = new Subspace();
++  const solidBlock = (x, y, z) => {
++    if (x <= D.x0 || x >= D.x1 || z <= D.z0 || z >= D.z1) return true; // the wall ring and beyond: not the Hall
++    return isSolidBlock(baseBlockAt(s0, D.realm, x, y, z));
++  };
++  const isSolidBlock = (b) => b !== BLOCK.AIR && b !== -1 && b !== undefined;
++  // a cell is 2x2 blocks (cell c covers blocks 2c and 2c+1); the body stands at floorY+1 and floorY+2
++  const cellInWall = (cx, cy) => {
++    for (let dx = 0; dx < 2; dx++) for (let dz = 0; dz < 2; dz++) for (let y = D.floorY + 1; y <= D.floorY + 2; y++) {
++      if (solidBlock(cx * 2 + dx, y, cy * 2 + dz)) return true;
++    }
++    return false;
++  };
++  const centreInWall = (px, py) => solidBlock(Math.floor(px * 2 + 1), D.floorY + 1, Math.floor(py * 2 + 1)) || solidBlock(Math.floor(px * 2 + 1), D.floorY + 2, Math.floor(py * 2 + 1));
++  // judge one tick's motion: the end cell, the centre, and every 0.1-cell sample on the path
++  const judge = (g, prev) => {
++    if (cellInWall(g.gx, g.gy)) return `cell ${g.gx},${g.gy} is in the wall set`;
++    if (centreInWall(g.px, g.py)) return `centre ${g.px.toFixed(2)},${g.py.toFixed(2)} sits inside a solid block`;
++    const n = Math.max(1, Math.ceil(Math.hypot(g.px - prev.px, g.py - prev.py) / 0.1));
++    for (let i = 1; i <= n; i++) {
++      const x = prev.px + (g.px - prev.px) * i / n, y = prev.py + (g.py - prev.py) * i / n;
++      if (cellInWall(Math.round(x), Math.round(y))) return `path crossed wall cell ${Math.round(x)},${Math.round(y)} (tunnelled between ${prev.px.toFixed(2)},${prev.py.toFixed(2)} and ${g.px.toFixed(2)},${g.py.toFixed(2)})`;
++    }
++    return null;
++  };
++  const hallPillarCells = [[26, 15], [30, 15], [26, 20], [30, 20]]; // blocks (52|60, 31|40) -> cells
++  check("F-GAME-114 oracle: the Hall's four pillars and the pedestal are solid in the oracle, the open floor is not",
++    hallPillarCells.every(([cx, cy]) => cellInWall(cx, cy)) && cellInWall(30, 17) && !cellInWall(27, 19) && !cellInWall(28, 17) && cellInWall(20, 19) && cellInWall(27, 13),
++    `pillars=${hallPillarCells.map(([a, b]) => cellInWall(a, b))} pedestal=${cellInWall(30, 17)} open=${cellInWall(27, 19)} wallEdgeW=${cellInWall(20, 19)} wallEdgeN=${cellInWall(27, 13)}`);
++
++  const newHall = (cx, cy, hp) => {
++    const s = new Subspace();
++    s.getScroll("nova", 0, 0);
++    s.monsters.length = 0;
++    const g = s.spawnMonster("nova", cx, cy, "guardian");
++    g.hp = hp;
++    return { s, g };
++  };
++  const foxAt = (cx, cy) => ({ realmId: "nova", bx: cx * 2, bz: cy * 2 });
++  const PHASES = [["phase 1 (hp 30)", 30], ["phase 2 (hp 20)", 20], ["phase 3 (hp 10)", 10]];
++
++  for (const [pname, hp] of PHASES) {
++    // (a) PURSUIT around a pillar: guardian west of pillar (26,15), fox due east of it — the straight line is the pillar.
++    {
++      const { s, g } = newHall(24, 15, hp);
++      const fox = foxAt(28, 15);
++      let bad = null, minD = 99, prev;
++      for (let i = 0; i < 160 && !bad; i++) {
++        prev = { px: g.px, py: g.py };
++        s.tick(fox);
++        bad = judge(g, prev);
++        minD = Math.min(minD, Math.max(Math.abs(28 - g.gx), Math.abs(15 - g.gy)));
++      }
++      check(`F-GAME-114 pursuit, ${pname}: through 160 ticks the guardian's body never enters, clips or tunnels the Hall's walls (pillar between it and the fox)`,
++        bad === null, bad || `ok at ${g.gx},${g.gy}`);
++      check(`F-GAME-76 pursuit, ${pname}: it paths AROUND the pillar to the fox (closest approach <= 1 cell, not pinned against the column)`,
++        minD <= 1, `closest=${minD} end=${g.gx},${g.gy}`);
++    }
++    // (b) PURSUIT past the shaft: fox on the far side of the shaft column.
++    {
++      const { s, g } = newHall(27, 16, hp); // 6 cells out: inside the wake radius (distC <= 6)
++      const fox = foxAt(21, 16);
++      let bad = null, minD = 99, prev;
++      for (let i = 0; i < 160 && !bad; i++) {
++        prev = { px: g.px, py: g.py };
++        s.tick(fox);
++        bad = judge(g, prev);
++        minD = Math.min(minD, Math.max(Math.abs(21 - g.gx), Math.abs(16 - g.gy)));
++      }
++      check(`F-GAME-114 pursuit past the shaft, ${pname}: the body never enters the shaft's footholds or the Hall's walls`,
++        bad === null, bad || `ok at ${g.gx},${g.gy}`);
++      check(`F-GAME-76 pursuit past the shaft, ${pname}: it reaches the fox (closest approach <= 1 cell)`,
++        minD <= 1, `closest=${minD} end=${g.gx},${g.gy}`);
++    }
++    // (c) RECOIL: the guardian's back is to the pillar (26,15), the fox strikes from the east — every blow kicks it west into the column.
++    {
++      const { s, g } = newHall(27, 15, hp);
++      g.hp = Math.max(g.hp, 9) + 0; // keep it alive through the volley whatever the phase
++      const fox = foxAt(29, 15);
++      s.tick(fox); // wakes it, binds _playerCell
++      let bad = null, prev, kicks = 0;
++      for (let i = 0; i < 24 && !bad; i++) {
++        g.hp = hp; // a volley of landed strikes must not kill it mid-replay: hold the phase under test
++        s._playerCell = { x: 29, y: 15 };
++        s._monsterStrikeRecoil(g, { x: 29, y: 15 }); kicks++;
++        prev = { px: g.px, py: g.py };
++        s.tick(fox);
++        bad = judge(g, prev);
++      }
++      check(`F-GAME-114 recoil, ${pname}: 24 landed-strike recoils with the pillar at its back never put the body in the wall`,
++        bad === null, bad || `ok at ${g.gx},${g.gy}`);
++    }
++    // (d) RECOIL at the Hall's outer wall — west edge, strike from the east.
++    {
++      const { s, g } = newHall(22, 19, hp);
++      const fox = foxAt(24, 19);
++      s.tick(fox);
++      let bad = null, prev;
++      for (let i = 0; i < 24 && !bad; i++) {
++        g.hp = hp;
++        s._playerCell = { x: 24, y: 19 };
++        s._monsterStrikeRecoil(g, { x: 24, y: 19 });
++        prev = { px: g.px, py: g.py };
++        s.tick(fox);
++        bad = judge(g, prev);
++      }
++      check(`F-GAME-114 recoil at the outer wall, ${pname}: the body never embeds in the Hall's brick edge (a 2x2-block cell, not its odd block alone)`,
++        bad === null, bad || `ok at ${g.gx},${g.gy}`);
++    }
++  }
++
++  for (const [pname, hp] of PHASES.slice(1)) { // the rush exists from phase 2
++    // (e) RUSH west across the pillar (26,20): a locked ~1.94 cells/tick line from (29,20) lands at 27.06 then 25.12 — over the column's cell.
++    {
++      const { s, g } = newHall(29, 20, hp);
++      g.boss = { state: "wind", t: 0, slamTick: -1, slamCell: null, rushDir: null };
++      g.engaged = true; g.heading = Math.PI; // faces west
++      const fox = foxAt(21, 20);
++      let bad = null, prev, sawRush = false;
++      for (let i = 0; i < 12 && !bad; i++) {
++        prev = { px: g.px, py: g.py };
++        s.tick(fox);
++        if (g.boss.state === "rush" || g.boss.rushTravelled > 0) sawRush = true;
++        bad = judge(g, prev);
++      }
++      check(`F-GAME-114 rush, ${pname}: a rush locked west along the pillar's row never tunnels through the column (the crossed cells are tested, not only the landing cell)`,
++        sawRush && bad === null, bad || `sawRush=${sawRush} ok at ${g.gx},${g.gy}`);
++    }
++    // (f) RUSH east into the outer wall and north into it.
++    for (const [dname, sx, sy, hx, hy, fx, fy] of [["east", 27, 19, 1, 0, 31, 19], ["north", 27, 17, 0, -1, 27, 12]]) {
++      const { s, g } = newHall(sx, sy, hp);
++      g.boss = { state: "wind", t: 0, slamTick: -1, slamCell: null, rushDir: null };
++      g.engaged = true; g.heading = Math.atan2(hy, hx);
++      const fox = foxAt(fx, fy);
++      let bad = null, prev;
++      for (let i = 0; i < 12 && !bad; i++) {
++        prev = { px: g.px, py: g.py };
++        s.tick(fox);
++        bad = judge(g, prev);
++      }
++      check(`F-GAME-114 rush, ${pname}: a rush ${dname} into the Hall's outer wall spends itself at the brick, never inside it`,
++        bad === null, bad || `ok at ${g.gx},${g.gy}`);
++    }
++  }
++
++  // (g) A full phase-spanning fight replay: the fox circles the pillars; the guardian's hp falls through all three phases; every tick judged.
++  {
++    const { s, g } = newHall(27, 19, 30);
++    let bad = null, prev, phasesSeen = new Set(), t = 0;
++    const loop = [[28, 17], [28, 18], [29, 19], [28, 21], [24, 20], [24, 17], [25, 14], [28, 14]];
++    for (let i = 0; i < 420 && !bad && g.alive; i++) {
++      const [fx, fy] = loop[Math.floor(i / 6) % loop.length];
++      const fox = foxAt(fx, fy);
++      if (i > 0 && i % 10 === 0 && g.hp > 1) { s._playerCell = { x: fx, y: fy }; g.hp--; g.hitsTaken = (g.hitsTaken || 0) + 1; s._monsterStrikeRecoil(g, { x: fx, y: fy }); }
++      prev = { px: g.px, py: g.py };
++      s.tick(fox);
++      phasesSeen.add(guardianPhase(g));
++      bad = judge(g, prev);
++      t = i;
++    }
++    check("F-GAME-114 full-fight replay: one fox circling the Hall, strikes landing every 10 ticks, hp falling through all three phases — no tick leaves the body in the wall set",
++      bad === null && phasesSeen.has(1) && phasesSeen.has(2) && phasesSeen.has(3), bad || `phases=${[...phasesSeen]} ticks=${t}`);
++  }
++
++  // (h) HARDCORE ceiling (3.16875 cells/tick): the rush and pursuit lines again — the sweep must hold at the faster mode.
++  {
++    const prevMode = monsterCeilingMode();
++    setMonsterCeilingMode("hardcore");
++    try {
++      let bad = null;
++      for (const hp of [20, 10]) {
++        const { s, g } = newHall(29, 20, hp);
++        g.boss = { state: "wind", t: 0, slamTick: -1, slamCell: null, rushDir: null };
++        g.engaged = true; g.heading = Math.PI;
++        const fox = foxAt(21, 20);
++        for (let i = 0; i < 12 && !bad; i++) { const prev = { px: g.px, py: g.py }; s.tick(fox); bad = judge(g, prev); }
++        const h = newHall(24, 15, hp);
++        const hf = foxAt(28, 15);
++        for (let i = 0; i < 120 && !bad; i++) { const prev = { px: h.g.px, py: h.g.py }; h.s.tick(hf); bad = judge(h.g, prev); }
++      }
++      check("F-GAME-114 hardcore ceiling (3.16875): rush-west across the pillar's row and pursuit round it, at phases 2 and 3 — no tick tunnels or enters the wall set",
++        bad === null && MONSTER_SPEED_CEILING === MONSTER_CEILING_HARDCORE, bad || "ok");
++    } finally { setMonsterCeilingMode(prevMode); }
++  }
++
++  // (i) PLACEMENT SWEEP: guardian starts x fox cells, every free-ish Hall cell on a 3-cell lattice, 3 phases, normal ceiling. Deterministic — no RNG.
++  {
++    let bad = null, runs = 0, ticks = 0, firstBad = "";
++    for (const [, hp] of PHASES) {
++      for (let sx = 21; sx <= 30 && !bad; sx += 3) for (let sy = 14; sy <= 21 && !bad; sy += 3) {
++        if (cellInWall(sx, sy)) continue;
++        for (let fx = 21; fx <= 30 && !bad; fx += 3) for (let fy = 14; fy <= 21 && !bad; fy += 3) {
++          if (cellInWall(fx, fy) || (fx === sx && fy === sy)) continue;
++          const { s, g } = newHall(sx, sy, hp);
++          const fox = foxAt(fx, fy);
++          runs++;
++          for (let i = 0; i < 60; i++) {
++            const prev = { px: g.px, py: g.py };
++            s.tick(fox); ticks++;
++            bad = judge(g, prev);
++            if (bad) { firstBad = `start ${sx},${sy} fox ${fx},${fy} hp ${hp} tick ${i}: ${bad}`; break; }
++          }
++        }
++      }
++    }
++    check(`F-GAME-114 placement sweep: ${runs} staged pursuits (3 phases x guardian/fox lattice), ${ticks} judged ticks — the body is never in, nor crosses, the wall set`,
++      bad === null && runs > 100, firstBad || `runs=${runs}`);
++  }
++
++  // Non-regression: shipped behaviour on open ground and the F-GAME-51 / F-GAME-96 / F-GAME-61 contracts.
++  // (Measured on demo148: the guardian's recoil impulse 2.0 x 0.5 = 1.0 is cancelled inside the same tick by its own
++  // accel A = 1.0, so recoil alone displaces it by 0 on shipped code too — the recoil pins above are GUARDS, not
++  // reproductions. What the recoil contract pins is the impulse itself, unchanged.)
++  {
++    const { s, g } = newHall(27, 19, 30);
++    s.tick(foxAt(27, 19 + 3)); // wake
++    const px0 = g.px, py0 = g.py;
++    s._monsterStrikeRecoil(g, { x: 27, y: 19 + 4 }); // fox south -> kick north on open ground
++    check("F-GAME-96 non-regression: the guardian's recoil still kicks velocity away from the blow at 2.0 x 0.5 and writes no position at the strike instant",
++      Math.abs(g.vy - (-1.0)) < 1e-9 && Math.abs(g.vx) < 1e-9 && g.px === px0 && g.py === py0, `v=${g.vx},${g.vy} p=${g.px},${g.py}`);
++  }
++  {
++    const { s, g } = newHall(27, 19, 30);
++    let maxV = 0;
++    for (let i = 0; i < 60; i++) { s.tick(foxAt(29, 17)); maxV = Math.max(maxV, Math.hypot(g.vx || 0, g.vy || 0)); }
++    check("F-GAME-51 non-regression: the guardian's speed never exceeds the active ceiling on any tick of an open-ground pursuit",
++      maxV <= MONSTER_SPEED_CEILING + 1e-9 && maxV > 0, `maxV=${maxV}`);
++  }
++  check("F-GAME-114: the fix writes no ceilings — MONSTER_CEILING_NORMAL 1.939275 / MONSTER_CEILING_HARDCORE 3.16875 stand",
++    Math.abs(MONSTER_CEILING_NORMAL - 1.939275) < 1e-9 && Math.abs(MONSTER_CEILING_HARDCORE - 3.16875) < 1e-9);
++}
++
+ console.log(`\n${pass} passed, ${fail} failed`);
+ process.exit(fail ? 1 : 0);

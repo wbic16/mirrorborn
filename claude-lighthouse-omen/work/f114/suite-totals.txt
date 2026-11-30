@@ -1,0 +1,3 @@
+demo148 @ 50a1987 base suite (node test3.mjs, assets built via build3.py --lite in a detached worktree): 2311 passed, 0 failed
+demo148 code + the committed pins (test3.mjs @ 7fb566e run against demo148's world.js): 2328 passed, 14 failed
+demo149 @ 7fb566e (node test3.mjs): 2342 passed, 0 failed
