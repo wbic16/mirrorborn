@@ -1,21 +1,21 @@
 [
  {
-  "t": 295,
+  "t": 251,
   "k": "NAV",
   "v": "http://127.0.0.1:8762/index.html"
  },
  {
-  "t": 25313,
+  "t": 25191,
   "k": "FRAME-NAV",
   "v": "http://127.0.0.1:8762/index.html"
  },
  {
-  "t": 26919,
+  "t": 26929,
   "k": "BLOCKED",
   "v": "GET https://phext.tech/api/v2/version"
  },
  {
-  "t": 27652,
+  "t": 27842,
   "k": "BOOTED",
   "v": {
    "stamp": "NF_SHIP_EE:1630",
@@ -28,12 +28,12 @@
     "realm": "nova"
    },
    "yaw": 2.356194490192345,
-   "scheme": "AWEF",
+   "scheme": "WASD",
    "hp": 20
   }
  },
  {
-  "t": 27666,
+  "t": 27858,
   "k": "CLICK-BEGIN",
   "v": {
    "x": 632.5,
@@ -42,17 +42,17 @@
   }
  },
  {
-  "t": 27910,
+  "t": 28157,
   "k": "BLOCKED",
-  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796017399827&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=10"
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796017801990&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=11"
  },
  {
-  "t": 27934,
+  "t": 28189,
   "k": "BLOCKED",
-  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796017399827&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1016774501.1"
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796017801990&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1152632107.1"
  },
  {
-  "t": 28530,
+  "t": 28775,
   "k": "AFTER-SPLASH",
   "v": {
    "splash": false,
@@ -61,8 +61,8 @@
   }
  },
  {
-  "t": 28532,
-  "k": "DRIVER-ERROR",
-  "v": "Error: SyntaxError: Invalid or unexpected token"
+  "t": 58623,
+  "k": "HEIGHTMAP",
+  "v": "21: 14 14 13 13 13 13 17 18 17 12 12 13 13 13 15 14 14 14 14 14 14 \n22: 14 14 13 13 13 16 18 18 18 13 13 13 13 14 14 14 14 14 14 13 13 \n23: 14 14 14 13 13 17 17 18 17 14 14 14 14 14 14 14 14 14 13 13 13 \n24: 15 14 18 19 19 18 17 16 21 21 21 21 21 21 21 22 21 21 20 20 20 \n25: 15 15 19 19 19 19 18 14 21 22 22 22 22 22 22 22 22 21 20 20 20 \n26: 15 17 18 19 19 18 17 14 21 22 22 22 22 22 22 22 22 21 21 20 20 \n27: 15 18 18 18 14 14 14 14 22 22 22 22 22 22 22 22 22 21 21 20 20 "
  }
 ]

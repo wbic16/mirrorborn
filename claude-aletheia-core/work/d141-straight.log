@@ -1,0 +1,58 @@
+250 NAV http://127.0.0.1:8762/index.html
+25228 FRAME-NAV http://127.0.0.1:8762/index.html
+26971 BLOCKED GET https://phext.tech/api/v2/version
+27783 BOOTED {"stamp":"NF_SHIP_EE:1630","title":"Nova Fox (EE1630)","splash":true,"pos":{"x":8.5,"y":18.0001,"z":8.5,"realm":"nova"},"yaw":2.356194490192345,"scheme":"AWEF","hp":20}
+27796 CLICK-BEGIN {"x":632.5,"y":336,"text":"begin"}
+28111 BLOCKED POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za208zd9289043083xf1&_p=1796018177483&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=
+28162 BLOCKED POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za208zd9289043083xf1&_p=1796018177483&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=242844524.
+28666 AFTER-SPLASH {"splash":false,"introOpen":false,"toast":"Nova Prime! Welcome Home, Fox. Your items are on the left."}
+28690 START-KIT {"dig":{"materials":{},"selected":0,"tokens":0,"credits":0,"sold":0},"equip":{"weapon":null,"ownsSword":false,"ownsLance":false},"tick":3}
+28694 ARM armed
+28695 LEG surface->shaft
+29035 POS {"x":9.967013221682626,"y":18.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+31260 POS {"x":17.6999,"y":16.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+32505 POS {"x":22.716220157089797,"y":16.0001,"z":8.570222890124656,"realm":"nova","hp":20,"ph":"running"}
+33160 POS {"x":24.29555670449369,"y":15.677295690840968,"z":10.59054694363138,"realm":"nova","hp":20,"ph":"running"}
+33198 BLOCKED POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za200zd9289043083xf1&_p=1796018177483&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=
+33211 BLOCKED POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za200zd9289043083xf1&_p=1796018177483&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae
+38209 POS {"x":36.68709150082656,"y":14.0001,"z":21.6999,"realm":"nova","hp":20,"ph":"running"}
+39064 POS {"x":37.38408176714643,"y":14.0001,"z":21.6999,"realm":"nova","hp":20,"ph":"running"}
+39838 POS {"x":38.37772380696344,"y":14.0001,"z":22.106867245736662,"realm":"nova","hp":20,"ph":"running"}
+43268 STUCK {"p":{"x":38.58784281908506,"y":14.0001,"z":23.6999,"realm":"nova"},"wall":{"x":38,"yFrom":12,"cols":{"23":"2170005000000","24":"3333332221700","25":"333333222200","26":"333333222200"}}}
+44160 POS {"x":38.649159096675206,"y":15.15168657121437,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+44316 POS {"x":38.66091902715523,"y":15.1999,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+44751 POS {"x":38.672678957635256,"y":14.969899999999999,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+45374 POS {"x":38.719718679555356,"y":15.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+46982 BLOCKED GET https://phext.tech/api/v2/version
+49919 POS {"x":39.010624079817326,"y":15.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+58046 POS {"x":39.56283513545761,"y":16.0701,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+64002 POS {"x":39.977984201241036,"y":16.14421171974514,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+65800 POS {"x":40.1029334625913,"y":16.2601,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+67006 BLOCKED GET https://phext.tech/api/v2/version
+70914 POS {"x":40.453485230169434,"y":15.650099999999998,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+71400 POS {"x":40.492375320300525,"y":16.186142729481528,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+72523 POS {"x":40.54997545981412,"y":15.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+72970 POS {"x":40.59138217502307,"y":16.226488569828014,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+78382 POS {"x":40.96146718706123,"y":15.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+80654 POS {"x":41.108783836162075,"y":15.90305411958454,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+81438 POS {"x":41.14856768099843,"y":16.061405709709828,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+81992 HP-DROP {"from":20,"to":17,"p":{"x":41.40322512376821,"y":15.133043370013217,"z":23.6999,"realm":"nova"},"tick":82,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":19,"gy":11,"fightTicks":17,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"It lunges — and connects."}
+82665 POS {"x":42.39539634111231,"y":15.0001,"z":23.6999,"realm":"nova","hp":17,"ph":"running"}
+83946 HP-DROP {"from":17,"to":14,"p":{"x":43.78606782473368,"y":15.120099999999999,"z":23.6999,"realm":"nova"},"tick":85,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":19,"gy":11,"fightTicks":20,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"A spit of dark catches you."}
+84099 POS {"x":44.15657623163341,"y":15.0101,"z":23.6999,"realm":"nova","hp":14,"ph":"running"}
+86505 POS {"x":47.04358672472807,"y":15.0001,"z":23.6999,"realm":"nova","hp":14,"ph":"running"}
+86976 BLOCKED GET https://phext.tech/api/v2/version
+87782 HP-DROP {"from":14,"to":11,"p":{"x":47.900615978404936,"y":15.0001,"z":23.6999,"realm":"nova"},"tick":91,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":22,"gy":11,"fightTicks":26,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"It lunges — and connects."}
+87782 POS {"x":47.900615978404936,"y":15.0001,"z":23.6999,"realm":"nova","hp":11,"ph":"running"}
+88254 POS {"x":49.091046229181686,"y":14.6701,"z":23.6999,"realm":"nova","hp":11,"ph":"running"}
+88445 POS {"x":49.091046229181686,"y":14.6701,"z":23.6999,"realm":"nova","hp":11,"ph":"running"}
+89737 HP-DROP {"from":11,"to":8,"p":{"x":51.37668474402558,"y":14.0001,"z":23.6999,"realm":"nova"},"tick":94,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":23,"gy":11,"fightTicks":29,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"A spit of dark catches you."}
+92164 POS {"x":49.695694723125406,"y":14.0001,"z":23.6999,"realm":"nova","hp":8,"ph":"running"}
+93635 HP-DROP {"from":8,"to":5,"p":{"x":48.52875359846848,"y":14.0001,"z":23.6999,"realm":"nova"},"tick":100,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":25,"gy":10,"fightTicks":35,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"It lunges — and connects."}
+93788 POS {"x":48.287220011185546,"y":15.140099999999999,"z":23.6999,"realm":"nova","hp":5,"ph":"running"}
+95636 POS {"x":45.816767031122005,"y":15.0001,"z":23.6999,"realm":"nova","hp":5,"ph":"running"}
+96027 HP-DROP {"from":5,"to":1,"p":{"x":45.51078666399363,"y":15.0001,"z":23.6999,"realm":"nova"},"tick":103,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":22,"gy":11,"fightTicks":38,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"It lunges — and connects."}
+99586 HP-DROP {"from":1,"to":-2,"p":{"x":41.26027474657253,"y":15.0001,"z":23.6999,"realm":"nova"},"tick":109,"warded":false,"near":[{"id":5,"kind":"surface","hp":3,"gx":20,"gy":10,"fightTicks":44,"fightStage":2,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":6,"kind":"guardian","hp":30,"gx":27,"gy":19,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":11,"kind":"wisp","hp":2,"gx":9,"gy":6,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":"Oh no!! Fox, hold on. I'm getting you out of here. Stay with me...please."}
+99588 DEAD {"p":{"x":41.26027474657253,"y":15.0001,"z":23.6999,"realm":"nova"},"yaw":2.356194490192345,"hp":-2,"dead":true,"ph":"running","splash":false,"tick":109}
+99590 LEG-INCOMPLETE {"leg":"surface->shaft","p":{"x":41.26027474657253,"y":15.0001,"z":23.6999,"realm":"nova"},"hp":-2,"ph":"running"}
+102104 END {"p":{"x":8.5,"y":18.0001,"z":8.5,"realm":"nova"},"hp":10,"ph":"running","elapsed":73382.59999990463,"quest":false,"rec":null,"verify":{"ok":false,"finishMs":null,"splits":[],"errors":["not a recording object"]},"boss":{"alive":true,"hp":30,"phase":1,"boss":{"state":"guard","slamTick":-1},"cell":{"gx":27,"gy":19}}}
