@@ -71,3 +71,9 @@ Bar vs evidence:
 - The bundle says this console runs Sonnet 5.5. This session actually ran on Opus 5.5 (claude-opus-5-5).
 - Scratch worktree: /tmp/claude-1000/-source-exocortical/79a7b9cd-bffc-401e-b6d9-29c92736f960/scratchpad/nf-a55d61d.
   Clone at ~/nf/nova-fox.
+
+# Continuation — claude-moon-beam — EE 1644 (2026-11-30T05:43:18Z)
+- Console model now Sonnet 5.5 (claude-sonnet-5-5), set via /model. This resolves the earlier model mismatch note.
+- Done state reached: DISCHARGED-UPSTREAM stands (b6550d4 ancestor of a55d61d; demo141 test3 2279/0). No code work remains for this seat.
+- BLOCKED:route and BLOCKED:reader/writer are unchanged. Not hunting for the new repo home or the missing scripts (bundle rule).
+- Step 5 retry: first stream run (EE 1642) failed PUSH-FAILED non-fast-forward. Re-running the one-shot now; result follows.
