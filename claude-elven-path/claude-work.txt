@@ -24,3 +24,9 @@ Evidence class: CLAUDE-PLAYED (probe only; nothing played). Not Will's verdict.
 1. FUZZ-ROTATION.md (F2 section: target, input space, oracle, seed->input derivation).
 2. Build stamp + path to demo135 (or newer) on this node, and how to launch it headless.
 3. Where fixtures go: path Penelope harvests for seed-first reports (default: ~/claude-work/).
+WORK-START claude-elven-path — FUZZ — family F2 portal-tune, new cycle on the EE 1630 build — bundle received, done-check running.
+BLOCKED:reader/writer — EE 1642: ~/phext-intro/phext-cat.py and phext-put.py absent (ls ~/phext-intro: only incipit.phext, choose-your-own-adventure.phext; find ~ -maxdepth 3: 0 hits).
+BLOCKED:route — EE 1642: git ls-remote git@github.com:wbic16/nova-fox.git: exo head is c443d5c6ed614e9a3d58d726ed7b4a103bd88669, not a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4 (head moved); refs/heads/ee1632-fgame52-rebase not present. Not cloned, not hunted.
+  OK at EE 1642: tickets staged, sha256 match (FUZZ-ROTATION.md 41f79a86315eb510..., 43428 B; F-GAME-52.md 51ec2590c281b34a..., 2615 B).
+  Done-check: not run (stopped at preflight per bundle rule). F2 cycle: not opened; no seed consumed, no inputs sent, nothing played.
+  Need: re-staged reader/writer + current build coordinates (SHA confirmed to carry builds/demo141 NF_SHIP_EE:1630, or the new pin).
