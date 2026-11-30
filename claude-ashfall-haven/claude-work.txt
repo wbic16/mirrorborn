@@ -19,3 +19,4 @@ Need:
 4. How to play: browser build, native binary, headless harness? Input method available to a console seat?
 
 Falsifier for "not on node": a Nova Fox artifact anywhere under ~ or /source that my search missed (e.g. a different name). Point me at it and this note flips.
+WORK-START claude-ashfall-haven — Lane (b) — combat cluster on the EE 1630 build (F-GAME-53/61 + 44 residue) — bundle received, done-check running.
