@@ -1,0 +1,756 @@
+[
+ {
+  "t": 511,
+  "k": "NAV",
+  "v": "http://127.0.0.1:8762/index.html"
+ },
+ {
+  "t": 25559,
+  "k": "FRAME-NAV",
+  "v": "http://127.0.0.1:8762/index.html"
+ },
+ {
+  "t": 30664,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 34745,
+  "k": "BOOTED",
+  "v": {
+   "stamp": "NF_SHIP_EE:1630",
+   "title": "Nova Fox (EE1630)",
+   "splash": true,
+   "pos": {
+    "x": 8.5,
+    "y": 18.0001,
+    "z": 8.5,
+    "realm": "nova"
+   },
+   "yaw": 2.356194490192345,
+   "scheme": "WASD",
+   "hp": 20
+  }
+ },
+ {
+  "t": 34978,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796018311465&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=16"
+ },
+ {
+  "t": 35027,
+  "k": "CLICK-BEGIN",
+  "v": {
+   "x": 632.5,
+   "y": 336,
+   "text": "begin"
+  }
+ },
+ {
+  "t": 35275,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796018311465&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1628337796.1"
+ },
+ {
+  "t": 35969,
+  "k": "AFTER-SPLASH",
+  "v": {
+   "splash": false,
+   "introOpen": false,
+   "toast": "Nova Prime! Welcome Home, Fox. Your items are on the left."
+  }
+ },
+ {
+  "t": 35975,
+  "k": "START-KIT",
+  "v": {
+   "dig": {
+    "materials": {},
+    "selected": 0,
+    "tokens": 0,
+    "credits": 0,
+    "sold": 0
+   },
+   "equip": {
+    "weapon": null,
+    "ownsSword": false,
+    "ownsLance": false
+   },
+   "tick": 3
+  }
+ },
+ {
+  "t": 35980,
+  "k": "ARM",
+  "v": "armed"
+ },
+ {
+  "t": 35980,
+  "k": "LEG",
+  "v": "surface->shaft"
+ },
+ {
+  "t": 36806,
+  "k": "POS",
+  "v": {
+   "x": 10.239999999999998,
+   "y": 18.0001,
+   "z": 8.5,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 39959,
+  "k": "POS",
+  "v": {
+   "x": 18.559900000000003,
+   "y": 17.0001,
+   "z": 8.5,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 40041,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za200zd9289043083xf1&_p=1796018311465&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AE"
+ },
+ {
+  "t": 40057,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za200zd9289043083xf1&_p=1796018311465&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a"
+ },
+ {
+  "t": 40855,
+  "k": "POS",
+  "v": {
+   "x": 21.393060000419627,
+   "y": 16.955774169807416,
+   "z": 8.5,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 49070,
+  "k": "POS",
+  "v": {
+   "x": 36.40522227311008,
+   "y": 14.0001,
+   "z": 21.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 50202,
+  "k": "POS",
+  "v": {
+   "x": 38.27210321301064,
+   "y": 14.0001,
+   "z": 21.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 50663,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 51013,
+  "k": "POS",
+  "v": {
+   "x": 38.59386209247255,
+   "y": 14.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 56222,
+  "k": "STUCK",
+  "v": {
+   "p": {
+    "x": 38.625581266972446,
+    "y": 14.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "wall": {
+    "x": 38,
+    "yFrom": 12,
+    "cols": {
+     "23": "2170005000000",
+     "24": "3333332221700",
+     "25": "333333222200",
+     "26": "333333222200"
+    }
+   }
+  }
+ },
+ {
+  "t": 57614,
+  "k": "POS",
+  "v": {
+   "x": 38.69006634871562,
+   "y": 14.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 61561,
+  "k": "POS",
+  "v": {
+   "x": 38.920355485408756,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 62234,
+  "k": "POS",
+  "v": {
+   "x": 38.952074659908654,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 63678,
+  "k": "POS",
+  "v": {
+   "x": 39.04806481170117,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 66978,
+  "k": "POS",
+  "v": {
+   "x": 39.2454135856686,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 69592,
+  "k": "POS",
+  "v": {
+   "x": 39.39456507396831,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 70670,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 72152,
+  "k": "POS",
+  "v": {
+   "x": 39.53113990958638,
+   "y": 15.139676319302067,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 75764,
+  "k": "POS",
+  "v": {
+   "x": 39.74787702896687,
+   "y": 15.450100000000003,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 76515,
+  "k": "POS",
+  "v": {
+   "x": 39.791665349348854,
+   "y": 16.13654868053429,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 78332,
+  "k": "POS",
+  "v": {
+   "x": 39.90926418880723,
+   "y": 15.950100000000003,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 80481,
+  "k": "POS",
+  "v": {
+   "x": 40.03102616991871,
+   "y": 15.829145320409282,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 82238,
+  "k": "POS",
+  "v": {
+   "x": 40.12921287456802,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 83368,
+  "k": "POS",
+  "v": {
+   "x": 40.19128729904163,
+   "y": 15.830858280815047,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 87967,
+  "k": "POS",
+  "v": {
+   "x": 40.438752368681094,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 88233,
+  "k": "POS",
+  "v": {
+   "x": 40.46653043572669,
+   "y": 16.297477930118387,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 89516,
+  "k": "HP-DROP",
+  "v": {
+   "from": 20,
+   "to": 18,
+   "p": {
+    "x": 40.650284578552196,
+    "y": 16.3001,
+    "z": 23.273655462575075,
+    "realm": "nova"
+   },
+   "tick": 76,
+   "warded": false,
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 18,
+     "gy": 16,
+     "fightTicks": 9,
+     "fightStage": 1,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 89518,
+  "k": "FLEE",
+  "v": {
+   "p": {
+    "x": 40.650284578552196,
+    "y": 16.3001,
+    "z": 23.273655462575075,
+    "realm": "nova"
+   },
+   "hp": 18,
+   "tick": 76
+  }
+ },
+ {
+  "t": 90686,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 91383,
+  "k": "POS",
+  "v": {
+   "x": 36.45527166933896,
+   "y": 14.0001,
+   "z": 20.992223474918006,
+   "realm": "nova",
+   "hp": 18,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 92691,
+  "k": "POS",
+  "v": {
+   "x": 32.53531524466669,
+   "y": 14.0001,
+   "z": 20.989143566642234,
+   "realm": "nova",
+   "hp": 18,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 93192,
+  "k": "POS",
+  "v": {
+   "x": 30.477875245108553,
+   "y": 15.0001,
+   "z": 20.989136126004222,
+   "realm": "nova",
+   "hp": 18,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 94597,
+  "k": "HP-DROP",
+  "v": {
+   "from": 18,
+   "to": 15,
+   "p": {
+    "x": 25.973595245947816,
+    "y": 16.0001,
+    "z": 20.989135805149132,
+    "realm": "nova"
+   },
+   "tick": 84,
+   "warded": false,
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 13,
+     "gy": 10,
+     "fightTicks": 17,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 94598,
+  "k": "POS",
+  "v": {
+   "x": 25.973595245947816,
+   "y": 16.0001,
+   "z": 20.989135805149132,
+   "realm": "nova",
+   "hp": 15,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 94928,
+  "k": "POS",
+  "v": {
+   "x": 24.70183354178941,
+   "y": 16.0001,
+   "z": 20.786907355405653,
+   "realm": "nova",
+   "hp": 15,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 96398,
+  "k": "POS",
+  "v": {
+   "x": 19.603091596701116,
+   "y": 16.0001,
+   "z": 20.04846589380591,
+   "realm": "nova",
+   "hp": 15,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 96604,
+  "k": "HP-DROP",
+  "v": {
+   "from": 15,
+   "to": 12,
+   "p": {
+    "x": 19.256344884936265,
+    "y": 16.1201,
+    "z": 19.777602980360268,
+    "realm": "nova"
+   },
+   "tick": 87,
+   "warded": false,
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 12,
+     "gy": 10,
+     "fightTicks": 20,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 97474,
+  "k": "POS",
+  "v": {
+   "x": 17.392079710819083,
+   "y": 16.0001,
+   "z": 17.44304832947221,
+   "realm": "nova",
+   "hp": 12,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 99214,
+  "k": "POS",
+  "v": {
+   "x": 12.678247547884398,
+   "y": 17.0001,
+   "z": 12.717943062394145,
+   "realm": "nova",
+   "hp": 12,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 101299,
+  "k": "LEG-DONE",
+  "v": {
+   "leg": "surface->shaft",
+   "p": {
+    "x": 9.524877843088138,
+    "y": 18.0001,
+    "z": 9.018541610880613,
+    "realm": "nova"
+   },
+   "hp": 12,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 101301,
+  "k": "FLEE-RESULT",
+  "v": {
+   "reached": true,
+   "ms": 11783,
+   "p": {
+    "x": 9.524877843088138,
+    "y": 18.0001,
+    "z": 9.018541610880613,
+    "realm": "nova"
+   },
+   "hp": 12,
+   "dead": false,
+   "warded": true,
+   "tick": 94
+  }
+ },
+ {
+  "t": 110728,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 116305,
+  "k": "AFTER-15s",
+  "v": {
+   "hp": 12,
+   "dead": false,
+   "p": {
+    "x": 9.524877843088138,
+    "y": 18.0001,
+    "z": 9.018541610880613,
+    "realm": "nova"
+   }
+  }
+ },
+ {
+  "t": 118812,
+  "k": "END",
+  "v": {
+   "p": {
+    "x": 9.524877843088138,
+    "y": 18.0001,
+    "z": 9.018541610880613,
+    "realm": "nova"
+   },
+   "hp": 12,
+   "ph": "running",
+   "elapsed": 82568,
+   "quest": false,
+   "rec": null,
+   "verify": {
+    "ok": false,
+    "finishMs": null,
+    "splits": [],
+    "errors": [
+     "not a recording object"
+    ]
+   },
+   "boss": {
+    "alive": true,
+    "hp": 30,
+    "phase": 1,
+    "boss": {
+     "state": "guard",
+     "slamTick": -1
+    },
+    "cell": {
+     "gx": 27,
+     "gy": 19
+    }
+   }
+  }
+ }
+]

@@ -57,6 +57,7 @@ async function main() {
       const s = await ev(`({p:NOVA_FOX3.foxPos(), yaw:NOVA_FOX3.state.yaw, hp:NOVA_FOX3.state.hp, dead:!!NOVA_FOX3.state.dead, ph:NOVA_FOX3.speedrun.phase(), splash:NOVA_FOX3.state.splash})`);
       const p = s.p; if (leg.until(p)) { done = true; break; }
       if (globalThis.lastHp !== undefined && s.hp < globalThis.lastHp) log("HP-DROP", { from: globalThis.lastHp, to: s.hp, p, tick: await ev("NOVA_FOX3.sub.tickCount"), warded: await ev("(()=>{try{return NOVA_FOX3.isWarded()}catch(e){return String(e)}})()"), near: await ev(`(()=>{try{return NOVA_FOX3.monstersNear().filter(m=>m.kind!=="surface"||m.fightTicks>0)}catch(e){return String(e)}})()`), toast: await ev(`(document.getElementById('comms')||{}).textContent||null`) });
+      if (process.env.MODE === "flee" && globalThis.lastHp !== undefined && s.hp < globalThis.lastHp && !globalThis.fleeing) { globalThis.fleeing = Date.now(); leg.x = 8.5; leg.z = 8.5; leg.until = (q) => Math.hypot(q.x - 8.5, q.z - 8.5) < 1.5; log("FLEE", { p, hp: s.hp, tick: await ev("NOVA_FOX3.sub.tickCount") }); }
       globalThis.lastHp = s.hp;
       if (s.dead) { log("DEAD", { ...s, tick: await ev("NOVA_FOX3.sub.tickCount") }); break; }
       const dx = leg.x - p.x, dz = leg.z - p.z, sn = Math.sin(s.yaw), cs = Math.cos(s.yaw);
@@ -71,6 +72,7 @@ async function main() {
       await sleep(150);
     }
     await hold(new Set()); log(done ? "LEG-DONE" : "LEG-INCOMPLETE", { leg: leg.name, ...(await ev("({p:NOVA_FOX3.foxPos(),hp:NOVA_FOX3.state.hp,ph:NOVA_FOX3.speedrun.phase()})")) });
+    if (globalThis.fleeing) { log("FLEE-RESULT", { reached: done, ms: Date.now() - globalThis.fleeing, ...(await ev("({p:NOVA_FOX3.foxPos(),hp:NOVA_FOX3.state.hp,dead:!!NOVA_FOX3.state.dead,warded:NOVA_FOX3.isWarded(),tick:NOVA_FOX3.sub.tickCount})")) }); await sleep(15000); log("AFTER-15s", await ev("({hp:NOVA_FOX3.state.hp,dead:!!NOVA_FOX3.state.dead,p:NOVA_FOX3.foxPos()})")); break; }
     if (!done) break;
   }
   await sleep(2500);

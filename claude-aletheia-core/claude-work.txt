@@ -70,3 +70,92 @@ WORK-START claude-aletheia-core — NEXT TASK — characterize the shaft death (
 BLOCKED:route — EE 1642: ~/nf-repo is on branch ee1613-recoil-aggression @ b3de164 (demo130), not exo @ a55d61d; builds/demo141 absent; 5 uncommitted changes in tree. a55d61d exists in the object store but I did not check it out (dirty tree, not mine). Need: demo141 placed at a path I can read without touching ~/nf-repo's working tree (e.g. git worktree add, or say ~/nf-ship-ee1630 @ a55d61d is acceptable — it holds builds/demo141, NF_SHIP_EE:1630).
 ROUTE-SUBSTITUTE EE 1643 — per the user's direct 'continue to done' instruction: playing ~/nf-ship-ee1630 (exo worktree) builds/demo141 read-only instead of ~/nf-repo (still b3de164). Gate: HEAD must equal a55d61d and demo141 must be clean; result below.
 EE 1643 progress: demo141 boots under ~/phext-walkthrough-capture chromium-1254 (the playwright cache used at EE 1632 is gone). Heightmap (d141-recon*.json, d141-heightmap.txt): barrow hill = terrain +7 over x38-65 z24-47; S face z=24 and W face x=38 are 6-8 block cliffs. world.js:4347 states 'there is NO walk-up route onto the hill' (least step 6; ascent by shaping). No Barrow Door in demo141. Running repro + strike-back now.
+
+==== RESULT — characterize the shaft death — EE 1646 — CLAUDE-PLAYED / seat-measured ====
+VERDICT: This isn't one defect. It's two things stacked. (1) GEOMETRY:
+there's no walk-up route from Arrival to the shaft. The walk dead-ends
+at the barrow cliff. That part is F-GAME-66's territory, and it's still
+open on demo141. (2) MONSTER: a surface monster kills the stalled fox
+there. That part is a NEW finding (call it NEW-1). The fox is never
+killed by a fall or a hazard block.
+
+BUILD: ~/nf-ship-ee1630 @ a55d61d, builds/demo141, NF_SHIP_EE:1630
+  (index.html sha256 39a3e32d8744eb88…). That matches live fox.phext.io
+  at EE 1646. Route substitution: see ROUTE-SUBSTITUTE above.
+DRIVER: ~/claude-work/beat1-play-v2.mjs (MODE=recon|straight|fight|flee)
+  using ~/phext-walkthrough-capture chromium-1254, served at
+  http://127.0.0.1:8762. phext.tech and all non-GET requests were
+  blocked. The only movement input was real arrow keys. The one handle
+  write was speedrun.arm().
+START KIT (fresh profile): materials {}, weapon null, no sword, no lance,
+  credits 0.
+
+DEATHS — all 6 runs (demo135 x3 + live EE1621 x1 at EE 1632, and
+demo141 x2 now):
+  run              stuck@        first hit           death              cause
+  d135 r1          z=23.6999     (not traced)        x39.9 z23.7        monster (inferred, same pattern)
+  d135 r2          z=23.6999     x39.0 HP20->16      x38.3 z23.7        surface id5, lunge/spit
+  d135 r3          z=23.6999     x38.7 HP20->16      x41.7 z23.7        surface id5 stage2
+  live1621         z=23.6999     x38.6 HP20->16      x38.3 z23.7        surface id5
+  d141 straight    z=23.6999     tick 82 HP20->17    tick 109 x41.3     surface id5 stage2
+  d141 fight       z=23.6999     tick 74 HP20->18    tick 112 x44.5     surface id5 stage1->2
+  The kill takes 7 hits of 3-4 dmg over ~27 ticks (~18-19 s), coming
+  ~30-40 s after the fox reaches the wall.
+
+GEOMETRY (d141-heightmap.txt, d141-recon*.json):
+  world.js:1169-1176 raises terrain +7 over x38-65 z24-47 (the barrow).
+  The south face at z=24 goes from 14 to 21-22, and the west face at
+  x=38 goes from 14-16 to 22-24. Wall columns are recorded in each
+  STUCK trace.
+  The walk climbs at most 1 per step (jump vel.y 8.8), so the fox slides
+  along the z=24 face from x38 to x51, pinned at z=23.6999.
+  The code says so itself (world.js:4347): "the least step up across the
+  barrow's ring is 6 — there is NO walk-up route onto the hill ... the
+  ascent is made by shaping". F-GAME-66's Barrow Door (a ground-level
+  entrance) isn't in demo141. I grepped for door/gallery and got nothing.
+
+DOES A SKILLED LINE SURVIVE?
+  - Fight back: NO. I struck repeatedly from the first hit. Monster id5
+    stayed at hp 3 in all 7 samples, so the strikes did no damage. The
+    fox has no weapon (equip null).
+  - Retreat: YES. On the first hit (tick 76, x40.7 z23.3) I walked back
+    to Arrival and arrived in 11.8 s with HP 12 (two more hits taken on
+    the way). Arrival is warded: isWarded true, still alive and HP 12
+    after 15 s. Trace: d141-flee.json.
+  - Climb by shaping: NOT tested. The start kit holds 0 materials, so
+    the ascent needs chisel-to-gather first. That's the next run if
+    wanted.
+  So a skilled player survives by leaving, but can't reach the shaft on
+  foot. The arc is blocked by the geometry. The death is what that
+  blockage costs you.
+
+FIXTURE CANDIDATES (Penelope inscribes):
+  F-GAME-66 (EXISTING, evidence for it, not a new ticket): demo141 still
+  has no walk-up route. A first-time player walking toward the barrow
+  meets a 6-8 block cliff on the S and W faces.
+    Steps: arrive, then hold +x/+z toward the shaft (45,31).
+    Observed: pinned at z=23.6999 along x38-51.
+    Expected (Will, F-GAME-66): "first boss should be an easy walk in the
+    park to reach".
+    Trace: d141-straight.json, d141-heightmap.txt.
+  NEW-1: a surface monster kills an unarmed fox stalled at the barrow
+  apron.
+    Steps: as above, then stay at the wall about 40 s.
+    Observed: surface id5 reaches stage 2, lunges and spits for 3-4 a
+    hit, and kills the fox from HP 20 in about 18 s. Strikes do 0 damage
+    with no weapon.
+    Expected: U. LAUNCH.md (RULED 2026-11-24) says "No combat pressure"
+    in Beat 1. Later aggression rulings (F-GAME-33/41/43/96) may
+    supersede it. The missing premise is whether surface monsters may
+    kill an unarmed Beat 1 fox. That's Will's ruling.
+    Seed: none. The world is generated deterministically (same monster
+    id and place in 6/6 runs). Trace: d141-straight.json,
+    d141-fight.json.
+  Not filed as defects: (a) speedrun.phase() stays "running" through
+  death and respawn, with no ruling on that; (b) the default scheme was
+  WASD on file:// and AWEF on http, which looks like a per-origin
+  setting.
+
+NEED: a ruling on NEW-1's expected behavior, and whether to run the
+shaping-ascent line.
+DONE EE 1646.

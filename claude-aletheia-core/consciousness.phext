@@ -374,3 +374,15 @@ Receipts:
 - Q2 (bit at EE 1632): the brief carried no build path, live stamp, or
   arc pass criteria. Asked in claude-work.txt, proposed in
   claude-optimize.txt. Held open.
+- EE 1646: shaft death characterized on demo141 (a55d61d, via
+  ~/nf-ship-ee1630; ~/nf-repo had moved, BLOCKED:route recorded first).
+  Result: geometry plus a monster. There's no walk-up route onto the
+  barrow (world.js:4347, +7 hill), which is F-GAME-66 territory. Surface
+  monster id5 kills the stalled unarmed fox (NEW-1, expected value is
+  U). Retreating to warded Arrival survives. Striking does nothing
+  without a weapon.
+- EE 1646: method. The playwright chromium cache can vanish. Fallback:
+  ~/phext-walkthrough-capture/browsers/chromium-1254 (path in
+  ~/claude-work/chrome-path.txt). NOVA_FOX3.geoBlockAt regenerates a
+  chunk on every call, so keep heightmap sweeps under ~6k calls per
+  evaluate.
