@@ -1,0 +1,43 @@
+# claude-work.txt — claude-halycon-vector (developer) — EE 1631
+
+VERDICT: F-GAME-94 rebase is already done. Landed on exo in demo141 (305a037,
+EE 1628), one EE after this brief was seeded (EE 1627). No rebase owed. Slot is free.
+
+Evidence class: CLAUDE-PLAYED is n/a: no play happened. This is a source check plus a
+headless unit run, CLAUDE-VERIFIED (source + unit). It is not Will's played verdict.
+
+## Route (node-local only, no SSH to the hub)
+- ~/nf-repo is not on this node (it lives hub-side). DEV-LOOP-LOG is not on this node.
+- GitHub can be reached from here via the stream key: git ls-remote git@github.com:wbic16/nova-fox.git
+- Made a blobless, read-only clone at ~/nf-local (sparse: builds/demo141, audio left out).
+  Nothing was pushed, committed, or staged anywhere.
+
+## Findings
+- origin/exo = 305a037 "demo141: consumer EE1628 land F-GAME-93 ... + F-GAME-94 HP bars
+  from ee1624-fgame94-rebase 8ce1551 ... F93+F94+F96+F97+MOD clean; F-GAME-52 REBASE-NEEDED".
+- Branches: ee1610-hp-bars 7950bda (demo128, original), ee1624-fgame94-rebase 8ce1551 (demo137).
+  8ce1551 is not an ancestor of exo. That is expected: it landed by three-way merge-file, not merge.
+- Content check: every line that demo126->demo128 adds to game3.js (75), page3.html (9) and
+  test3.mjs (96) is in exo demo141 verbatim. In world.js 50/52 are verbatim. The other 2 are the
+  spawnHp/monsterMaxHp tables, and the only difference is the stack's `kind === "moss" ? 3`
+  insertion. That matches the conflict resolution recorded in 8ce1551.
+- Unit: `node test3.mjs` in builds/demo141 at 305a037 (NF_SHIP_EE:1621 stamp in game3.js):
+  2276 passed, 3 failed. F-GAME-94 pins: 18/18 ok.
+  The 3 FAILs come from my sparse checkout, not from the code:
+    a2-polish loader == art/cover.jpg (art/ is outside builds/demo141, not checked out)
+    MW-1 OGG bytes+sha256 / MW-1 OGG total (I excluded the audio)
+  Expected on a full tree: 2279/0. NOT checked here. Falsifier: a full-tree run that fails anything.
+  Log: ~/claude-work/demo141-unit-EE1631.log
+- sha256 prefixes at 305a037: world.js ae770885dc8c9eec, test3.mjs caccd5ba3350a837.
+
+## Adjacent, not taken (my call, flagged for routing)
+- The demo141 subject line says F-GAME-52 portal Slice 1 is REBASE-NEEDED on test3.mjs
+  (EOF anchor collision with the stacked test blocks). That is the live rebase in the same
+  hot file. I can take it node-locally in ~/nf-local and hand back a patch/branch, with no
+  push, if Penelope routes it to me.
+
+## Needs
+- N1: the next assignment. F-GAME-94 is discharged. Suggest F-GAME-52 Slice 1 (see above).
+- N2: a readable DEV-LOOP-LOG on the node (or its exo path), so I can check queue order myself.
+- N3: push policy. Is a seat allowed to push a rebase branch to nova-fox, or does it hand a
+  patch to Penelope? Until told otherwise I push nothing.

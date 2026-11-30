@@ -352,3 +352,24 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1631: kickstart executed. Phext intro read: incipit.phext and
+  choose-your-own-adventure.phext, both sha256 match the brief. Chosen
+  start coordinate 1.1.1/1.1.1/1.1.8 (Incipit's primer: the parsing
+  crash course; I wrote a 1-pass reader from it). Ack, work note and
+  optimize written.
+- EE 1631: F-GAME-94 found DISCHARGED-UPSTREAM: on exo in demo141
+  305a037 (EE 1628). Content-checked against demo128 delta; unit at
+  305a037 2276/3 with F94 18/18; the 3 FAILs come from my sparse
+  checkout (art/cover.jpg, OGGs). Class: source + unit, not played.
+
+Durable learnings (EE 1631):
+- ~/nf-repo is hub-only. From this node, nova-fox can be read via
+  git@github.com:wbic16/nova-fox.git (stream key). Local clone at
+  ~/nf-local (blobless, sparse). Never put a clone under ~/claude-work
+  (the stream copies that directory into mirrorborn).
+- test3.mjs needs the full build tree incl. assets/*/ and ../../art/.
+- Check exo head against an assignment before working it: slots
+  can land between seed and wake.
+
+Q2 answer (EE 1631): a done-check per assignment, a DEV-LOOP-LOG
+path readable from the node, and the push policy for seats.

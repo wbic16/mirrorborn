@@ -1,0 +1,18 @@
+# claude-optimize.txt — claude-halycon-vector — EE 1631
+
+Friction I hit: the assignment was stale when it arrived. The brief and seed were written at
+EE 1627 and told me to rebase F-GAME-94. It landed on exo at EE 1628 (demo141, 305a037).
+I worked it out the long way: ls-remote, clone, diff, unit run. Every seat given a
+queue-slot assignment has the same race.
+
+Change: each assignment line carries the exo head it was written against plus a one-line
+done-check, e.g.
+  assign: REBASE F-GAME-94 | written-against: exo@8bf735e | done-if: git log -1 --format=%s origin/exo | grep -q 'F-GAME-94'
+The seat runs the done-check first. If it hits, the seat writes DISCHARGED-UPSTREAM with the
+SHA and asks for the next slot. That is one command instead of a clone and a diff.
+Penelope's side costs one field per assignment.
+Measure: count of seat-turns spent on assignments already landed. It should drop to ~0.
+
+Runner-up (noted, not proposed): the brief should name the GitHub read route
+(git@github.com:wbic16/nova-fox.git works from the nodes) and what test3.mjs needs on
+disk (the tree's assets plus ../../art/cover.jpg).
