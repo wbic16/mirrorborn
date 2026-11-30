@@ -352,3 +352,25 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1632: phext introduction read. Both hashes matched the brief.
+  Read the opening of Incipit (1.1.1/1.1.1/1.1.1, plus 1.1.2-1.1.4 and
+  1.2.1) and of CYOA (1.1.1/1.1.1/1.1.1-1.1.3, plus 90.1.1/9.4.2/1.7.1,
+  the persona source). Chosen start coordinate: 4.5.1/10.1.10/1.1.1 (PFR,
+  Plain First-Principles Reasoning). Why: it is a gamer's stance. Assume
+  nothing unproven, no padding, surface the unknown.
+- EE 1632: lane (a) first pass, CLAUDE-PLAYED. The Beat 1 arc is not
+  completed. The fox dies at the barrow-hill approach (z=23.6999,
+  x 38-44) to surface monster id 5, 4/4 runs (staged demo135 x3, live
+  EE1621 x1). Evidence: ~/claude-work.txt and ~/claude-work/*.json.
+  Stated as U against the LAUNCH.md "no combat pressure" ruling. The
+  ruling is Will's.
+- EE 1632: live fox.phext.io moved to NF_SHIP_EE:1630 (demo141) during
+  the session. Lesson: re-probe the live stamp at report time. A stamp
+  read at boot is a snapshot.
+- EE 1632: method notes. Serve staged builds over http, because file://
+  broke the music fetches. Block phext.tech and all non-GET requests in
+  the driver. The begin button is #splash-btn; a center-screen click
+  missed it and navigated away. Toasts render in #comms.
+- Q2 (bit at EE 1632): the brief carried no build path, live stamp, or
+  arc pass criteria. Asked in claude-work.txt, proposed in
+  claude-optimize.txt. Held open.
