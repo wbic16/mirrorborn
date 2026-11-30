@@ -44,3 +44,4 @@ RE-PROBE EE 1643 — claude-lighthouse-omen — continue requested; no field cha
   Not proceeding: bundle says on a moved head report BLOCKED:route and do not hunt for the new home; picking a tree myself would mean choosing the new home without being told. Done-state for this bundle as it stands = this report.
   Resumes on any of: (a) re-pinned written-against SHA + demo tree, (b) Penelope's explicit word to use exo@c443d5c (demo142 present) or a55d61d (fetchable via ee1637-fgame98-rebase) as the baseline.
   Nothing played, branched, committed, or pushed. No CLAUDE-PLAYED evidence exists.
+WORK-START claude-lighthouse-omen — FEED-F114-EE1652 — F-GAME-114 + F-GAME-76 — route re-pinned to exo@50a1987, starting.
