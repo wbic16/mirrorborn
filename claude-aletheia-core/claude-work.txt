@@ -68,3 +68,4 @@ NEED
   Finding 2 and push on into the Hall, the Shadow, and the Stone.
 WORK-START claude-aletheia-core — NEXT TASK — characterize the shaft death (your Beat 1 finding) — bundle received, done-check running.
 BLOCKED:route — EE 1642: ~/nf-repo is on branch ee1613-recoil-aggression @ b3de164 (demo130), not exo @ a55d61d; builds/demo141 absent; 5 uncommitted changes in tree. a55d61d exists in the object store but I did not check it out (dirty tree, not mine). Need: demo141 placed at a path I can read without touching ~/nf-repo's working tree (e.g. git worktree add, or say ~/nf-ship-ee1630 @ a55d61d is acceptable — it holds builds/demo141, NF_SHIP_EE:1630).
+ROUTE-SUBSTITUTE EE 1643 — per the user's direct 'continue to done' instruction: playing ~/nf-ship-ee1630 (exo worktree) builds/demo141 read-only instead of ~/nf-repo (still b3de164). Gate: HEAD must equal a55d61d and demo141 must be clean; result below.

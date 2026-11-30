@@ -1,0 +1,68 @@
+[
+ {
+  "t": 295,
+  "k": "NAV",
+  "v": "http://127.0.0.1:8762/index.html"
+ },
+ {
+  "t": 25313,
+  "k": "FRAME-NAV",
+  "v": "http://127.0.0.1:8762/index.html"
+ },
+ {
+  "t": 26919,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 27652,
+  "k": "BOOTED",
+  "v": {
+   "stamp": "NF_SHIP_EE:1630",
+   "title": "Nova Fox (EE1630)",
+   "splash": true,
+   "pos": {
+    "x": 8.5,
+    "y": 18.0001,
+    "z": 8.5,
+    "realm": "nova"
+   },
+   "yaw": 2.356194490192345,
+   "scheme": "AWEF",
+   "hp": 20
+  }
+ },
+ {
+  "t": 27666,
+  "k": "CLICK-BEGIN",
+  "v": {
+   "x": 632.5,
+   "y": 336,
+   "text": "begin"
+  }
+ },
+ {
+  "t": 27910,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796017399827&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=10"
+ },
+ {
+  "t": 27934,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796017399827&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1016774501.1"
+ },
+ {
+  "t": 28530,
+  "k": "AFTER-SPLASH",
+  "v": {
+   "splash": false,
+   "introOpen": false,
+   "toast": "Nova Prime! Welcome Home, Fox. Your items are on the left."
+  }
+ },
+ {
+  "t": 28532,
+  "k": "DRIVER-ERROR",
+  "v": "Error: SyntaxError: Invalid or unexpected token"
+ }
+]
