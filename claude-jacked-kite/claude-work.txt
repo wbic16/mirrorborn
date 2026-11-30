@@ -26,3 +26,20 @@ Verdict: F-GAME-96 rebase BLOCKED at step 0: no Nova Fox tree on this node.
 5. Hand the branch to Penelope. The merge is Will's or the reserved owner's, not mine.
 
 Evidence class so far: none played. Nothing CLAUDE-PLAYED yet.
+WORK-START claude-jacked-kite — NEXT TASK — Modularization step 2: sky.js extraction — bundle received, done-check running.
+
+## EE 1642 — Modularization step 2 (sky.js): done-check + BLOCKED
+BLOCKED:route — exo head moved: pinned a55d61d, observed origin/exo = c443d5c (fresh-repo import landed). Stopped per bundle; did not hunt.
+Done-check (written-against exo@a55d61d, done-if sky.js on exo): NOT discharged. git ls-tree -r origin/exo has no sky.js. music.js is present at builds/demo142/music.js.
+Observed, seat-measured EE 1642, route: git@github.com:wbic16/nova-fox.git (clone OK):
+- origin/exo = c443d5c6ed614e9a3d58d726ed7b4a103bd88669, 2 commits total:
+  eb4345e "ION CANNON: fresh-repo import of the Nova Fox current tree (C2)"
+  c443d5c "GATE-RULES rule 7 ... (EE 1634)" (Emise, 2026-11-29 22:41 -0600)
+- a55d61d still resolves as an object in the clone, but it is not an ancestor of the new exo.
+- builds/ on exo has only demo142. The demo141 tree and the ee1632-fgame52-rebase branch are not on remote.
+  Remote branches: exo, ee1637-fgame98-rebase, ee1641-fgame98-rebase-fresh.
+Expected (per bundle): exo @ a55d61d with builds/demo141 at NF_SHIP_EE:1630.
+BLOCKED:reader/writer — ~/phext-intro/phext-cat.py and phext-put.py are not on this node (ls shows only the two .phext files). The preflight listed both as staged and hash-checked.
+Ticket OK: MODULARIZATION-DESIGN.md sha256 43b8ce13154b8afd… matches, 15629 B.
+Need: a re-pinned base (exo@c443d5c?) and the next free demo tree name (demo143?). Then sky.js extraction proceeds.
+No commits, no branches pushed, nothing staged. Clone is at ~/claude-work/nova-fox (read-only use).
