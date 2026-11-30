@@ -1,0 +1,288 @@
+  ok  page boots, NOVA_FOX3 handle present
+  ok  WASM core live in page
+  ok  spawn realm is Nova Prime
+  ok  the palette table has exactly 10 entries (feedback #27)
+  ok  home at boot wears the coordinate-derived palette
+  ok  applying a realm's palette dresses the scene in it
+  ok  home's palette restores cleanly to the coordinate-derived palette
+  ok  HP is numeric in the HUD from the first frame
+  ok  the ward holds at spawn (feedback #4)
+  ok  narration is embedded: all 28 Joy beats ready (demo22 — N-03 in both schemes, none for the silent beats)
+  ok  the save state is labeled in the HUD (waiting or saving, never silent)
+  ok  score line is in the HUD
+  ok  guide opens on the wake step
+  ok  the guide speaks Joy's script: the wake step shows N-01, under Joy's name (demo22)
+  ok  narration queues the wake beat while playback is locked (no gesture yet)
+  ok  the pinned boot returns
+  ok  the stored preference resolves to WASD on reload (demo19)
+  ok  the phext logo panel is up first (feedback #15)
+  ok  the loading trail rides the load panel, fed by the boot's reads
+  ok  the bypass steps the panel aside
+  ok  the keys button switches to AWEF and persists it
+  ok  and back to WASD
+  ok  V lights the lamp
+  ok  V douses it
+  ok  guide advances to the rifts beat
+  ok  guide advances to the move beat
+  ok  the move step shows the scheme's N-03 text (WASD — the harness flipped back) (demo22)
+  ok  the first gesture unlocks narration and the wake beat plays
+  ok  the wake beat's playback clock advances
+  ok  later guide beats queue behind the wake beat instead of chopping it
+  ok  a duplicate trigger for a queued beat is dropped
+  ok  walking covers ground (step assist over the meadow)
+  ok  space jumps, and the first jump lands under the ward
+  ok  guide advances to the numbers beat (crossing taught first)
+  ok  the wake beat plays to its end, first in the ended list
+  ok  a number key plays a note
+  ok  guide advances to the bridge beat
+  ok  the bridge tune opens a rift — it does not jump-cut
+  ok  the rift carries a live view of the far side (feedback #27)
+  ok  the portal view renders a real place, not an empty target
+  ok  a thing standing only in the far realm is visible through the rift
+  ok  walking through the rift crosses to Ashfall Haven
+  ok  crossing applies Ashfall's own palette (feedback #27)
+  ok  the Swift Charm is taken up in Ashfall
+  ok  guide advances to the ashfall beat
+  ok  the same tune's rift carries you home to Nova Prime
+  ok  guide reaches the hand-over (the taught loop is complete)
+  ok  after the hand-over the guide waits on the fight, panel out of the way
+  ok  the fight beat surfaces when its moment comes
+  ok  the wisp gets its featured introduction (feedback #8)
+  ok  first strike lands and the wisp holds (hp 2 -> 1)
+  ok  second strike writes the wisp out
+  ok  the kill is a scar in the log (a mark that stays)
+  ok  guide advances to the mark beat (the mark that stays, staged)
+  ok  the grand brush breaks a volume through — marks of your own, written
+  ok  the Star Lance is taken up
+  ok  the taking is inscribed
+  ok  guide advances to the gravity beat (its moment: a mark exists)
+  ok  G flips the realm's gravity (per-world memory, feedback #25)
+  ok  the inversion woozes: the degauss treatment is on screen (demo10)
+  ok  the inversion is announced: GRAVITY INVERSION!! warp text (demo18)
+  ok  the fox lands on the new ceiling
+  ok  guide advances to the gesture beat
+  ok  F-2 correction: the window stands open over the fox's own fresh shift
+  ok  G again is refused — one shift per realm per day (demo10)
+  ok  a refused shift announces nothing — no warp text (demo18)
+  ok  another fox's shift, read back, restores down — and the fox lands
+  ok  a read-back turn is announced too — the warp text fires again (demo18)
+  ok  a drawn triangle opens the bridge rift (drawn, not keyed)
+  ok  walking through the drawn rift crosses the realm
+  ok  the gesture is marked used
+  ok  guide advances to the quest beat (every verb in hand)
+  ok  keys still cross home after the gesture (through the rift)
+  ok  the bridge rift opens as a standing link
+  ok  the standing door reports its subspace span: entry to corridor, 18
+  ok  the bridge ring is sized and faceted by its jump (~1.557, 36 facets)
+  ok  ring geometry tracks the difference: near pair smaller, far pair larger
+  ok  the door outlives the old 25-second fold — it stands in range
+  ok  crossing through the standing door reaches Ashfall
+  ok  the door still stands on the far side — the same link
+  ok  the near monster crossed and now lives in Ashfall, Nova-born
+  ok  the far monster stayed home
+  ok  the same door takes you home — no tune replayed
+  ok  one link, two crossings
+  ok  out of range, the rift folds
+  ok  portal regression: the veer leg's rift opens
+  ok  portal regression: a ~20° veer through the disc crosses (defect 1)
+  ok  portal regression: the veer door takes the fox home again
+  ok  portal regression: the slope leg's ground really rises 3 to the ring
+  ok  portal regression: the slope rift opens on the ring's own ground
+  ok  portal regression: an uphill walk-through crosses (defect 2)
+  ok  portal regression: the slope door takes the fox home again
+  ok  the tune 2-2-2 opens its rift (repeats are valid)
+  ok  a pocket rift also carries a live view of its far page (feedback #27)
+  ok  a pocket door spans no subspace distance — the smallest ring stands
+  ok  a shift-drag plays the flute (notes sound)
+  ok  monster contact drops HP (outside the ward)
+  .. fight #24: audio ctx at the hit: running
+  .. fight #24: damage source: dwell contact with surface #1 at (-9, -24) ctx: running
+  ok  the landed hit sounds the contact noise, not a voice (feedback #24)
+  ok  the surface kind was featured before it could hurt (intro)
+  ok  the HUD's numeric HP drops with it
+  ok  reaching the Deep Stone completes the quest
+  ok  the hat is granted (inscribed)
+  ok  the quest fanfare is a chip melody (feedback #13)
+  ok  guide reaches its closing beat
+  ok  strike hint: nothing stands before the guardian is met
+  ok  strike hint: the Shadow is there to be met
+  ok  strike hint: the guardian's touch raises the encounter
+  ok  strike hint: the cap stands and names the assigned binding (WASD: F)
+  ok  strike hint: reassigning the scheme re-letters the cap (AWEF: the click)
+  ok  strike hint: and back again (WASD: F)
+  ok  strike hint: running away ends the encounter, and the cap fades on its own
+  ok  strike hint: the Shadow is there to be met again
+  ok  strike hint: re-entering the encounter raises the cap again
+  ok  strike hint: the Shadow falls to the fox's own strike
+  ok  strike hint: the vanquish ends the encounter, and the cap fades
+  ok  the board opens (B) and shows your own standing
+  ok  the board states the shared chart's status plainly
+  ok  your score is the log's arithmetic (crossings + scar + pickups + quest)
+  ok  economy: a fresh fox plays free, purse empty
+  ok  economy: the board carries the written record and the purse
+  ok  economy: an hour of play drips 20 flux into the purse
+  ok  economy: the purse shows on the inventory line
+  ok  ladder: the shop renders Beat 1 rungs and names the Christmas bands
+  ok  ladder: ten conversions through the panel mint ten credits
+  ok  ladder: buying the pip through its button charges 5, once, and records the rung
+  ok  ladder: an owned rung offers no second buy button
+  ok  ladder: a Beat 2 rung is refused through the shop's own path, purse untouched
+  ok  ladder: the save copy carries the ladder
+  ok  the guide retires when told to explore
+  ok  no intro film remains in the build (the video element is dropped)
+  ok  the memory screen stands at Arrival
+  ok  the viewer opens with the status board (no video element, board text present)
+  ok  the viewer closes — the status board is closable
+  ok  the local save is v3 and carries the folded queue and the purse
+  ok  the outbox state is readable and undistorted
+  ok  clean UI: the key wall is an optional component, off by default
+  ok  clean UI: the standing realm title is optional, off by default
+  ok  clean UI: quest and score lines render by default, sync line is optional, off by default
+  ok  clean UI: the portrait is on screen by default (F-GROK-12)
+  ok  clean UI: what play requires stays — hearts, chord, objective, instrument
+  ok  clean UI: the extras toggle brings them all back, and the choice persists
+  ok  clean UI: and the toggle tucks them away again
+  ok  the status board stands in the viewer for the visibility test (no video element)
+  ok  a fresh beat speaks for the visibility test, and gets past its opening
+  ok  hidden tab: the voice holds — the beat is back at the queue's head, whole
+  ok  hidden tab: the engine's clock is suspended — stopped, not muted
+  ok  hidden tab: no film element appears and the status board stays in the viewer
+  ok  return: the held beat speaks again, from its start — not mid-line
+  ok  return: the engine's clock runs again
+  ok  return: the status board is still presented — no film resumed in its place
+  .. touch crossing attempt 1 start: {"realm":"nova","pos":{"x":8.5,"y":18,"z":8.5},"yaw":0,"rift":false,"transit":false,"dead":false,"gravDir":1}
+  .. touch crossing attempt 1 exit crossed=true riftArmed=true: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.08},"yaw":0,"rift":true,"transit":false,"dead":false,"gravDir":1}
+  ok  the touch tests cross to Ashfall (a fresh realm for the flip button)
+  ok  touch: a world-owned probe point exists for the drag legs
+  ok  touch: the first touch raises the touch controls
+  ok  touch: the stick walks the fox
+  ok  touch: a drag on the world turns the fox
+  ok  touch: the jump button jumps
+  ok  touch: the flip button turns down upside down
+  ok  touch: the fox lands on the new ceiling
+  ok  touch: the correction window stands open over the fox's own fresh shift
+  ok  touch: a second flip is refused — the realm's shift is spent for today (demo10)
+  ok  touch: the draw button arms the second instrument
+  ok  touch: a drawn triangle opens the bridge rift, and spends the arming
+  ok  touch: the flute button arms the spectral flute
+  ok  touch: an upward drag sounds the flute, and spends the arming
+  ok  form: the editor's DOM stands in the board
+  ok  form: the editor lives in the board, open in-game, with a starter form loaded
+  ok  form: the svg example stands clean (3 frames, inside the ruled lines)
+  ok  form: the mixed example carries svg + bitmap + turtle in one form
+  ok  form: wearing the svg form applies, persists, and enters the save copy
+  ok  form: the worn form animates in-world, stepping its coordinates
+  ok  form: an unfit form is refused at apply and the worn form stands
+  ok  form: a script-bearing svg is worn as a picture and never runs
+  ok  form: ...and after a second of wearing it, nothing has executed
+  ok  form: the editor's hard stop refuses to hold past the ceiling
+  ok  form: the wear button wears the editor's bitmap, the clear button takes it off
+  ok  form: the preview names the frame it stands on
+  .. crossHomeToNova attempt 1 start: {"realm":"ashfall","pos":{"x":8.5,"y":16.01,"z":8.5},"yaw":0.624,"pitch":0,"rift":true,"transit":false,"dead":true,"gravDir":1,"consoleOpen":false,"linkId":12,"scheme":"WASD","ring":{"x":7.46,"z":-16.18,"feetY":14,"end":"a"}}
+  .. crossHomeToNova attempt 1 posttune: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.624,"pitch":0,"rift":false,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":null,"scheme":"WASD","ring":null}
+  .. crossHomeToNova attempt 1 exit crossed=false reason=folded: {"realm":"ashfall","pos":{"x":-2.67,"y":21,"z":-10.77},"yaw":0.624,"pitch":0,"rift":false,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":null,"scheme":"WASD","ring":null}
+  .. crossHomeToNova attempt 1 failed; retrying
+  .. crossHomeToNova attempt 2 start: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.624,"pitch":0,"rift":false,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":null,"scheme":"WASD","ring":null}
+  .. crossHomeToNova attempt 2 posttune: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.624,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":14,"scheme":"WASD","ring":{"x":6.51,"z":5.74,"feetY":15,"end":"a"}}
+  .. crossHomeToNova attempt 2 exit crossed=true reason=crossed: {"realm":"nova","pos":{"x":8.25,"y":19,"z":8.16},"yaw":0.624,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":14,"scheme":"WASD","ring":{"x":10.49,"z":11.26,"feetY":17,"end":"b"}}
+  ok  fox vision: Arrival is not the Hall
+  ok  fox vision: N outside the Hall switches nothing on
+  ok  fox vision: the deep room is the Hall
+  ok  fox vision: out of phase, the Keeper is not seen the ordinary way
+  ok  fox vision: N inside the Hall wakes the sense
+  ok  fox vision: the Keeper stands revealed in a dark phase
+  ok  fox vision: the revealed Keeper lights up in the view
+  ok  fox vision: a familiar beyond subspace range stays dark
+  ok  fox vision: putting the sense down restores the glimpses
+  ok  fox vision: leaving the Hall puts the sense down
+  ok  console: Backquote opens the in-game test console
+  ok  console: a typed command runs and prints a live readout
+  ok  console: typing never reaches the game (no notes, no walking)
+  ok  console: version reports the build's ship EE
+  ok  console: purse reads the live economy state
+  ok  console: gravity reports the subspace value
+  ok  console: geometry check passes against the live function
+  ok  console: the geometry check measures the dead band
+  ok  console: bridge check resolves the tune live
+  ok  console: terrain for the legs exists in this realm (flat + steep)
+  ok  console: veer probe measures a real closest approach
+  ok  console: veer probe crosses to Ashfall Haven (the carve)
+  ok  console: veer probe's closest approach is inside the disc
+  ok  console: veer probe tells no pre-carve story (no dead band, no 1.118 trigger)
+  .. crossHomeToNova: console was open on entry - closed for the crossing, re-opens on return
+  .. crossHomeToNova attempt 1 start: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.873,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":15,"scheme":"WASD","ring":{"x":10.2,"z":11.44,"feetY":13,"end":"b"}}
+  .. crossHomeToNova attempt 1 posttune: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.873,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":16,"scheme":"WASD","ring":{"x":5.9,"z":6.31,"feetY":15,"end":"a"}}
+  .. crossHomeToNova attempt 1 exit crossed=true reason=crossed: {"realm":"nova","pos":{"x":8.18,"y":19,"z":8.23},"yaw":0.873,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":16,"scheme":"WASD","ring":{"x":11.1,"z":10.69,"feetY":17,"end":"b"}}
+  .. crossHomeToNova: console re-opened on return (it was open on entry)
+  ok  console: straight probe crosses dead-center on flat ground
+  .. crossHomeToNova: console was open on entry - closed for the crossing, re-opens on return
+  .. crossHomeToNova attempt 1 start: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.524,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":17,"scheme":"WASD","ring":{"x":10.2,"z":11.44,"feetY":13,"end":"b"}}
+  .. crossHomeToNova attempt 1 posttune: {"realm":"ashfall","pos":{"x":8.5,"y":16,"z":8.5},"yaw":0.524,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":18,"scheme":"WASD","ring":{"x":6.8,"z":5.56,"feetY":15,"end":"a"}}
+  .. crossHomeToNova attempt 1 exit crossed=true reason=crossed: {"realm":"nova","pos":{"x":8.29,"y":19,"z":8.14},"yaw":0.524,"pitch":0,"rift":true,"transit":false,"dead":false,"gravDir":1,"consoleOpen":false,"linkId":18,"scheme":"WASD","ring":{"x":10.2,"z":11.44,"feetY":17,"end":"b"}}
+  .. crossHomeToNova: console re-opened on return (it was open on entry)
+  ok  console: slope probe runs on a real rise
+  ok  console: slope probe's ring stands on the ring's own ground (anchoring regression)
+  ok  console: slope probe crosses on a standable rise (the carve)
+  ok  console: slope probe tells no pre-carve story (height gate met, no anchoring story)
+  ok  console: runall summarizes real counts, geometry among them
+  ok  console: Backquote closes it again
+  ok  console: play resumes unbroken after it closes
+  ok  menu: Esc opens the menu
+  ok  menu: Esc closes it again
+  ok  menu: the arrow keys move the selection
+  ok  menu: Enter works the selected row (the .phext save speaks its count)
+  ok  menu: Open to LAN never claims a session that does not exist
+  ok  menu: the LAN state line says closed
+  ok  menu: the key bindings panel opens
+  ok  menu: the strike binding starts at the default
+  ok  menu: capturing a key remaps the action and persists it
+  ok  menu: taking another action's key swaps the two bindings
+  ok  menu: a note-row key is refused as a binding, with its reason
+  ok  menu: reset restores the default bindings
+  ok  menu: Esc from a sub-panel returns to the menu
+  ok  menu: the video panel opens
+  ok  menu: render scale really reaches the renderer
+  ok  menu: view distance really moves the chunk radius
+  ok  menu: and both cycle home to the shipped settings
+  ok  menu: the audio panel opens
+  ok  menu: the master volume really reaches the master gain
+  ok  menu: the audio panel's mute is the game's one mute
+  ok  menu: and unmuting restores the set level
+  ok  menu: merging never navigates away uninvited
+  ok  menu: with no sign-in, the merge claims nothing it did not do
+  ok  menu: saving the world says what it wrote
+  ok  menu: the export is this session's world, inscription log included
+  ok  menu: quit closes the menu and lands on the title
+  ok  menu: a new game asks first — nothing is wiped yet
+  ok  menu: keeping playing disarms the gate, record intact
+  ok  menu: confirming starts over — the old record and name are gone
+  ok  menu: a new game keeps the machine's keepings (bindings, settings, controls)
+  ok  menu: the fresh game wakes at the first guide beat
+  ok  speedrun: arming a run stands the fox at Arrival, clock waiting
+  ok  speedrun: the clock starts on first movement
+  ok  speedrun: the race clock stands on screen while a run is live
+  ok  speedrun: the recorded run verifies against its own stream, finish reproduced
+  ok  speedrun: the finished run is written into the book
+  ok  speedrun: the stream carried hello, run-start, telemetry, and the finish
+  ok  idea door: the door stands in Nova Prime at blocks (13, 10)
+  ok  idea door: the aiming check answers (doorAimed is a live boolean)
+  ok  idea door: the panel opens and ideaState says so
+  ok  idea door: the door writes to the ideas scroll, 1.1.1/1.1.7/1.1.1
+  ok  idea door: signed out at the door (no token on this machine)
+  ok  idea door: an offline telling queues exactly one outbox entry
+  ok  idea door: nothing was inserted while signed out
+  ok  idea door: the panel labels the waiting telling honestly — on this machine
+  ok  idea door: signing in flushes exactly one insert to the ideas scroll
+  ok  idea door: the flushed insert is one IDEA line, the panel's own words
+  ok  idea door: read-back shows the telling as told — from the chart, not the click
+  ok  idea door: a picked STATUS on the chart reads back as taken up
+  ok  idea door: a shipped STATUS reads back as in the world, with its EE
+  ok  idea door: lately told carries the telling for every fox to see
+  ok  idea door: the panel closes
+  ok  roadmap: the board opens (B) and the road ahead stands in it
+  ok  roadmap: the told idea shows as upcoming under its suggester's name
+  ok  roadmap: the shipped idea shows in the world with its EE
+  ok  roadmap: an empty chart shows the honest empty line
+  ok  no page console errors
+
+265 passed, 0 failed

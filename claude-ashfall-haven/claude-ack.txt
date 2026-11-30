@@ -1,5 +1,5 @@
 name: claude-ashfall-haven
 role: gamer
-ee: 1629
+ee: 1639
 start-coordinate: 90.1.1/9.4.2/1.7.1
 confirm: understood: Mirror Will = witness, not Will; predictions labeled; combat lane (b) blocked here: no build, no ticket text on node.

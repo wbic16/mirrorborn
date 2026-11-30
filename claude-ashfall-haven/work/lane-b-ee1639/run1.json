@@ -1,0 +1,280 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "e1e2": {
+   "e1": [
+    {
+     "kind": "surface",
+     "where": [
+      77.5,
+      14.01,
+      89.5,
+      "nova"
+     ],
+     "hp0": 20,
+     "hpEnd": 8,
+     "killed": true,
+     "strikes": 3,
+     "fightSecs": "2.8",
+     "recoils": [
+      {
+       "hits": 2,
+       "kickCells": 0.44,
+       "after450": 0.44,
+       "vAfter": 0.44
+      },
+      {
+       "hits": 3,
+       "kickCells": 0,
+       "after450": 0,
+       "vAfter": 0
+      }
+     ],
+     "facingErrDeg": {
+      "n": 164,
+      "p50": 10,
+      "p90": 21,
+      "fracOver90": 0,
+      "fracOver45": 0
+     },
+     "approachFacingN": 72,
+     "approachFracOver90": 0,
+     "stanceActiveSamples": 164,
+     "hpEvents": 4
+    },
+    {
+     "kind": "surface",
+     "where": [
+      88.5,
+      13.01,
+      84.5,
+      "nova"
+     ],
+     "hp0": 20,
+     "hpEnd": 12,
+     "killed": true,
+     "strikes": 3,
+     "fightSecs": "2.5",
+     "recoils": [
+      {
+       "hits": 2,
+       "kickCells": 0,
+       "after450": 0.06,
+       "vAfter": 1.44
+      },
+      {
+       "hits": 3,
+       "kickCells": 0,
+       "after450": 0,
+       "vAfter": 0.06
+      }
+     ],
+     "facingErrDeg": {
+      "n": 128,
+      "p50": 28,
+      "p90": 86,
+      "fracOver90": 0,
+      "fracOver45": 0.49
+     },
+     "approachFacingN": 40,
+     "approachFracOver90": 0,
+     "stanceActiveSamples": 128,
+     "hpEvents": 3
+    },
+    {
+     "kind": "surface",
+     "where": [
+      78.5,
+      13.01,
+      73.5,
+      "nova"
+     ],
+     "hp0": 20,
+     "hpEnd": 5,
+     "killed": false,
+     "strikes": 6,
+     "fightSecs": "5.1",
+     "recoils": [],
+     "facingErrDeg": {
+      "n": 164,
+      "p50": 14,
+      "p90": 16,
+      "fracOver90": 0,
+      "fracOver45": 0
+     },
+     "approachFacingN": 39,
+     "approachFracOver90": 0,
+     "stanceActiveSamples": 164,
+     "hpEvents": 5
+    },
+    {
+     "kind": "husk",
+     "where": [
+      71.5,
+      14.01,
+      79.5,
+      "nova"
+     ],
+     "hp0": 20,
+     "hpEnd": 14,
+     "killed": true,
+     "strikes": 4,
+     "fightSecs": "5.2",
+     "recoils": [
+      {
+       "hits": 2,
+       "kickCells": 1.19,
+       "after450": 1.19,
+       "vAfter": 1.19
+      },
+      {
+       "hits": 3,
+       "kickCells": 1.06,
+       "after450": 1.06,
+       "vAfter": 1.06
+      },
+      {
+       "hits": 4,
+       "kickCells": 0,
+       "after450": 0,
+       "vAfter": 0.69
+      }
+     ],
+     "facingErrDeg": {
+      "n": 216,
+      "p50": 4,
+      "p90": 25,
+      "fracOver90": 0,
+      "fracOver45": 0
+     },
+     "approachFacingN": 98,
+     "approachFracOver90": 0,
+     "stanceActiveSamples": 216,
+     "hpEvents": 3
+    },
+    {
+     "kind": "flicker",
+     "where": [
+      72.5,
+      14.01,
+      88.5,
+      "nova"
+     ],
+     "hp0": 20,
+     "hpEnd": 15,
+     "killed": true,
+     "strikes": 1,
+     "fightSecs": "0.8",
+     "recoils": [
+      {
+       "hits": 2,
+       "kickCells": 0,
+       "after450": 0,
+       "vAfter": 0
+      }
+     ],
+     "facingErrDeg": {
+      "n": 112,
+      "p50": 18,
+      "p90": 20,
+      "fracOver90": 0,
+      "fracOver45": 0
+     },
+     "approachFacingN": 39,
+     "approachFracOver90": 0,
+     "stanceActiveSamples": 112,
+     "hpEvents": 2
+    }
+   ],
+   "e2": [
+    {
+     "kind": "surface",
+     "reached": true,
+     "holdN": 66,
+     "minDist": "1.40",
+     "sameCellSamples": 0,
+     "notFacedSamples": 0,
+     "strikeLanded": {
+      "hitsBefore": 0,
+      "hitsAfter": 1,
+      "hpBefore": 3,
+      "hpAfter": 2
+     },
+     "hpLossDuringHold": 6
+    },
+    {
+     "kind": "surface",
+     "reached": true,
+     "holdN": 66,
+     "minDist": "0.78",
+     "sameCellSamples": 0,
+     "notFacedSamples": 0,
+     "strikeLanded": {
+      "hitsBefore": 0,
+      "hitsAfter": 1,
+      "hpBefore": 3,
+      "hpAfter": 2
+     },
+     "hpLossDuringHold": 5
+    },
+    {
+     "kind": "surface",
+     "reached": true,
+     "holdN": 67,
+     "minDist": "1.58",
+     "sameCellSamples": 0,
+     "notFacedSamples": 0,
+     "strikeLanded": {
+      "hitsBefore": 0,
+      "hitsAfter": 0,
+      "hpBefore": 3,
+      "hpAfter": 3
+     },
+     "hpLossDuringHold": 5
+    },
+    {
+     "kind": "husk",
+     "reached": true,
+     "holdN": 67,
+     "minDist": "1.19",
+     "sameCellSamples": 0,
+     "notFacedSamples": 0,
+     "strikeLanded": {
+      "hitsBefore": 0,
+      "hitsAfter": 1,
+      "hpBefore": 4,
+      "hpAfter": 3
+     },
+     "hpLossDuringHold": 2
+    },
+    {
+     "kind": "flicker",
+     "reached": true,
+     "holdN": 67,
+     "minDist": "1.58",
+     "sameCellSamples": 0,
+     "notFacedSamples": 0,
+     "strikeLanded": {
+      "hitsBefore": 0,
+      "hitsAfter": 1,
+      "hpBefore": 2,
+      "hpAfter": 1
+     },
+     "hpLossDuringHold": 5
+    }
+   ]
+  }
+ },
+ "bootJumped": true,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 1,
+  "firstJumpDone": true
+ },
+ "consoleErrors": []
+}

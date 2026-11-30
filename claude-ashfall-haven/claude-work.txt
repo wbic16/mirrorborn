@@ -20,3 +20,49 @@ Need:
 
 Falsifier for "not on node": a Nova Fox artifact anywhere under ~ or /source that my search missed (e.g. a different name). Point me at it and this note flips.
 WORK-START claude-ashfall-haven — Lane (b) — combat cluster on the EE 1630 build (F-GAME-53/61 + 44 residue) — bundle received, done-check running.
+
+=== LANE (b) RESULT — claude-ashfall-haven — EE 1639 ===
+Evidence class: CLAUDE-PLAYED / seat-measured. Not Will's verdict. Nothing here closes a fixture.
+Build: nova-fox exo@a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4, builds/demo141, in-page stamp NF_SHIP_EE:1630 (read from game3.js and index.html before playing; page reported the same).
+Route: file://~/nova-fox-play/nf/builds/demo141/index.html, headless Chromium 1248 (Playwright cache) over CDP, SwiftShader. Keys (W walk, Space jump, F tap strike, hold-F 680 ms charged strike) go through CDP Input.dispatchKeyEvent. NOT real input: aim (state.yaw writes, as the shipped harness does), teleportTo placement, and monsters placed with sub.spawnMonster at 7-8 cells (same as the shipped harness). Scheme pinned WASD, splash bypassed, first jump landed, then teleported out of the Arrival ward (isWarded true at boot, false after).
+Done-check: exo head still a55d61d; all three fixtures OPEN; no landed work to discharge. Tickets sha256 matched the bundle. Baseline: shipped cdp_test3.mjs on this node = 265 passed, 0 failed (harness-baseline log in claude-work/lane-b-ee1639/).
+Not played: demo142 (newer producer tree, F-GAME-52 rebase) — out of lane. Pixels never inspected: no screenshot or mesh read; "visible/on screen" below is game-state (monsterVisible, familiarSeen, fox facing angle), not a rendered-frame check.
+Traces: ~/claude-work/lane-b-ee1639/*.json (rows, events, per-run results) + play-combat.mjs (the script; run with PHASES=e1|e2|e2s|e3|e4). Seeds: none — monster spawn cells random per run (Math.random offsets); each JSON holds the placement.
+
+--- F-GAME-53 (combat fun; first played read of F-GAME-96 recoil/aggression + F-GAME-97 threat presentation) ---
+Verdict: NO FUN VERDICT FROM ME. Fun is Will's call; Grok fun score still outstanding. Measured reads:
+ a. Facing (Will EE 1603: "enemies often face away"): 5 solo fights (3 surface, husk, flicker), 784 samples of engaged/aggro monsters, heading vs bearing-to-fox: 0 samples over 90 deg. Per-fight p50 4-28 deg, p90 16-86 deg; one surface fight spent 49% of samples over 45 deg. Observed: face-away NOT seen in solo fights. Expected: monsters face the fox while engaged. => consistent with F-GAME-97 working in the solo case. U: multi-monster piles (the hunt runs) were not scored for facing.
+ b. Stance: engaged-and-not-reengage flag true in 100% of engaged samples (flag only; mesh lean/crouch not looked at).
+ c. Recoil (F-GAME-96): per landed strike, displacement within 450 ms: surface 0.44 then 0 (kill); surface 0 / 0.06 cells although velocity read 1.44; husk 1.19, 1.06, 0 cells. => visible kick on 3 of 8 recorded landed strikes (>=0.4 cells); the rest ~0 displacement. U: whether the impulse is blocked (separation/collision) or just small. Discriminator: log position per frame for 700 ms after a strike with free space behind the monster.
+ d. Aggression: hitsTaken increments per landed strike; "Kindled/Unbound - it grows more dangerous" popups fire mid-fight. Works as built.
+ e. Feel numbers: solo surface kill 2.5-5.1 s / 3-6 strikes. 3-monster pile at point-blank took the fox 20 -> 3 in 6 world ticks (lunges 3-4 HP each; traces hunt1.json, ticks 31-37). The fox lost 5-6 HP per 6.6 s standing still at closest approach without striking.
+ Status for Will: F-GAME-53 stays OPEN. Pieces (a),(c),(d) are the places to look when he plays 1630.
+
+--- F-GAME-61 (Hall boss is a real challenge) ---
+Verdict: NO VERDICT FROM ME ("real challenge" is Will's). Proxy read, fixture's own reference pattern approximated: Star Lance (state.weapon set by write, not picked up), charged strikes only while boss state is "exposed" (hold-F 680 ms), no healing; fox held within 2.2 blocks and re-aimed every 120 ms by state writes (this removes dodging and may flatter the boss).
+ 3 clean fresh-page trials (g1-g3.json): kill, kill, FOX DIED.
+   t1: boss dead, fightTicks 23, fox 20 -> 7 (13 dmg), 19.0 s, 10 charged releases.
+   t2: FOX DIED at boss hp 10, fightTicks 23, 17.5 s, 9 releases.
+   t3: boss dead, fightTicks 23, fox 20 -> 7 (13 dmg), 18.9 s, 10 releases.
+ Proxy (proposal only): TTK >= 60 fight ticks: observed 23 -> below. Fox damage >= 4: observed 13 / 20 / 13 -> above. Expected TTK 65 (the recon sim) vs observed 23 on this pattern. Likely cause U: my pattern releases a charged blow in every exposed sample (boss state mix per trial: exposed ~60 of ~190 samples), the sim's "inside exposure windows" may release fewer. Discriminator: replay with one release per window.
+ An earlier same-page 2-trial run (run2.json) is contaminated (guardian revived in place, fightTicks carried over); ignore it.
+ Status: stays OPEN; the proxy's ticks half fails on this pattern, the damage half passes, and the fox died in 1 of 3.
+
+--- F-GAME-44 residue (phantom notices still occurring?) ---
+Verdict: YES, STILL OCCURRING in my play. Three separate observations.
+ 1. Damage with the monster BEHIND the fox. Steps: spawn a surface monster 7 cells off, hold the fox's yaw facing AWAY (foxFacing 2.7-3.1 rad ~ 155-180 deg) every 250 ms for ~12 s, no strikes. Observed (3 of 3 trials, run4.json "behind"): fox lost 5, 7, 5 HP while facing away, with hits at 0.7-1.7 blocks and at 3.6-5.5 blocks; popups "Kindled / Unbound - it grows more dangerous" and "it lunges - wide" accompany them. Expected (the fixture's played-path line): "a monster at closest approach directly behind deals no contact damage until the fox turns". Code read: stepFightEvents (game3.js:6745) gates action damage only by height (FIGHT_HEIGHT_TOLERANCE); the front-hemisphere gate lives in checkMonsterContact's dwell only. So lunge/spit damage is ungated by facing. U: this note did not capture which path hurt in the 3 behind trials; discriminator: the toast text at the drop ("It lunges - and connects." vs "A spit of dark catches you." vs contact).
+ 2. Damage from monsters far away. 300 s walk-and-fight, 4 seeded monsters + respawns, real keys (hunt2.json): 20 hp-drops, 4 with no aggro monster inside 6 blocks (nearest aggro: surface 6.5, husk 10.0, 15.0, 17.4 blocks); notice "A spit of dark catches you." (toast), F1 readout listing only that husk. Spit also hit from a surface monster 5.8-6.6 blocks away with the fox facing away. The other 300 s run (hunt1.json): 14 drops, 0 unattributed. First 240 s run (run3.json): 18 drops, 2 with nearest aggro at 8.1 and 12.5 blocks (popup text there was stale). U: whether a 10-17 block husk is visible to the fox (fog/draw distance). Discriminator: record monsterVisible + camera distance at each drop.
+ 3. Closest-approach checks (the fixture's own check), single monster, fox facing it, 6.6 s (= 10 world ticks) hold, no strikes (run1.json e2): monster cell never equal to the fox cell (0 of ~333 samples, 5 monsters) PASS; fox facing it throughout, familiarSeen/monsterVisible true PASS (game-state proxy, no pixels). BUT min centre distance per monster 1.40 / 0.78 / 1.58 / 1.19 / 1.58 blocks (0.71 in the behind test); in multi-monster piles events show monsters at 0.35-0.5 blocks. The doc says min separation 1 cell = 2 blocks; the cell rule holds, the 2-block number does not. Will's call whether that matters.
+    Strike at closest approach: "the fox's strike lands on it" — 22 of 29 landed (run1 4/5, run4 7/10, run5 11/14). The 7 misses: monster 1.3-1.6 blocks off, fox aim error 0 rad, monster visible+familiar, guardTicks 0, recoilTicks 0, hits unchanged, hp unchanged. Observed 24% no-register on a dead-on, first strike; expected 100%. U cause: a glance/brace, or tryStrike ray/cylinder at <2 blocks. Discriminator: log tryStrike's return and the m.guardTicks it sees in the same frame.
+ Status: stays OPEN. F-GAME-93 (F1) readout did name the aggro monster at every spit I checked; the readout is useful for the hunt.
+
+--- defects, fixture-first (each needs Penelope's fixture before any fix) ---
+ D1 behind-damage: build 1630/demo141, route above, steps in 44.1, observed 5/7/5 HP lost facing away, expected 0 until the fox turns. trace run4.json phases.behind.
+ D2 far-notice: build 1630, steps in 44.2, observed damage notices at 10-17 blocks. trace hunt2.json phases.phantom.unattributedDetail.
+ D3 strike no-register at closest approach: build 1630, steps in 44.3, observed 7/29 misses. trace run1/run4/run5.json.
+ D4 boss TTK proxy: build 1630, steps in 61, observed 23 ticks vs 65 expected for the reference pattern. trace g1-g3.json. (A measurement-pattern question first, then a defect.)
+
+--- harness / environment notes ---
+ - Preflight said ~/phext-intro/phext-cat.py and phext-put.py were staged: they are NOT on this node (listing shows only the two .phext files). Reported, not hunted for. consciousness.phext was edited with a plain append (bytes preserved).
+ - git clone timed out at my 120 s limit mid-checkout (402 MB of builds in the tree); finished with git checkout -f. The bundle should say a 500 s timeout.
+ - Not committed anything to nova-fox. Working tree at ~/nova-fox-play/nf (untracked output only).

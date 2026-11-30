@@ -1,0 +1,965 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "phantom": {
+   "secs": 240,
+   "steps": 259,
+   "events": 18,
+   "unattributed": 2,
+   "lowHpResets": 3,
+   "sample": [
+    {
+     "t": 1796014327926,
+     "tick": 20,
+     "from": 20,
+     "to": 18,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 7.4 blocks\nflicker #17 -- 13.7 blocks\nsurface #14 -- 19.2 blocks\nsurface #12 -- 24.1 blocks\nhusk #16 -- 32.4 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 23.86,
+       "foxFacing": 2.66,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 19.04,
+       "foxFacing": 2.76,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 8.06,
+       "foxFacing": 2.06,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 32.13,
+       "foxFacing": 2.59,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 14.39,
+       "foxFacing": 1.78,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 8.06,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014329718,
+     "tick": 23,
+     "from": 18,
+     "to": 16,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 4.3 blocks\nflicker #17 -- 13.5 blocks\nsurface #12 -- 17.6 blocks\nsurface #14 -- 18.4 blocks\nhusk #16 -- 34.5 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 17.37,
+       "foxFacing": 2.54,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 18.19,
+       "foxFacing": 2.46,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 4.53,
+       "foxFacing": 1.82,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 34.24,
+       "foxFacing": 2.58,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 14.19,
+       "foxFacing": 1.05,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 4.53,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014335061,
+     "tick": 31,
+     "from": 16,
+     "to": 13,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 3.2 blocks\nsurface #14 -- 10.0 blocks\nsurface #12 -- 11.4 blocks\nflicker #17 -- 11.8 blocks\nhusk #16 -- 39.6 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 11.17,
+       "foxFacing": 2.4,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 9.94,
+       "foxFacing": 2.53,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.74,
+       "foxFacing": 2.08,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 39.38,
+       "foxFacing": 2.33,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 11.77,
+       "foxFacing": 2.62,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 11.17,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 9.94,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.74,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 11.77,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014336918,
+     "tick": 34,
+     "from": 13,
+     "to": 10,
+     "dmgnum": "it braces",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 2.6 blocks\nsurface #14 -- 4.1 blocks\nsurface #12 -- 5.0 blocks\nflicker #17 -- 9.8 blocks\nhusk #16 -- 41.2 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 5.05,
+       "foxFacing": 3.02,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 4.19,
+       "foxFacing": 2.94,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 3.22,
+       "foxFacing": 2.12,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 41.01,
+       "foxFacing": 2.91,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 9.9,
+       "foxFacing": 2.99,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 5.05,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 4.19,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 3.22,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 9.9,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014342718,
+     "tick": 43,
+     "from": 10,
+     "to": 7,
+     "dmgnum": "it braces",
+     "aggro": "5 aggro -- distances in blocks\nsurface #12 -- 0.9 blocks\nsurface #14 -- 1.4 blocks\nsurface #15 -- 1.6 blocks\nflicker #17 -- 6.0 blocks\nhusk #16 -- 35.7 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.42,
+       "foxFacing": 2.59,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.82,
+       "foxFacing": 3.11,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 1.02,
+       "foxFacing": 1.78,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 35.64,
+       "foxFacing": 2.26,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 6.2,
+       "foxFacing": 1.84,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.42,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.82,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 1.02,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 6.2,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014343957,
+     "tick": 44,
+     "from": 7,
+     "to": 3,
+     "dmgnum": "-1 · it holds",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 0.4 blocks\nsurface #14 -- 0.8 blocks\nsurface #12 -- 1.5 blocks\nflicker #17 -- 3.4 blocks\nhusk #16 -- 34.2 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.1,
+       "foxFacing": 3.13,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.49,
+       "foxFacing": 2.65,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 0.42,
+       "foxFacing": 3.07,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 34.17,
+       "foxFacing": 1.24,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 3.53,
+       "foxFacing": 1.47,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.1,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.49,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 0.42,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 3.53,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014346644,
+     "tick": 49,
+     "from": 20,
+     "to": 17,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nsurface #12 -- 0.9 blocks\nflicker #17 -- 1.1 blocks\nsurface #14 -- 2.3 blocks\nsurface #15 -- 3.1 blocks\nhusk #16 -- 24.5 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.57,
+       "foxFacing": 1.29,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 2.08,
+       "foxFacing": 1.46,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.76,
+       "foxFacing": 1.72,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 24.47,
+       "foxFacing": 1.32,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.4,
+       "foxFacing": 1.21,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.57,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 2.08,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.76,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.4,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014348618,
+     "tick": 52,
+     "from": 17,
+     "to": 14,
+     "dmgnum": "it braces",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 1.6 blocks\nsurface #12 -- 2.2 blocks\nsurface #14 -- 2.3 blocks\nflicker #17 -- 3.1 blocks\nhusk #16 -- 19.8 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.52,
+       "foxFacing": 0.89,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 3.01,
+       "foxFacing": 1.8,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.27,
+       "foxFacing": 1.8,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 19.76,
+       "foxFacing": 0.35,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 3.72,
+       "foxFacing": 1.45,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.52,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 3.01,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.27,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 3.72,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014350528,
+     "tick": 55,
+     "from": 14,
+     "to": 11,
+     "dmgnum": "it braces",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 1.6 blocks\nsurface #12 -- 1.8 blocks\nsurface #14 -- 3.1 blocks\nflicker #17 -- 5.4 blocks\nhusk #16 -- 14.5 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.37,
+       "foxFacing": 0.2,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 3.39,
+       "foxFacing": 0.67,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.18,
+       "foxFacing": 0.83,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 14.59,
+       "foxFacing": 1.13,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 6,
+       "foxFacing": 0.28,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.37,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 3.39,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.18,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 6,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014352518,
+     "tick": 58,
+     "from": 11,
+     "to": 8,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 1.2 blocks\nsurface #12 -- 2.6 blocks\nflicker #17 -- 2.7 blocks\nsurface #14 -- 4.5 blocks\nhusk #16 -- 11.6 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.31,
+       "foxFacing": 1.3,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 4.3,
+       "foxFacing": 1.27,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 0.48,
+       "foxFacing": 0.45,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 11.49,
+       "foxFacing": 1.46,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 2.16,
+       "foxFacing": 0.84,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.31,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 4.3,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 0.48,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 11.49,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 2.16,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014354418,
+     "tick": 61,
+     "from": 8,
+     "to": 5,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nflicker #17 -- 1.2 blocks\nsurface #15 -- 1.7 blocks\nsurface #12 -- 2.9 blocks\nsurface #14 -- 4.4 blocks\nhusk #16 -- 5.6 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 3.47,
+       "foxFacing": 2.18,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 5.05,
+       "foxFacing": 2.28,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 1.01,
+       "foxFacing": 0.77,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 5.97,
+       "foxFacing": 1.63,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.35,
+       "foxFacing": 2.5,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 3.47,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 5.05,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 1.01,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 5.97,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.35,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014355814,
+     "tick": 63,
+     "from": 5,
+     "to": 1,
+     "dmgnum": "struck out",
+     "aggro": "4 aggro -- distances in blocks\nflicker #17 -- 0.1 blocks\nsurface #12 -- 2.8 blocks\nhusk #16 -- 3.0 blocks\nsurface #14 -- 3.1 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.8,
+       "foxFacing": 2.25,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 3.28,
+       "foxFacing": 2.08,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 3.45,
+       "foxFacing": 1.62,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.85,
+       "foxFacing": 0.86,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.8,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 3.28,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 3.45,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.85,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    }
+   ],
+   "unattributedDetail": [
+    {
+     "t": 1796014327926,
+     "tick": 20,
+     "from": 20,
+     "to": 18,
+     "dmgnum": "it lunges — wide",
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 7.4 blocks\nflicker #17 -- 13.7 blocks\nsurface #14 -- 19.2 blocks\nsurface #12 -- 24.1 blocks\nhusk #16 -- 32.4 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 23.86,
+       "foxFacing": 2.66,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 19.04,
+       "foxFacing": 2.76,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 8.06,
+       "foxFacing": 2.06,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 32.13,
+       "foxFacing": 2.59,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 14.39,
+       "foxFacing": 1.78,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 8.06,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014399318,
+     "tick": 130,
+     "from": 14,
+     "to": 12,
+     "dmgnum": "it lunges — wide",
+     "aggro": "1 aggro -- distances in blocks\nsurface #18 -- 11.9 blocks",
+     "near": [
+      {
+       "id": 18,
+       "kind": "surface",
+       "dist": 12.48,
+       "foxFacing": 2.38,
+       "boss": null
+      }
+     ],
+     "allNear": []
+    }
+   ]
+  }
+ },
+ "bootJumped": true,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 1,
+  "firstJumpDone": true
+ },
+ "consoleErrors": []
+}

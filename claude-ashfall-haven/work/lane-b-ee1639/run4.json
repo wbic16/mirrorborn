@@ -1,0 +1,304 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "behind": [
+   {
+    "reached": true,
+    "hpLostWhileBehind": 5,
+    "behindEvents": [
+     {
+      "tick": 20,
+      "from": 20,
+      "to": 18,
+      "dmgnum": "Kindled — it grows more dangerous",
+      "aggro": "1 aggro -- distances in blocks\nsurface #16 -- 6.0 blocks",
+      "near": [
+       {
+        "id": 16,
+        "kind": "surface",
+        "dist": 5.52,
+        "foxFacing": 3.12,
+        "boss": null
+       }
+      ]
+     },
+     {
+      "tick": 28,
+      "from": 18,
+      "to": 15,
+      "dmgnum": "Unbound — it grows more dangerous",
+      "aggro": "1 aggro -- distances in blocks\nsurface #16 -- 1.0 blocks",
+      "near": [
+       {
+        "id": 16,
+        "kind": "surface",
+        "dist": 0.71,
+        "foxFacing": 2.68,
+        "boss": null
+       }
+      ]
+     }
+    ],
+    "hpLostAfterTurning": 10
+   },
+   {
+    "reached": true,
+    "hpLostWhileBehind": 7,
+    "behindEvents": [
+     {
+      "tick": 48,
+      "from": 20,
+      "to": 18,
+      "dmgnum": "Kindled — it grows more dangerous",
+      "aggro": "1 aggro -- distances in blocks\nsurface #17 -- 4.1 blocks",
+      "near": [
+       {
+        "id": 17,
+        "kind": "surface",
+        "dist": 3.61,
+        "foxFacing": 3.09,
+        "boss": null
+       }
+      ]
+     },
+     {
+      "tick": 52,
+      "from": 18,
+      "to": 16,
+      "dmgnum": "Kindled — it grows more dangerous",
+      "aggro": "1 aggro -- distances in blocks\nsurface #17 -- 1.4 blocks",
+      "near": [
+       {
+        "id": 17,
+        "kind": "surface",
+        "dist": 1.04,
+        "foxFacing": 3.14,
+        "boss": null
+       }
+      ]
+     },
+     {
+      "tick": 60,
+      "from": 16,
+      "to": 13,
+      "dmgnum": "Unbound — it grows more dangerous",
+      "aggro": "1 aggro -- distances in blocks\nsurface #17 -- 1.5 blocks",
+      "near": [
+       {
+        "id": 17,
+        "kind": "surface",
+        "dist": 1.1,
+        "foxFacing": 3.11,
+        "boss": null
+       }
+      ]
+     }
+    ],
+    "hpLostAfterTurning": 10
+   },
+   {
+    "reached": true,
+    "hpLostWhileBehind": 5,
+    "behindEvents": [
+     {
+      "tick": 82,
+      "from": 20,
+      "to": 18,
+      "dmgnum": "it lunges — wide",
+      "aggro": "1 aggro -- distances in blocks\nsurface #18 -- 2.1 blocks",
+      "near": [
+       {
+        "id": 18,
+        "kind": "surface",
+        "dist": 1.69,
+        "foxFacing": 2.98,
+        "boss": null
+       }
+      ]
+     },
+     {
+      "tick": 90,
+      "from": 18,
+      "to": 15,
+      "dmgnum": "Unbound — it grows more dangerous",
+      "aggro": "1 aggro -- distances in blocks\nsurface #18 -- 1.7 blocks",
+      "near": [
+       {
+        "id": 18,
+        "kind": "surface",
+        "dist": 1.29,
+        "foxFacing": 2.97,
+        "boss": null
+       }
+      ]
+     }
+    ],
+    "hpLostAfterTurning": 9
+   }
+  ],
+  "strikeAtApproach": [
+   {
+    "i": 0,
+    "reached": true,
+    "pre": {
+     "id": 19,
+     "d": 0.93,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 130
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 1,
+    "reached": true,
+    "pre": {
+     "id": 20,
+     "d": 1.33,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 138
+    },
+    "hitsAfter": 0,
+    "hpAfter": 3,
+    "landed": false
+   },
+   {
+    "i": 2,
+    "reached": true,
+    "pre": {
+     "id": 21,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 147
+    },
+    "hitsAfter": 0,
+    "hpAfter": 3,
+    "landed": false
+   },
+   {
+    "i": 3,
+    "reached": true,
+    "pre": {
+     "id": 23,
+     "d": 1.81,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 154
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 4,
+    "reached": true,
+    "pre": {
+     "id": 24,
+     "d": 1.24,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 166
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 5,
+    "reached": true,
+    "pre": {
+     "id": 25,
+     "d": 1.88,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 174
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 6,
+    "reached": true,
+    "pre": {
+     "id": 26,
+     "d": 1.63,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 183
+    },
+    "hitsAfter": 0,
+    "hpAfter": 3,
+    "landed": false
+   },
+   {
+    "i": 7,
+    "reached": true,
+    "pre": {
+     "id": 27,
+     "d": 1.68,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 193
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 8,
+    "reached": true,
+    "pre": {
+     "id": 28,
+     "d": 1.19,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 202
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 9,
+    "reached": true,
+    "pre": {
+     "id": 29,
+     "d": 1.8,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "tick": 210
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   }
+  ]
+ },
+ "bootJumped": true,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 1,
+  "firstJumpDone": true
+ },
+ "consoleErrors": []
+}

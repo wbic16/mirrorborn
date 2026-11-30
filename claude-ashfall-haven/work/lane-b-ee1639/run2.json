@@ -1,0 +1,93 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "behind": {
+   "reached": true,
+   "hpLostWhileBehind": 5,
+   "behindEvents": [
+    {
+     "tick": 19,
+     "near": [
+      {
+       "id": 16,
+       "kind": "surface",
+       "dist": 5.52,
+       "foxFacing": 3.12,
+       "boss": null
+      }
+     ]
+    },
+    {
+     "tick": 27,
+     "near": [
+      {
+       "id": 16,
+       "kind": "surface",
+       "dist": 0.78,
+       "foxFacing": 2.76,
+       "boss": null
+      }
+     ]
+    }
+   ],
+   "hpLostAfterTurning": 9
+  },
+  "guardian": [
+   {
+    "trial": 1,
+    "killed": true,
+    "died": false,
+    "secs": "36.0",
+    "chargedReleases": 21,
+    "foxHpStart": 20,
+    "foxHpEnd": 11,
+    "foxDamage": 9,
+    "guardianHpEnd": 0,
+    "fightTicksEnd": 51,
+    "ticksElapsed": 55,
+    "bossStateSamples": {
+     "guard": 24,
+     "stalk": 33,
+     "telegraph": 36,
+     "slam": 34,
+     "exposed": 136,
+     "wind": 32,
+     "rush": 59
+    },
+    "hpEvents": 2
+   },
+   {
+    "trial": 2,
+    "killed": false,
+    "died": true,
+    "secs": "12.1",
+    "chargedReleases": 8,
+    "foxHpStart": 20,
+    "foxHpEnd": 0,
+    "foxDamage": 20,
+    "guardianHpEnd": 28,
+    "fightTicksEnd": 70,
+    "ticksElapsed": 19,
+    "bossStateSamples": {
+     "exposed": 48,
+     "stalk": 20,
+     "telegraph": 39,
+     "slam": 14
+    },
+    "hpEvents": 4
+   }
+  ]
+ },
+ "bootJumped": true,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 1,
+  "firstJumpDone": true
+ },
+ "consoleErrors": []
+}

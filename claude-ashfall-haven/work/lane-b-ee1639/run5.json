@@ -1,0 +1,313 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "strikeAtApproach": [
+   {
+    "i": 0,
+    "reached": true,
+    "pre": {
+     "id": 16,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 37
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 1,
+    "reached": true,
+    "pre": {
+     "id": 17,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 45
+    },
+    "hitsAfter": 0,
+    "hpAfter": 3,
+    "landed": false
+   },
+   {
+    "i": 2,
+    "reached": true,
+    "pre": {
+     "id": 21,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 54
+    },
+    "hitsAfter": 0,
+    "hpAfter": 3,
+    "landed": false
+   },
+   {
+    "i": 3,
+    "reached": true,
+    "pre": {
+     "id": 22,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 61
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 4,
+    "reached": true,
+    "pre": {
+     "id": 23,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 70
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 5,
+    "reached": true,
+    "pre": {
+     "id": 24,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 81
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 6,
+    "reached": true,
+    "pre": {
+     "id": 25,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 90
+    },
+    "hitsAfter": 0,
+    "hpAfter": 3,
+    "landed": false
+   },
+   {
+    "i": 7,
+    "reached": true,
+    "pre": {
+     "id": 26,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 98
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 8,
+    "reached": true,
+    "pre": {
+     "id": 27,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 109
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 9,
+    "reached": true,
+    "pre": {
+     "id": 28,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 116
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 10,
+    "reached": true,
+    "pre": {
+     "id": 29,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 124
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 11,
+    "reached": true,
+    "pre": {
+     "id": 30,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 134
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 12,
+    "reached": true,
+    "pre": {
+     "id": 32,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 146
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   },
+   {
+    "i": 13,
+    "reached": true,
+    "pre": {
+     "id": 33,
+     "d": 1.58,
+     "hits": 0,
+     "hp": 3,
+     "eng": true,
+     "guard": 0,
+     "recoil": 0,
+     "stage": 1,
+     "vis": true,
+     "fam": true,
+     "ff": 0,
+     "tick": 157
+    },
+    "hitsAfter": 1,
+    "hpAfter": 2,
+    "landed": true
+   }
+  ]
+ },
+ "bootJumped": false,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 0,
+  "firstJumpDone": false
+ },
+ "consoleErrors": []
+}

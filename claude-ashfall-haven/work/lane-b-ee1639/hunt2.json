@@ -1,0 +1,952 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "phantom": {
+   "secs": 300,
+   "steps": 321,
+   "events": 20,
+   "unattributed": 4,
+   "lowHpResets": 3,
+   "sample": [
+    {
+     "t": 1796014738928,
+     "tick": 23,
+     "from": 20,
+     "to": 18,
+     "dmgnum": "it lunges — wide",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 16.0001,
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 6.5 blocks\nsurface #14 -- 13.1 blocks\nflicker #17 -- 14.4 blocks\nsurface #12 -- 20.7 blocks\nhusk #16 -- 26.6 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 20.1,
+       "foxFacing": 0.75,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 12.4,
+       "foxFacing": 1.01,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 6.62,
+       "foxFacing": 3.09,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 25.96,
+       "foxFacing": 0.86,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 14.61,
+       "foxFacing": 2.96,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 6.62,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014740928,
+     "tick": 26,
+     "from": 18,
+     "to": 16,
+     "dmgnum": "it lunges — wide",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 15.120099999999999,
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 3.9 blocks\nsurface #14 -- 6.5 blocks\nsurface #12 -- 13.4 blocks\nflicker #17 -- 17.5 blocks\nhusk #16 -- 22.1 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 12.75,
+       "foxFacing": 0.31,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 5.79,
+       "foxFacing": 0.71,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 4,
+       "foxFacing": 2.55,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 21.48,
+       "foxFacing": 0.3,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 17.73,
+       "foxFacing": 2.58,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 5.79,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 4,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014744111,
+     "tick": 31,
+     "from": 16,
+     "to": 13,
+     "dmgnum": "it lunges — wide",
+     "comms": "It lunges — and connects.",
+     "commsOp": "1",
+     "fy": 15.0001,
+     "aggro": "5 aggro -- distances in blocks\nflicker #17 -- 0.8 blocks\nsurface #15 -- 0.9 blocks\nsurface #14 -- 0.9 blocks\nsurface #12 -- 2.4 blocks\nhusk #16 -- 18.8 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.78,
+       "foxFacing": 1.3,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.98,
+       "foxFacing": 0.09,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 0.89,
+       "foxFacing": 2.31,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 18.12,
+       "foxFacing": 1.57,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.99,
+       "foxFacing": 2.05,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.78,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.98,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 0.89,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.99,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014745424,
+     "tick": 33,
+     "from": 13,
+     "to": 10,
+     "dmgnum": "Alight — it grows more dangerous",
+     "comms": "It lunges — and connects.",
+     "commsOp": "1",
+     "fy": 15.0001,
+     "aggro": "5 aggro -- distances in blocks\nsurface #12 -- 1.0 blocks\nsurface #14 -- 1.4 blocks\nsurface #15 -- 1.8 blocks\nflicker #17 -- 2.0 blocks\nhusk #16 -- 16.4 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.46,
+       "foxFacing": 0.51,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.69,
+       "foxFacing": 2.97,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.2,
+       "foxFacing": 3.11,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 15.7,
+       "foxFacing": 0.47,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 2.35,
+       "foxFacing": 2.98,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.46,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.69,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.2,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 2.35,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014747333,
+     "tick": 36,
+     "from": 10,
+     "to": 7,
+     "dmgnum": "it lunges — wide",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 17.0001,
+     "aggro": "5 aggro -- distances in blocks\nflicker #17 -- 1.7 blocks\nsurface #12 -- 2.3 blocks\nsurface #15 -- 2.5 blocks\nsurface #14 -- 3.1 blocks\nhusk #16 -- 17.5 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.59,
+       "foxFacing": 2.95,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 2.43,
+       "foxFacing": 2.51,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.12,
+       "foxFacing": 2.17,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 16.81,
+       "foxFacing": 2.74,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.13,
+       "foxFacing": 2.47,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.59,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 2.43,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 2.12,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.13,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014751905,
+     "tick": 43,
+     "from": 7,
+     "to": 5,
+     "dmgnum": "it lunges — wide",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 16.3101,
+     "aggro": "4 aggro -- distances in blocks\nsurface #12 -- 0.3 blocks\nflicker #17 -- 0.6 blocks\nsurface #14 -- 0.9 blocks\nhusk #16 -- 9.4 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.98,
+       "foxFacing": 2.5,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.92,
+       "foxFacing": 2.71,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 8.73,
+       "foxFacing": 0.91,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.97,
+       "foxFacing": 3.06,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.98,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.92,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 8.73,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.97,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014755805,
+     "tick": 49,
+     "from": 5,
+     "to": 2,
+     "dmgnum": "it braces",
+     "comms": "It lunges — and connects.",
+     "commsOp": "1",
+     "fy": 17.0001,
+     "aggro": "4 aggro -- distances in blocks\nsurface #14 -- 0.3 blocks\nsurface #12 -- 0.8 blocks\nflicker #17 -- 1.8 blocks\nhusk #16 -- 3.2 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.35,
+       "foxFacing": 1.79,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.91,
+       "foxFacing": 0.06,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 2.55,
+       "foxFacing": 2.6,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.13,
+       "foxFacing": 3.06,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 0.35,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.91,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 2.55,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.13,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014757772,
+     "tick": 52,
+     "from": 20,
+     "to": 17,
+     "dmgnum": "-1 · it holds",
+     "comms": "It lunges — and connects.",
+     "commsOp": "1",
+     "fy": 18.13253425,
+     "aggro": "4 aggro -- distances in blocks\nhusk #16 -- 1.2 blocks\nsurface #14 -- 1.3 blocks\nflicker #17 -- 1.5 blocks\nsurface #12 -- 2.2 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.75,
+       "foxFacing": 2.36,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.95,
+       "foxFacing": 2.66,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 1.4,
+       "foxFacing": 2.81,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.89,
+       "foxFacing": 0.6,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.75,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 0.95,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 1.4,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 0.89,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014759305,
+     "tick": 54,
+     "from": 17,
+     "to": 13,
+     "dmgnum": "-1 · it holds",
+     "comms": "It lunges — and connects.",
+     "commsOp": "1",
+     "fy": 16.0001,
+     "aggro": "4 aggro -- distances in blocks\nflicker #17 -- 1.0 blocks\nsurface #14 -- 1.0 blocks\nsurface #12 -- 1.4 blocks\nhusk #16 -- 3.0 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.12,
+       "foxFacing": 0.31,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.72,
+       "foxFacing": 0.18,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 3.72,
+       "foxFacing": 0.06,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.67,
+       "foxFacing": 0.17,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 2.12,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.72,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 3.72,
+       "eng": true,
+       "ag": false
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 1.67,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    },
+    {
+     "t": 1796014761628,
+     "tick": 58,
+     "from": 13,
+     "to": 10,
+     "dmgnum": "it braces",
+     "comms": "It lunges — and connects.",
+     "commsOp": "1",
+     "fy": 18.0001,
+     "aggro": "3 aggro -- distances in blocks\nhusk #16 -- 3.3 blocks\nsurface #12 -- 4.2 blocks\nsurface #14 -- 5.1 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 4.85,
+       "foxFacing": 2.76,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 5.74,
+       "foxFacing": 2.83,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 3.83,
+       "foxFacing": 2.56,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 4.85,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 5.74,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 3.83,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014763605,
+     "tick": 61,
+     "from": 10,
+     "to": 7,
+     "dmgnum": "it lunges — wide",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 16.0001,
+     "aggro": "3 aggro -- distances in blocks\nsurface #12 -- 0.6 blocks\nhusk #16 -- 4.4 blocks\nsurface #14 -- 7.2 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.3,
+       "foxFacing": 3.02,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 7.87,
+       "foxFacing": 2.63,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 5.11,
+       "foxFacing": 2.95,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 1.3,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 7.87,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 5.11,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014765524,
+     "tick": 64,
+     "from": 7,
+     "to": 4,
+     "dmgnum": "-1 · it holds",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 16.0001,
+     "aggro": "2 aggro -- distances in blocks\nsurface #14 -- 2.0 blocks\nhusk #16 -- 2.4 blocks",
+     "near": [
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.45,
+       "foxFacing": 2.28,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 2.71,
+       "foxFacing": 0.92,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 1.45,
+       "eng": true,
+       "ag": true
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 2.71,
+       "eng": true,
+       "ag": true
+      }
+     ]
+    }
+   ],
+   "unattributedDetail": [
+    {
+     "t": 1796014738928,
+     "tick": 23,
+     "from": 20,
+     "to": 18,
+     "dmgnum": "it lunges — wide",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 16.0001,
+     "aggro": "5 aggro -- distances in blocks\nsurface #15 -- 6.5 blocks\nsurface #14 -- 13.1 blocks\nflicker #17 -- 14.4 blocks\nsurface #12 -- 20.7 blocks\nhusk #16 -- 26.6 blocks",
+     "near": [
+      {
+       "id": 12,
+       "kind": "surface",
+       "dist": 20.1,
+       "foxFacing": 0.75,
+       "boss": null
+      },
+      {
+       "id": 14,
+       "kind": "surface",
+       "dist": 12.4,
+       "foxFacing": 1.01,
+       "boss": null
+      },
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 6.62,
+       "foxFacing": 3.09,
+       "boss": null
+      },
+      {
+       "id": 16,
+       "kind": "husk",
+       "dist": 25.96,
+       "foxFacing": 0.86,
+       "boss": null
+      },
+      {
+       "id": 17,
+       "kind": "flicker",
+       "dist": 14.61,
+       "foxFacing": 2.96,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 15,
+       "kind": "surface",
+       "dist": 6.62,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    },
+    {
+     "t": 1796014781810,
+     "tick": 89,
+     "from": 17,
+     "to": 16,
+     "dmgnum": "+10 flux",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 19.0001,
+     "aggro": "1 aggro -- distances in blocks\nhusk #18 -- 17.4 blocks",
+     "near": [
+      {
+       "id": 18,
+       "kind": "husk",
+       "dist": 16.68,
+       "foxFacing": 2.72,
+       "boss": null
+      }
+     ],
+     "allNear": []
+    },
+    {
+     "t": 1796014794138,
+     "tick": 108,
+     "from": 16,
+     "to": 14,
+     "dmgnum": "it braces",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 18.0001,
+     "aggro": "1 aggro -- distances in blocks\nhusk #18 -- 15.0 blocks",
+     "near": [
+      {
+       "id": 18,
+       "kind": "husk",
+       "dist": 14.54,
+       "foxFacing": 1.93,
+       "boss": null
+      }
+     ],
+     "allNear": []
+    },
+    {
+     "t": 1796014804596,
+     "tick": 124,
+     "from": 14,
+     "to": 11,
+     "dmgnum": "it braces",
+     "comms": "A spit of dark catches you.",
+     "commsOp": "1",
+     "fy": 16.0001,
+     "aggro": "1 aggro -- distances in blocks\nhusk #18 -- 10.0 blocks",
+     "near": [
+      {
+       "id": 18,
+       "kind": "husk",
+       "dist": 10,
+       "foxFacing": 1.76,
+       "boss": null
+      }
+     ],
+     "allNear": [
+      {
+       "id": 18,
+       "kind": "husk",
+       "dist": 10,
+       "eng": true,
+       "ag": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "bootJumped": true,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 1,
+  "firstJumpDone": true
+ },
+ "consoleErrors": []
+}

@@ -1,0 +1,42 @@
+{
+ "build": "NF_SHIP_EE:1630",
+ "head": "a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4",
+ "route": "file:///home/wbic16/nova-fox-play/nf/builds/demo141/index.html",
+ "phases": {
+  "guardian": [
+   {
+    "trial": 1,
+    "killed": true,
+    "died": false,
+    "secs": "19.0",
+    "chargedReleases": 10,
+    "foxHpStart": 20,
+    "foxHpEnd": 7,
+    "foxDamage": 13,
+    "guardianHpEnd": 0,
+    "fightTicksEnd": 23,
+    "ticksElapsed": 29,
+    "bossStateSamples": {
+     "guard": 19,
+     "stalk": 8,
+     "telegraph": 18,
+     "slam": 13,
+     "exposed": 61,
+     "wind": 12,
+     "rush": 26
+    },
+    "hpEvents": 4
+   }
+  ]
+ },
+ "bootJumped": true,
+ "stamp": "NF_SHIP_EE:1630",
+ "pre": {
+  "realm": "nova",
+  "warded": true,
+  "hp": 20,
+  "jumped": 1,
+  "firstJumpDone": true
+ },
+ "consoleErrors": []
+}
