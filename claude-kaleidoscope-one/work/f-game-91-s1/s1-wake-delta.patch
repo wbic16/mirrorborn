@@ -1,0 +1,861 @@
+diff --git builds/demo142/build3.py builds/demo143/build3.py
+index de5f093..68e24a1 100644
+--- builds/demo142/build3.py
++++ builds/demo143/build3.py
+@@ -61,6 +61,7 @@ solver = re.sub(r"^export ", "", read("solver.js"), flags=re.M)
+ speedrun = re.sub(r"^export ", "", read("speedrun.js"), flags=re.M)
+ banter = re.sub(r"^export ", "", read("banter.js"), flags=re.M)
+ scheme = re.sub(r"^export ", "", read("scheme.js"), flags=re.M)
++scenes = re.sub(r"^export ", "", read("scenes.js"), flags=re.M)
+ musiccore = re.sub(r"^export ", "", read("music.js"), flags=re.M)
+ 
+ # Narration audio: embed every script beat, keyed by beat ID.
+@@ -359,6 +360,8 @@ parts = [
+     banter,
+     "// ===== control schemes: preference, flip, N-03 variants (source: scheme.js) =====",
+     scheme,
++    "// ===== cutscenes: the scene state, S-1 the Wake (source: scenes.js) =====",
++    scenes,
+     "// ===== player ideas: the telling door's chart lines (source: ideas.js) =====",
+     re.sub(r"^export ", "", read("ideas.js"), flags=re.M),
+     "// ===== collectibles: the Homecoming chart logic (source: collectibles.js) =====",
+@@ -427,7 +430,7 @@ if LITE:
+         "per-part strip assembly differs from the whole-module strip"
+     PART_NAMES = ["three", "wasm-core", "narration", "intro", "world",
+                   "economy", "identity", "solver", "forms", "speedrun", "banter",
+-                  "scheme", "ideas", "collectibles", "questgivers", "xfactor", "gdial",
++                  "scheme", "scenes", "ideas", "collectibles", "questgivers", "xfactor", "gdial",
+                   "feedback", "shiplog", "mp", "music", "game"]
+     module_coords = []
+     module_names = {}
+diff --git builds/demo142/game3.js builds/demo143/game3.js
+index 416109d..8d81a35 100644
+--- builds/demo142/game3.js
++++ builds/demo143/game3.js
+@@ -137,6 +137,8 @@ const state = {
+   gestureUsed: false,
+   introKind: null,
+   introUntil: 0,
++  scene: null, // F-GAME-91 (S-1): the running cutscene, or null — the intro hold, generalized (scenes.js)
++  sceneBlend: null, // the camera's way back to the eye after a skip
+   warpT0: 0, // when the warp announcement last fired (demo18)
+   realmSince: 0, // when the fox entered the realm it stands in (demo18)
+   swingT: 1, // swing-arc animation clock (1 = idle)
+@@ -1542,6 +1544,32 @@ const narration = {
+     this.breath(0);
+     return true;
+   },
++  // F-GAME-91 (S-1): a skipped scene lets go of its beats. `mark`
++  // are beats the guide had already reached: cut if speaking, taken
++  // from the queue, and recorded in skippedIds exactly like the
++  // player's own skipLine. `dequeueOnly` are beats the scene queued
++  // for a guide step the player has not reached: taken from the
++  // queue but NOT marked, so that step speaks its own beat when the
++  // player takes it, as the shipped opening always has.
++  skipBeats(mark, dequeueOnly) {
++    const all = [...mark, ...dequeueOnly];
++    this.queue = this.queue.filter((q) => !all.includes(q.id));
++    let cut = false;
++    if (this.speaking && all.includes(this.speakingId)) {
++      const a = this.speaking;
++      this.speaking = null;
++      this.speakingId = null;
++      this.speakingEntry = null;
++      try { a.pause(); } catch (e) { /* already silent */ }
++      cut = true;
++    }
++    for (const id of mark) {
++      if (!this.skippedIds.includes(id)) this.skippedIds.push(id);
++    }
++    while (this.skippedIds.length > 64) this.skippedIds.shift();
++    if (cut) this.breath(0);
++    return cut;
++  },
+   syncToGuide(beatId) {
+     this.queue = this.queue.filter((q) =>
+       !q.id.startsWith("N-") ||
+@@ -6548,10 +6576,131 @@ function flashDamage() {
+     el.style.opacity = "0";
+   });
+ }
++// ---------- cutscenes: the scene state (F-GAME-91, slice S-1 "the Wake") ----------
++// CUTSCENES-DESIGN.md §2, built: `state.scene` generalizes the
++// monster intro's "featured, not fighting" hold. While it runs the
++// camera follows the scene's gaze path instead of the player's look
++// (the fox's body never moves; the camera stays at his eyes), input
++// is locked, monsters hold and nothing can hurt him, and the beats
++// speak in order through the existing narration queue. The pure
++// half (path, once-rule, ceilings, skip plan) is scenes.js.
++// Open questions stay Will's: no new lines, no rewatch, no letterbox.
++let scenesSeen = scenesSeenFrom(LS.get(SCENES_KEY, []));
++function sceneStepLine(stepId) {
++  const g = GUIDE.find((x) => x.id === stepId);
++  return g ? g.lines[0] : "";
++}
++function sceneJoyRel(sc) {
++  if (!joyMesh) return { dyaw: 0, pitch: 0 };
++  const e = eyePos();
++  const dx = joyMesh.position.x - e.x, dy = joyMesh.position.y - e.y, dz = joyMesh.position.z - e.z;
++  const h = Math.hypot(dx, dz);
++  if (h < 0.3) return { dyaw: 0, pitch: 0 };
++  return { dyaw: angleWrap(Math.atan2(-dx, -dz) - sc.yaw0), pitch: Math.atan2(dy, h) };
++}
++function startScene(id) {
++  if (!sceneMayStart(id, {
++    seen: scenesSeen, scene: state.scene, dead: state.dead, transit: !!state.transit,
++    splash: state.splash, realm: state.realm, guideStep: state.guideStep, guideDone: state.guideDone,
++  })) return false;
++  const times = sceneBeatTimes(SCENE_WAKE_BEATS);
++  state.scene = {
++    id, t: 0, dur: sceneDuration(id),
++    yaw0: state.yaw, pitch0: state.pitch, // the view he woke with; the scene walks away from it and back
++    beatTimes: times.beats, beatIds: times.beats.map((b) => b.id),
++    second: false, heldSeen: false, pose: null,
++  };
++  scenesSeen = [...scenesSeen, id];
++  LS.set(SCENES_KEY, scenesSeen); // played once per save: counted when it starts, watched or skipped
++  stopMouseHold();
++  // The beats, in order, through the shipped queue. The guide
++  // already queued N-01 at load (play() ignores a beat already
++  // waiting), so this adds N-02 behind it and nothing doubles.
++  for (const b of times.beats) playBeat(b.id);
++  toast(sceneStepLine("wake"), Math.round((times.beats[0].end - times.beats[0].start) * 1000) + 400);
++  const hint = $("sceneskip");
++  if (hint) hint.style.display = "block";
++  renderGuide(); // the panel steps aside; the scene carries the lines
++  syncHud();
++  return true;
++}
++// The camera's pose for this frame: absolute { yaw, pitch, dy }, or
++// null when the player's own view stands.
++function sceneCameraNow(now) {
++  const sc = state.scene;
++  if (sc) {
++    const p = scenePoseAt(sc.id, sc.t, { joy: sceneJoyRel(sc), livePitch: sc.pitch0 });
++    sc.pose = { yaw: sc.yaw0 + p.dyaw, pitch: p.pitch, dy: p.dy };
++    return sc.pose;
++  }
++  const b = state.sceneBlend;
++  if (b) {
++    const u = (now - b.t0) / 1000 / SCENE_BLEND_S;
++    if (u >= 1) { state.sceneBlend = null; return null; }
++    const from = { dyaw: angleWrap(b.from.yaw - state.yaw), pitch: b.from.pitch, dy: b.from.dy };
++    const k = sceneBlend(from, { dyaw: 0, pitch: state.pitch, dy: 0 }, u);
++    return { yaw: state.yaw + k.dyaw, pitch: k.pitch, dy: k.dy };
++  }
++  return null;
++}
++function sceneTick(now, dt) {
++  const sc = state.scene;
++  if (!sc) return;
++  if (state.dead || state.transit || state.realm !== "nova") { endScene("skipped"); return; }
++  // The scene's clock stands with the voice: an unwatched tab (the
++  // narration holds, and the interrupted beat speaks again from its
++  // top on return) or an open menu pauses it; a hold puts the clock
++  // back to the start of the beat it was inside.
++  const held = narration.held || document.hidden || menuIsOpen();
++  if (narration.held && !sc.heldSeen) {
++    sc.heldSeen = true;
++    sc.t = sceneRewindForHold(sc.t, sc.beatTimes);
++  } else if (!narration.held) {
++    sc.heldSeen = false;
++  }
++  if (!held) sc.t += dt;
++  // N-02 begins: the guide's own step moves with it (the game code
++  // makes the state change; the scene only stages it).
++  if (!sc.second && sc.t >= sc.beatTimes[1].start) {
++    sc.second = true;
++    const cur = guideCurrent();
++    if (cur && cur.id === "wake" && !state.guideDone) guideAdvance();
++    toast(sceneStepLine("rifts"), Math.round((sc.beatTimes[1].end - sc.beatTimes[1].start) * 1000) + 400);
++  }
++  if (sc.t >= sc.dur || sc.t >= sceneCeilingS(sc.id)) endScene("watched");
++}
++function endScene(how) {
++  const sc = state.scene;
++  if (!sc) return false;
++  const now = performance.now();
++  const pose = sc.pose;
++  state.scene = null;
++  const hint = $("sceneskip");
++  if (hint) hint.style.display = "none";
++  if (how === "skipped") {
++    if (pose) state.sceneBlend = { t0: now, from: pose }; // control is back; the gaze walks home over SCENE_BLEND_S
++    const plan = sceneSkipPlan(sc.beatIds, (sid) => GUIDE.findIndex((g) => g.id === sid), state.guideStep);
++    narration.skipBeats(plan.mark, plan.dequeueOnly);
++  }
++  // The beat is never lost with the scene: the world log carries the
++  // moment (the shipped sub.log path), and the guide's step stays
++  // readable in its panel.
++  const line = sceneLogLine(sc.id, how);
++  if (line) sub.log(line.op, realmName(state.realm), line.detail);
++  renderGuide();
++  syncHud();
++  return true;
++}
++function sceneAdvanceInput() {
++  if (!state.scene) return false;
++  endScene("skipped");
++  return true;
++}
+ // Arrival's ward (feedback #4): no harm on the starting ground, and
+ // none until your first jump has landed — the world lets you learn
+ // your feet before it tests them. The HUD says when the ward holds.
+ function isWarded() {
++  if (state.scene) return true; // F-GAME-91: a scene is a held world — nothing can hurt the fox mid-scene
+   if (!state.firstJumpDone) return true;
+   if (performance.now() < state.introUntil + 1000) return true; // featured, not fighting
+   const a = ARRIVAL[state.realm];
+@@ -9405,7 +9554,7 @@ function renderGuide() {
+     clearTimeout(state.notesTimer);
+     syncHud();
+   }
+-  panel.style.display = "block";
++  panel.style.display = state.scene ? "none" : "block"; // F-GAME-91: the scene's own surface carries the lines while it runs
+   refreshJoyPortraits(true);
+   // F-1: while the opening exchange runs, the way out of it is
+   // not a ghost — the dismiss stands lit until the handover.
+@@ -11391,7 +11540,7 @@ function syncHardcoreMenuItem() {
+ // game boots exactly as a brand-new player's does (the same door
+ // loadLocalSave takes).
+ const NEW_GAME_KEYS = [
+-  "nova-phox-guide",
++  "nova-phox-guide", SCENES_KEY, // F-GAME-91: a new game plays the Wake again
+   "nova-phox-name", "nova-phox-standings", "nova-phox-introduced",
+   "nova-phox-outbox", "nova-phox-outbox-folded", "nova-phox-outbox-dropped",
+   "nova-phox-posted", "nova-phox-economy", "nova-phox-eco-outbox",
+@@ -11954,6 +12103,7 @@ function dismissSplash() {
+   // choice, taken by playing. The card was presented on load and
+   // stays usable for as long as the splash is up.
+   dismissAuthPrompt();
++  startScene("wake"); // F-GAME-91 (S-1): the first thing a new fox sees after the panel — once per save
+ }
+ window.__splashDismiss = dismissSplash;
+ 
+@@ -12006,6 +12156,7 @@ document.addEventListener("mousemove", (e) => {
+     }
+   }
+   if (!pointerLocked) return;
++  if (state.scene) return; // F-GAME-91: the look is the scene's while it runs
+   state.yaw -= e.movementX * 0.0023 * state.gravDir;
+   state.pitch -= e.movementY * 0.0023 * state.gravDir;
+   state.pitch = Math.max(-1.5, Math.min(1.5, state.pitch));
+@@ -12033,6 +12184,7 @@ document.addEventListener("mousedown", (e) => {
+     if (e.target === renderer.domElement) lockPointer();
+     return;
+   }
++  if (state.scene && !menuIsOpen()) { sceneAdvanceInput(); return; } // F-GAME-91: a click is the advance gesture; it skips and does nothing else
+   if (e.button === 2) { gestureBegin(e); return; }
+   if (e.button === 0 && e.shiftKey && e.target === renderer.domElement) {
+     state.flute = { travel: 0, lastClientY: e.clientY, band: null };
+@@ -12230,7 +12382,17 @@ document.addEventListener("keydown", (e) => {
+   // F-GAME-57/58: while looking through a viewport, any key puts the look down.
+   if (state.viewportLook) { endViewportLook(); return; }
+   sfx.unlock(); // F-GROK-11: the same press that steps the splash aside and unlocks the narration also unlocks the synthesized audio
++  const splashWas = state.splash;
+   if (state.splash) dismissSplash(); // any key steps the panel aside (#15) -- A2-MOVE (Play 1, item 1): and the SAME press still counts below, so a movement key held from spawn actually moves the fox
++  // F-GAME-91: while a scene runs the keyboard is the scene's. Enter
++  // or Space skips it — except on the press that just stepped the
++  // splash aside, or a held key repeating — and Esc still opens the
++  // menu; every other key is spent. (The press that dismissed the
++  // splash is NOT also an advance: it started the scene.)
++  if (state.scene && e.code !== "Escape") {
++    if (!splashWas && !e.repeat && (e.code === "Enter" || e.code === "Space")) sceneAdvanceInput();
++    return;
++  }
+   // F-GAME-93 (EE 1610): F1 toggles the aggro diagnostic. It is
+   // bound to nothing else (checked free against BIND, the note
+   // rows and the keydown switch) and is reserved above, so no
+@@ -12653,6 +12815,7 @@ document.addEventListener("touchstart", (e) => {
+ }, { passive: false });
+ document.addEventListener("touchmove", (e) => {
+   if (touch.lookId === null) return;
++  if (state.scene) return; // F-GAME-91: the look is the scene's while it runs
+   for (const t of e.changedTouches) {
+     if (t.identifier !== touch.lookId) continue;
+     e.preventDefault();
+@@ -12766,7 +12929,7 @@ function animate() {
+   const now = performance.now();
+   const dt = Math.min(0.1, (now - lastT) / 1000);
+   lastT = now;
+-  if (!state.dead && !state.viewportLook) updatePlayer(dt);
++  if (!state.dead && !state.viewportLook && !state.scene) updatePlayer(dt); // F-GAME-91: a scene takes the fox's hands off the world
+   if (state.transit) transitStep(now, dt); // EE 995: walking the passage
+   else if (!state.dead) riftStep(now, dt);
+   if (!state.dead) viewportStep(now);
+@@ -12867,16 +13030,19 @@ function animate() {
+   }
+   questWasDone = sub.questDone;
+   speedrunTick(now);
++  sceneTick(now, dt); // F-GAME-91 (S-1): the scene's clock, its beats, its end
+   // Camera: eye + stride bob + strafe weave + the gravity roll.
+   const eye = eyePos();
+   const bobY = state.onGround ? Math.abs(Math.sin(state.bobPhase)) * 0.055 : 0;
+   eye.y += bobY * state.gravDir;
++  const scenePose = sceneCameraNow(now); // F-GAME-91: the gaze path (or its way home), else null
++  if (scenePose) eye.y += scenePose.dy * state.gravDir;
+   camera.position.copy(eye);
+   if (skyGroup) skyGroup.position.copy(camera.position);
+   const roll = (state._lean || 0) + Math.sin(state.bobPhase) * 0.004 +
+     (state.gravDir < 0 ? Math.PI : 0);
+   camera.quaternion.setFromEuler(new THREE.Euler(
+-    state.pitch, state.yaw, roll, "YXZ"));
++    scenePose ? scenePose.pitch : state.pitch, scenePose ? scenePose.yaw : state.yaw, roll, "YXZ"));
+   // Guide steps that poll (movement, jump) advance here.
+   const step = guideCurrent();
+   if (step && step.until && step.until()) guideAdvance();
+@@ -12908,7 +13074,7 @@ let lastTickPos = null;
+ setInterval(() => {
+   // During a featured introduction the things hold their places —
+   // presented, not hunting (feedback #8). Life and growth go on.
+-  const presented = performance.now() < state.introUntil;
++  const presented = performance.now() < state.introUntil || !!state.scene; // F-GAME-91: a scene holds the things too
+   // EE 1023 (item 7): how far the fox has travelled since the last
+   // tick — the traversal the growth lend in subspace reads.
+   const pace = lastTickPos
+@@ -14189,6 +14355,16 @@ window.NOVA_FOX3 = {
+   craftingToggle: (force) => toggleCrafting(force),
+   applyPalette: (id) => applyRealmPalette(id),
+   screenPos: () => (introScreen ? introScreen.position : null),
++  // F-GAME-91 (S-1): the scene's handles — state, the camera pose it
++  // is driving, and the verbs a probe needs (start, skip, the record).
++  sceneState: () => (state.scene ? {
++    id: state.scene.id, t: state.scene.t, dur: state.scene.dur,
++    second: state.scene.second, pose: state.scene.pose,
++  } : null),
++  sceneBlendLive: () => !!state.sceneBlend,
++  sceneStart: (id) => startScene(id || "wake"),
++  sceneSkip: () => sceneAdvanceInput(),
++  scenesSeen: () => [...scenesSeen],
+   // demo8 handles: the telling door — queue, read-back, the door.
+   ideaState: () => ({
+     coord: BACKEND.ideaCoord,
+diff --git builds/demo142/page3.html builds/demo143/page3.html
+index 5e73670..fa373cf 100644
+--- builds/demo142/page3.html
++++ builds/demo143/page3.html
+@@ -591,6 +591,12 @@
+     left: 50%; top: 104px; transform: translateX(-50%); display: none;
+     color: #ffe1a8; font-size: 14px; text-shadow: 0 1px 5px #000; pointer-events: none;
+   }
++  /* F-GAME-91 (S-1): the scene's one surface — a quiet skip hint; screen bars are Will's ruling (design 5), not a default. */
++  #sceneskip {
++    left: 50%; bottom: 22px; transform: translateX(-50%); display: none; z-index: 12;
++    color: #cfe9f5; font-size: 12px; letter-spacing: 0.12em; opacity: 0.72;
++    text-shadow: 0 1px 5px #000; pointer-events: none;
++  }
+ 
+   #splash {
+     position: fixed; inset: 0; z-index: 40; background: #000000;
+@@ -791,6 +797,7 @@
+ <div class="overlay" id="hatbrim"></div>
+ <div class="overlay" id="wardline"></div>
+ <div class="overlay" id="doorline"></div>
++<div class="overlay" id="sceneskip">Enter, Space or a click — skip</div>
+ <div class="overlay" id="dmgnum"></div>
+ <div id="waypoint"></div>
+ <div class="overlay" id="striker"><div id="striker-cap"></div><div id="striker-word">strike</div></div>
+diff --git builds/demo142/test3.mjs builds/demo143/test3.mjs
+index 3475224..0291466 100644
+--- builds/demo142/test3.mjs
++++ builds/demo143/test3.mjs
+@@ -111,6 +111,11 @@ import {
+   SCHEME_PREF_KEY, schemeFromPref, schemeFromLegacy, isScheme,
+   otherScheme, prefForScheme, resolveScheme, schemeBeatId,
+ } from "./scheme.js";
++import {
++  SCENES_KEY, sceneCeilingS, SCENE_CEILING_S, SCENE_OPENING_RATE, SCENE_TAIL_S, SCENE_BLEND_S, SCENE_WAKE_BEATS,
++  sceneBeatTimes, sceneDuration, scenePoseAt, sceneBlend, scenesSeenFrom, sceneMayStart,
++  sceneSkipPlan, sceneLogLine, sceneRewindForHold,
++} from "./scenes.js";
+ import {
+   GRAV_BASE, TERM_BASE, FREQ_RIPPLE, FREE_MAG, FREE_FREQ, WRITE_GAP_MS,
+   SOS_PATTERN, HOME_REALM, HOME_ARRIVAL, MAG_STOPS, FREQ_STOPS, DIAL_REALMS,
+@@ -13849,5 +13854,286 @@ for (const s of ["", "nova-prime|scroll|0,0", "1,4,9", "x".repeat(300)]) {
+   }
+ }
+ 
++// ======================================================================
++// F-GAME-91 slice S-1 — the scene state + the Wake (EE 1643).
++// CUTSCENES-DESIGN.md §2/§4: the scene-state mechanism generalizing the
++// intro hold; the Wake sequence; skippable from the first second;
++// play-once per save. Pure half: scenes.js. View half: game3.js, run
++// here by extraction with stubbed globals (no WebGL on the seat).
++// ======================================================================
++{
++  const gameS1 = readFileSync(new URL("./game3.js", import.meta.url), "utf8");
++  const manifestS1 = readFileSync(new URL("../../audio/narration-audio-joy/MANIFEST.md", import.meta.url), "utf8");
++  const near = (a, b, e = 1e-6) => Math.abs(a - b) <= e;
++
++  // --- ceilings and length discipline (design 2) ---
++  check("S-1: the opening's ceiling is 60 s and every other scene's is 45 s",
++    sceneCeilingS("wake") === 60 && sceneCeilingS("anything-else") === 45);
++  const wakeDur = sceneDuration("wake");
++  check(`S-1: the Wake runs ${wakeDur.toFixed(2)} s — inside the 60 s ceiling and the 20-35 s target`,
++    wakeDur <= sceneCeilingS("wake") && wakeDur >= 20 && wakeDur <= 35);
++  const bt = sceneBeatTimes(SCENE_WAKE_BEATS);
++  check("S-1: the beats are N-01 then N-02, back to back (no breath between opening lines), in order",
++    bt.beats.map((b) => b.id).join(",") === "N-01,N-02" && near(bt.beats[0].end, bt.beats[1].start) &&
++    bt.beats[0].start < bt.beats[1].start && near(bt.dur, bt.voiceEnd + SCENE_TAIL_S));
++  const recorded = (id) => Number((new RegExp(`\\| ${id} \\| [^|]+\\| ([0-9.]+) s`).exec(manifestS1) || [])[1]);
++  check("S-1: the scene's recorded lengths are the manifest's (N-01 12.43 s, N-02 13.32 s) — the clock cannot drift from the takes",
++    near(recorded("N-01"), SCENE_WAKE_BEATS[0].recordedS) && near(recorded("N-02"), SCENE_WAKE_BEATS[1].recordedS));
++  check("S-1: the clock runs on SPOKEN length — the narration queue's own OPENING_RATE",
++    gameS1.includes("OPENING_RATE: 1.4") && SCENE_OPENING_RATE === 1.4);
++
++  // --- the gaze path: the camera is the fox ---
++  const poseCtx = { joy: { dyaw: 0.31, pitch: 0.12 }, livePitch: -0.2 };
++  const p0 = scenePoseAt("wake", 0, poseCtx), pEnd = scenePoseAt("wake", wakeDur, poseCtx);
++  check("S-1: the gaze starts low on the ground (waking) and rises",
++    p0.pitch < -0.5 && p0.dy < -0.5 && scenePoseAt("wake", 1.6, poseCtx).dy === 0 && scenePoseAt("wake", 1.6, poseCtx).pitch > -0.1);
++  check("S-1: the path ends exactly on the player's own view (control returns without a jump)",
++    pEnd.dyaw === 0 && pEnd.dy === 0 && pEnd.pitch === poseCtx.livePitch);
++  check("S-1: the path follows Joy live, not a spot — the Joy vantages read the live direction",
++    near(scenePoseAt("wake", 3.2, poseCtx).dyaw, 0.31) && near(scenePoseAt("wake", 9.0, poseCtx).pitch, 0.12) &&
++    near(scenePoseAt("wake", 3.2, { joy: { dyaw: -0.5, pitch: 0.3 }, livePitch: 0 }).dyaw, -0.5));
++  {
++    let maxStep = 0, finite = true, prev = scenePoseAt("wake", 0, poseCtx), minDy = 0, maxDy = 0;
++    for (let t = 0.01; t <= wakeDur; t += 0.01) {
++      const p = scenePoseAt("wake", t, poseCtx);
++      finite = finite && [p.dyaw, p.pitch, p.dy].every(Number.isFinite);
++      maxStep = Math.max(maxStep, Math.abs(p.dyaw - prev.dyaw), Math.abs(p.pitch - prev.pitch), Math.abs(p.dy - prev.dy));
++      minDy = Math.min(minDy, p.dy); maxDy = Math.max(maxDy, p.dy);
++      prev = p;
++    }
++    check(`S-1: the gaze is a walked path, never a cut (largest 10 ms step ${maxStep.toFixed(4)} rad/m), always finite`,
++      finite && maxStep < 0.03);
++    check("S-1: the scene moves only the gaze — a pose is {dyaw, pitch, dy}: no body position, and the eyes only ever dip, never rise above stand height",
++      Object.keys(p0).sort().join(",") === "dy,dyaw,pitch" && minDy >= -1 && maxDy <= 0);
++  }
++  check("S-1: an unknown scene has no path and no duration (nothing beyond S-1 is built)",
++    scenePoseAt("rescue", 1, poseCtx) === null && sceneDuration("rescue") === 0 &&
++    !sceneMayStart("rescue", { seen: [], realm: "nova", guideStep: 0 }));
++  const b0 = sceneBlend({ dyaw: 1, pitch: -0.5, dy: -0.4 }, { dyaw: 0, pitch: 0.2, dy: 0 }, 0);
++  const b1 = sceneBlend({ dyaw: 1, pitch: -0.5, dy: -0.4 }, { dyaw: 0, pitch: 0.2, dy: 0 }, 1);
++  check("S-1: the way home — the blend begins at the pose the skip caught and ends on the player's view",
++    b0.dyaw === 1 && b0.pitch === -0.5 && b0.dy === -0.4 && b1.dyaw === 0 && near(b1.pitch, 0.2) && b1.dy === 0);
++
++  // --- once per save; a continued game's opening is never staged after the fact ---
++  const fresh = { seen: [], scene: null, dead: false, transit: false, splash: false, realm: "nova", guideStep: 0, guideDone: false };
++  check("S-1: a new fox at the lesson's first step, splash stepped aside, gets the Wake",
++    sceneMayStart("wake", fresh) === true);
++  check("S-1: play-once per save — once started (watched OR skipped) the Wake never stages again",
++    sceneMayStart("wake", { ...fresh, seen: ["wake"] }) === false);
++  check("S-1: a continued game never gets its opening staged after the fact (guide past step 0, or finished)",
++    sceneMayStart("wake", { ...fresh, guideStep: 1 }) === false && sceneMayStart("wake", { ...fresh, guideDone: true }) === false);
++  check("S-1: no scene over the splash, a death, a transit, another realm, or another scene",
++    [{ splash: true }, { dead: true }, { transit: true }, { realm: "ashfall" }, { scene: { id: "wake" } }]
++      .every((o) => sceneMayStart("wake", { ...fresh, ...o }) === false));
++  check("S-1: a corrupt stored record is an empty record, not an error",
++    scenesSeenFrom(null).length === 0 && scenesSeenFrom("wake").length === 0 && scenesSeenFrom({}).length === 0 &&
++    scenesSeenFrom(["wake", 3, null]).join() === "wake");
++  check("S-1: a new game plays the Wake again — the scene record is in NEW_GAME_KEYS, beside the guide's place",
++    /const NEW_GAME_KEYS = \[\s*"nova-phox-guide", SCENES_KEY/.test(gameS1) && SCENES_KEY === "nova-phox-scenes");
++
++  // --- skip without losing the beat ---
++  const stepIdx = (sid) => ["wake", "rifts"].indexOf(sid);
++  const planA = sceneSkipPlan(["N-01", "N-02"], stepIdx, 0);
++  const planB = sceneSkipPlan(["N-01", "N-02"], stepIdx, 1);
++  check("S-1: a skip at the wake step marks N-01 skipped and only DEQUEUES N-02 (its guide step is still to come and speaks it)",
++    planA.mark.join() === "N-01" && planA.dequeueOnly.join() === "N-02");
++  check("S-1: a skip once the guide has moved to the rifts step marks both beats skipped",
++    planB.mark.join() === "N-01,N-02" && planB.dequeueOnly.length === 0);
++  check("S-1: the world log carries the moment, watched or skipped (op 'wake', the key line in the detail)",
++    sceneLogLine("wake", "watched").op === "wake" && /ten realms have appeared \(watched\)/.test(sceneLogLine("wake", "watched").detail) &&
++    /\(skipped\)/.test(sceneLogLine("wake", "skipped").detail) && sceneLogLine("rescue", "x") === null);
++  check("S-1: an unwatched tab rewinds the clock to the start of the beat it was inside (the voice re-speaks it whole); between beats it stays",
++    near(sceneRewindForHold(5, bt.beats), bt.beats[0].start) && near(sceneRewindForHold(12, bt.beats), bt.beats[1].start) &&
++    sceneRewindForHold(0.1, bt.beats) === 0.1 && sceneRewindForHold(bt.voiceEnd + 0.5, bt.beats) === bt.voiceEnd + 0.5);
++
++  // --- narration.skipBeats, extracted from the view and run ---
++  const sbSrc = gameS1.slice(gameS1.indexOf("  skipBeats(mark, dequeueOnly) {"), gameS1.indexOf("  syncToGuide(beatId) {"));
++  const mkNarr = (speakingId, queueIds) => {
++    const paused = [];
++    const n = new Function("return {" + sbSrc + "}")();
++    n.queue = queueIds.map((id) => ({ id })); n.skippedIds = [];
++    n.speaking = speakingId ? { pause: () => paused.push(speakingId) } : null;
++    n.speakingId = speakingId; n.speakingEntry = speakingId ? { id: speakingId } : null;
++    n.breaths = 0; n.breath = () => { n.breaths++; };
++    n.paused = paused;
++    return n;
++  };
++  {
++    const n = mkNarr("N-01", ["N-02", "BEAT-x"]);
++    const cut = n.skipBeats(["N-01"], ["N-02"]);
++    check("S-1: skipBeats cuts the speaking mark, dequeues the rest, records only the marked in skippedIds, never touches other beats",
++      cut === true && n.paused.join() === "N-01" && n.speaking === null && n.speakingId === null &&
++      n.queue.map((q) => q.id).join() === "BEAT-x" && n.skippedIds.join() === "N-01" && n.breaths === 1);
++    const m = mkNarr(null, ["N-02"]);
++    check("S-1: skipBeats with nothing speaking cuts nothing and does not breathe (the queue is not poked)",
++      m.skipBeats(["N-01"], ["N-02"]) === false && m.queue.length === 0 && m.breaths === 0 && m.skippedIds.join() === "N-01");
++  }
++
++  // --- the glue, extracted and run frame by frame ---
++  const glueSrc = gameS1.slice(gameS1.indexOf("let scenesSeen = scenesSeenFrom"), gameS1.indexOf("// Arrival's ward (feedback #4)"));
++  const mkWorld = (over = {}) => {
++    const w = {
++      state: { scene: null, sceneBlend: null, yaw: 1.2, pitch: -0.1, dead: false, transit: null, splash: false,
++        realm: "nova", guideStep: 0, guideDone: false, ...over.state },
++      played: [], toasts: [], logs: [], advanced: 0, rendered: 0, ls: {}, skipCalls: [],
++      held: false, hidden: false, menu: false,
++    };
++    const GUIDE = [{ id: "wake", lines: ["WAKE LINE"] }, { id: "rifts", lines: ["RIFTS LINE"] }];
++    const narration = { get held() { return w.held; }, skipBeats: (m, d) => { w.skipCalls.push([m, d]); } };
++    const fn = new Function(
++      "state", "LS", "SCENES_KEY", "scenesSeenFrom", "sceneMayStart", "sceneBeatTimes", "SCENE_WAKE_BEATS", "sceneDuration",
++      "sceneCeilingS", "scenePoseAt", "SCENE_BLEND_S", "sceneBlend", "sceneRewindForHold", "sceneSkipPlan", "sceneLogLine",
++      "stopMouseHold", "playBeat", "toast", "$", "renderGuide", "syncHud", "GUIDE", "guideCurrent", "guideAdvance",
++      "narration", "joyMesh", "eyePos", "angleWrap", "menuIsOpen", "document", "sub", "realmName",
++      glueSrc + "; return { startScene, sceneTick, sceneCameraNow, endScene, sceneAdvanceInput };");
++    const api = fn(
++      w.state, { get: (k, d) => (k in w.ls ? w.ls[k] : d), set: (k, v) => { w.ls[k] = v; } }, SCENES_KEY, scenesSeenFrom,
++      sceneMayStart, sceneBeatTimes, SCENE_WAKE_BEATS, sceneDuration, over.ceiling || sceneCeilingS, scenePoseAt, SCENE_BLEND_S,
++      sceneBlend, sceneRewindForHold, sceneSkipPlan, sceneLogLine,
++      () => {}, (id) => w.played.push(id), (t, ms) => w.toasts.push([t, ms]), () => ({ style: {} }),
++      () => { w.rendered++; }, () => {}, GUIDE, () => GUIDE[w.state.guideStep] || null,
++      () => { w.advanced++; w.state.guideStep++; },
++      narration, { position: { x: 1, y: 3, z: -4 } }, () => ({ x: 0, y: 2, z: 0 }), angleWrap,
++      () => w.menu, { get hidden() { return w.hidden; } }, { log: (op, where, detail) => w.logs.push({ op, where, detail }) },
++      () => "Nova Prime");
++    w.api = api;
++    return w;
++  };
++  const run = (w, seconds, dt = 1 / 60) => {
++    let frames = 0, bad = 0;
++    for (let t = 0; t < seconds && w.state.scene; t += dt) {
++      w.api.sceneTick(performance.now(), dt);
++      const p = w.api.sceneCameraNow(performance.now());
++      if (w.state.scene && !(p && [p.yaw, p.pitch, p.dy].every(Number.isFinite))) bad++;
++      frames++;
++    }
++    return { frames, bad };
++  };
++  {
++    const w = mkWorld();
++    check("S-1 (run): the scene starts for a new fox and records itself at once (once-per-save is counted at the start)",
++      w.api.startScene("wake") === true && w.state.scene && w.state.scene.id === "wake" && w.ls[SCENES_KEY].join() === "wake" &&
++      w.state.scene.yaw0 === 1.2 && w.state.scene.pitch0 === -0.1);
++    check("S-1 (run): both beats are queued in order through playBeat, and the first line shows as a toast the length of its voice",
++      w.played.join() === "N-01,N-02" && w.toasts[0][0] === "WAKE LINE" && w.toasts[0][1] > 8000 && w.toasts[0][1] < 10000);
++    check("S-1 (run): the guide panel is told to step aside (renderGuide re-run with the scene up)", w.rendered === 1);
++    check("S-1 (run): a second start is refused while it runs, and after it ends",
++      w.api.startScene("wake") === false);
++    const r = run(w, 120);
++    const total = w.state.scene ? null : "ended";
++    check(`S-1 (run): played to its natural end in ${r.frames} frames (60 fps) — ends by itself, never past the Wake's duration, every frame's pose finite`,
++      total === "ended" && r.bad === 0 && Math.abs(r.frames / 60 - wakeDur) < 0.1);
++    check("S-1 (run): the guide advanced exactly once, as N-02 began (the game code makes the state change; the scene stages it) — and the second toast carries N-02's line",
++      w.advanced === 1 && w.state.guideStep === 1 && w.toasts.length === 2 && w.toasts[1][0] === "RIFTS LINE");
++    check("S-1 (run): a watched Wake inscribes the world log once and leaves no blend (the path ended on his own view) and no skip accounting",
++      w.logs.length === 1 && w.logs[0].op === "wake" && /\(watched\)/.test(w.logs[0].detail) &&
++      w.state.sceneBlend === null && w.skipCalls.length === 0);
++    check("S-1 (run): a finished Wake never plays again in this save",
++      w.api.startScene("wake") === false && w.state.scene === null);
++  }
++  for (const [label, atSec, wantMark, wantDeq, wantAdv] of [
++    ["the very first frame", 0.01, "N-01", "N-02", 0],
++    ["half a second in", 0.5, "N-01", "N-02", 0],
++    ["during N-01", 6, "N-01", "N-02", 0],
++    ["during N-02", 14, "N-01,N-02", "", 1],
++  ]) {
++    const w = mkWorld();
++    w.api.startScene("wake");
++    run(w, atSec);
++    check(`S-1 (run): skippable ${label} — the scene ends on the first advance`,
++      w.state.scene !== null && w.api.sceneAdvanceInput() === true && w.state.scene === null);
++    check(`S-1 (run): skipped ${label} — control and camera return (blend armed, caught pose kept), world log inscribed '(skipped)', voice accounting marks [${wantMark}] dequeues [${wantDeq}], guide advanced ${wantAdv}x`,
++      w.state.sceneBlend && w.state.sceneBlend.from && w.logs.length === 1 && /\(skipped\)/.test(w.logs[0].detail) &&
++      w.skipCalls.length === 1 && w.skipCalls[0][0].join() === wantMark && w.skipCalls[0][1].join() === wantDeq &&
++      w.advanced === wantAdv);
++    check(`S-1 (run): after a skip ${label} the Wake never replays, and a second skip is a no-op`,
++      w.api.startScene("wake") === false && w.api.sceneAdvanceInput() === false && w.logs.length === 1);
++  }
++  {
++    // a skip that lands before the scene has drawn a single frame: nothing to blend from, nothing lost
++    const w = mkWorld(); w.api.startScene("wake");
++    check("S-1 (run): a skip before the first frame ends the scene cleanly — no blend to arm (the camera never left his view), log and voice accounting still run",
++      w.api.sceneAdvanceInput() === true && w.state.scene === null && w.state.sceneBlend === null &&
++      w.logs.length === 1 && w.skipCalls.length === 1);
++  }
++  {
++    // the blend back: the camera walks from the caught pose to the player's own view, then lets go
++    const w = mkWorld();
++    w.api.startScene("wake"); run(w, 1.0); const caught = w.state.scene.pose;
++    w.api.sceneAdvanceInput();
++    const t0 = w.state.sceneBlend.t0;
++    const at0 = w.api.sceneCameraNow(t0), mid = w.api.sceneCameraNow(t0 + 300), done = w.api.sceneCameraNow(t0 + 700);
++    check("S-1 (run): after a skip the camera blends from the caught pose to the player's view over SCENE_BLEND_S, then returns null (his view stands)",
++      near(at0.pitch, caught.pitch, 1e-6) && near(at0.yaw, caught.yaw, 1e-6) &&
++      mid.pitch > caught.pitch && mid.pitch < w.state.pitch + 1e-9 && done === null && w.state.sceneBlend === null);
++  }
++  {
++    // the clock stands with the voice
++    const w = mkWorld();
++    w.api.startScene("wake"); run(w, 3);
++    const before = w.state.scene.t;
++    w.hidden = true; run(w, 2);
++    const during = w.state.scene.t;
++    check("S-1 (run): an unwatched tab stops the scene's clock (it does not run on without the voice)", near(before, during, 1e-9));
++    const w2 = mkWorld();
++    w2.api.startScene("wake"); run(w2, 5);
++    const mid = w2.state.scene.t;
++    w2.held = true; w2.api.sceneTick(performance.now(), 1 / 60);
++    check("S-1 (run): the narration's hold rewinds the clock to the start of the beat it interrupted (the voice re-speaks it from its top)",
++      near(w2.state.scene.t, sceneBeatTimes(SCENE_WAKE_BEATS).beats[0].start, 1e-9) && mid > w2.state.scene.t);
++    const w3 = mkWorld(); w3.api.startScene("wake"); run(w3, 2); const t3 = w3.state.scene.t;
++    w3.menu = true; run(w3, 1.5);
++    check("S-1 (run): an open menu pauses the scene too", near(w3.state.scene.t, t3, 1e-9));
++  }
++  {
++    // the ceiling: even a mis-set duration cannot run the Wake past 60 s
++    const w = mkWorld({ ceiling: () => 3 });
++    w.api.startScene("wake"); const r = run(w, 100);
++    check("S-1 (run): the ceiling is enforced in the glue, independent of the duration (a 3 s ceiling ends it at 3 s)",
++      w.state.scene === null && Math.abs(r.frames / 60 - 3) < 0.05 && w.logs.length === 1);
++  }
++  for (const [label, patch] of [["a death", { dead: true }], ["a transit", { transit: {} }], ["another realm", { realm: "ashfall" }]]) {
++    const w = mkWorld(); w.api.startScene("wake"); run(w, 1);
++    Object.assign(w.state, patch);
++    w.api.sceneTick(performance.now(), 1 / 60);
++    check(`S-1 (run): ${label} ends the scene at once (it never outlives its world) and the skip accounting runs`,
++      w.state.scene === null && w.skipCalls.length === 1 && w.logs.length === 1);
++  }
++
++  // --- the view's wiring, pinned by source (each is a line a regression would delete) ---
++  check("S-1 (wiring): the player is locked out of physics while a scene runs, and the scene ticks before the camera is set",
++    gameS1.includes("if (!state.dead && !state.viewportLook && !state.scene) updatePlayer(dt);") &&
++    gameS1.indexOf("sceneTick(now, dt);") > 0 && gameS1.indexOf("sceneTick(now, dt);") < gameS1.indexOf("const scenePose = sceneCameraNow(now);"));
++  check("S-1 (wiring): the camera takes the scene's pose (eyes lowered by dy, look by yaw/pitch) and falls back to the player's own",
++    gameS1.includes("if (scenePose) eye.y += scenePose.dy * state.gravDir;") &&
++    gameS1.includes("scenePose ? scenePose.pitch : state.pitch, scenePose ? scenePose.yaw : state.yaw, roll"));
++  check("S-1 (wiring): nothing can hurt the fox mid-scene — the ward holds, and the things hold (the intro's presented rule, generalized)",
++    gameS1.includes("if (state.scene) return true; // F-GAME-91") &&
++    gameS1.includes("performance.now() < state.introUntil || !!state.scene;"));
++  check("S-1 (wiring): the Wake starts when the splash steps aside, after the sign-in card steps aside",
++    /dismissAuthPrompt\(\);\n  startScene\("wake"\);/.test(gameS1));
++  check("S-1 (wiring): keys — Enter/Space skip, but never on the press that stepped the splash aside nor a held key's repeat; Escape still reaches the menu; every other key is spent",
++    gameS1.includes("const splashWas = state.splash;") &&
++    gameS1.includes('if (state.scene && e.code !== "Escape") {') &&
++    gameS1.includes('if (!splashWas && !e.repeat && (e.code === "Enter" || e.code === "Space")) sceneAdvanceInput();'));
++  check("S-1 (wiring): a click skips and does nothing else (outside an open menu); mouse and touch look are the scene's while it runs",
++    gameS1.includes("if (state.scene && !menuIsOpen()) { sceneAdvanceInput(); return; }") &&
++    gameS1.includes("if (state.scene) return; // F-GAME-91: the look is the scene's while it runs") &&
++    (gameS1.match(/the look is the scene's while it runs/g) || []).length === 2);
++  check("S-1 (wiring): while a scene runs the guide's panel is hidden but its beat logic still runs (lastGuideBeat stays true — N-02 can never double-speak)",
++    gameS1.includes('panel.style.display = state.scene ? "none" : "block";') &&
++    gameS1.indexOf('panel.style.display = state.scene ? "none" : "block";') < gameS1.indexOf("state.lastGuideBeat = beat;"));
++  const pageS1 = readFileSync(new URL("./page3.html", import.meta.url), "utf8");
++  check("S-1 (design 5): no letterbox, no bars — the scene's one surface is a quiet skip hint (the stronger-signal question is Will's)",
++    pageS1.includes('id="sceneskip"') && !/letterbox|cinema-?bar|cutscene-?bar/i.test(pageS1) &&
++    !/letterbox/i.test(gameS1.replace(/\/\/[^\n]*/g, "")));
++  check("S-1 (design 5): no new lines — S-1 speaks only the two shipped beats, and no rewatch route exists (no scene is ever started from the board/menu)",
++    SCENE_WAKE_BEATS.every((b) => ["N-01", "N-02"].includes(b.id)) &&
++    (gameS1.match(/startScene\(/g) || []).length === 3 /* dismissSplash + the debug handle + the definition */);
++  check("S-1: the scene module is part of the build (build3.py reads scenes.js, lists it in the module parts and part names)",
++    (() => { const b = readFileSync(new URL("./build3.py", import.meta.url), "utf8");
++      return b.includes('read("scenes.js")') && b.includes("scenes,\n") && b.includes('"scheme", "scenes", "ideas"'); })());
++}
++
+ console.log(`\n${pass} passed, ${fail} failed`);
+ process.exit(fail ? 1 : 0);
+diff --git builds/demo143/scenes.js builds/demo143/scenes.js
+new file mode 100644
+index 0000000..d8f3480
+--- /dev/null
++++ builds/demo143/scenes.js
+@@ -0,0 +1,195 @@
++// ---------- cutscenes: the scene state (F-GAME-91, slice S-1) ----------
++// Pure scene logic, unit-tested in test3.mjs: which scene may start,
++// where the gaze is at scene-time t, what a skip does to the voice
++// queue, and the length ceilings. The browser glue (the animate-loop
++// camera, the input lock, the beats, the world log) lives in
++// game3.js; everything decidable lives here.
++//
++// CUTSCENES-DESIGN.md (EE 1609) is the source: the engine has no
++// cutscene machinery, so a scene is `state.scene = { id, t, dur,
++// beats, ... }` generalizing the monster intro's "featured, not
++// fighting" hold. The camera IS the fox: a scene walks his GAZE
++// (look direction, and how far his eyes have risen) - it never
++// shows him from outside, and it never moves his body.
++//
++// S-1, "the Wake", is the only scene built here. Its words already
++// exist (N-01, N-02: recorded, Will's final script); no new writing,
++// no new recording. The design's three open questions (S-3/S-5
++// lines, rewatch, letterbox) are Will's and are NOT answered here:
++//   - no new lines: S-1 speaks only the two shipped beats;
++//   - no rewatch: the once-rule below is play-once, nothing more;
++//   - no letterbox: the scene adds no bars, only a small skip hint.
++
++export const SCENES_KEY = "nova-phox-scenes"; // the per-save record of scenes watched or skipped
++
++// Design 2: hard ceiling 45 s per scene; the opening carries the
++// premise, so its ceiling is 60 s. Target range 20-35 s.
++export const SCENE_CEILING_S = { wake: 60 };
++export const SCENE_CEILING_DEFAULT_S = 45;
++export function sceneCeilingS(id) {
++  return SCENE_CEILING_S[id] || SCENE_CEILING_DEFAULT_S;
++}
++
++// The opening lines (the guide's spine, N-*) play at the narration
++// queue's OPENING_RATE (game3.js narration object), with no breath
++// between them. The recorded lengths are MANIFEST.md's; the scene's
++// clock runs on the SPOKEN length.
++export const SCENE_OPENING_RATE = 1.4;
++export const SCENE_VOICE_LEAD_S = 0.3; // the first word lands just after the gesture's own frame
++export const SCENE_TAIL_S = 2.0; // the gaze settles back into the player's own view
++export const SCENE_WAKE_BEATS = [
++  { id: "N-01", recordedS: 12.43 }, // Wake up, Fox! The rifts have opened. I'm Joy...
++  { id: "N-02", recordedS: 13.32 }, // Nova Prime - that's here! ... Click the world...
++];
++
++// Where each beat starts (scene seconds) and the scene's length.
++export function sceneBeatTimes(beats, rate = SCENE_OPENING_RATE) {
++  let t = SCENE_VOICE_LEAD_S;
++  const out = [];
++  for (const b of beats) {
++    const spoken = b.recordedS / rate;
++    out.push({ id: b.id, start: t, end: t + spoken });
++    t += spoken;
++  }
++  return { beats: out, voiceEnd: t, dur: t + SCENE_TAIL_S };
++}
++
++// The gaze path. Each key: t (scene s), dyaw (rad, relative to the
++// yaw the fox woke with), pitch (rad; null = the player's own pitch),
++// dy (m, eyes lowered from their stand height), at: "joy" resolves to
++// the live direction of Joy from the fox's eyes (she glides to her
++// station while the scene runs, so the key follows her, not a spot).
++// Every anchor is one the game already has: the clearing the fox
++// wakes facing, Joy's station, the rift ring under his feet.
++const WAKE_KEYS = [
++  { t: 0.0, dyaw: 0, pitch: -0.85, dy: -0.80 },                 // waking: the gaze starts low, on the ground
++  { t: 1.6, dyaw: 0, pitch: 0.02, dy: 0 },                      // "Wake up, Fox!" - the gaze has risen, the clearing
++  { t: 3.2, at: "joy", dy: 0 },                                 // "I'm Joy, your aperture shift"
++  { t: 5.4, dyaw: 0.95, pitch: 0.12, dy: 0 },                   // "Ten realms have appeared" - the realm around him
++  { t: 7.4, dyaw: -0.85, pitch: 0.08, dy: 0 },                  //   ... across the clearing
++  { t: 9.0, at: "joy", dy: 0 },                                 // "Let's go exploring!"
++  { t: 10.2, dyaw: 0, pitch: 0.05, dy: 0 },                     // N-02 "Nova Prime - that's here!"
++  { t: 12.4, dyaw: 0, pitch: -0.80, dy: -0.25 },                // "you're standing in the rift" - the ring at his feet
++  { t: 14.6, dyaw: 0, pitch: 0.0, dy: 0 },                      // "Click the world to take hold of it"
++  { t: 17.0, at: "joy", dy: 0 },                                // "listen as you go"
++  { t: sceneBeatTimes(SCENE_WAKE_BEATS).dur, dyaw: 0, pitch: null, dy: 0 }, // the player's own view - control returns here
++];
++
++const SCENE_PATHS = { wake: WAKE_KEYS };
++
++export function sceneDuration(id) {
++  if (id === "wake") return sceneBeatTimes(SCENE_WAKE_BEATS).dur;
++  return 0;
++}
++
++// smoothstep: eased in and out, so a vantage change is a walked gaze,
++// not a cut.
++function ease(u) { return u * u * (3 - 2 * u); }
++
++// The gaze at scene-time t. ctx: { joy: {dyaw, pitch} (live), livePitch }.
++// Returns { dyaw, pitch, dy }; the glue adds the woke-with yaw.
++export function scenePoseAt(id, t, ctx) {
++  const keys = SCENE_PATHS[id];
++  if (!keys) return null;
++  const joy = (ctx && ctx.joy) || { dyaw: 0, pitch: 0 };
++  const live = (ctx && typeof ctx.livePitch === "number") ? ctx.livePitch : 0;
++  const resolve = (k) => ({
++    dyaw: k.at === "joy" ? joy.dyaw : k.dyaw,
++    pitch: k.at === "joy" ? joy.pitch : (k.pitch === null ? live : k.pitch),
++    dy: k.dy || 0,
++  });
++  if (t <= keys[0].t) return resolve(keys[0]);
++  const last = keys[keys.length - 1];
++  if (t >= last.t) return resolve(last);
++  let i = 0;
++  while (i < keys.length - 2 && t >= keys[i + 1].t) i++;
++  const a = resolve(keys[i]), b = resolve(keys[i + 1]);
++  const u = ease((t - keys[i].t) / (keys[i + 1].t - keys[i].t));
++  return {
++    dyaw: a.dyaw + (b.dyaw - a.dyaw) * u,
++    pitch: a.pitch + (b.pitch - a.pitch) * u,
++    dy: a.dy + (b.dy - a.dy) * u,
++  };
++}
++
++// The unwatched tab (narration.hold): the interrupted beat speaks
++// again from its top on return, so the scene's clock goes back to
++// the start of the beat it was inside (and stays put if it was
++// between beats or past the last).
++export function sceneRewindForHold(t, beats) {
++  for (let i = beats.length - 1; i >= 0; i--) {
++    if (t >= beats[i].start && t < beats[i].end) return beats[i].start;
++  }
++  return t;
++}
++
++// The way back: after a skip the camera blends from the pose it was
++// in to the player's own view, over SCENE_BLEND_S, while control has
++// already returned. u is elapsed/SCENE_BLEND_S.
++export const SCENE_BLEND_S = 0.6;
++export function sceneBlend(from, to, u) {
++  const k = ease(Math.max(0, Math.min(1, u)));
++  return {
++    dyaw: from.dyaw + (to.dyaw - from.dyaw) * k,
++    pitch: from.pitch + (to.pitch - from.pitch) * k,
++    dy: from.dy + (to.dy - from.dy) * k,
++  };
++}
++
++// The once-rule (design 2): a scene plays ONCE - per save for story
++// beats. `seen` is the stored list of scene ids already started. The
++// wake additionally needs a fox who has not yet passed the lesson's
++// first step: a continued game (guide past "wake", or finished)
++// never has its opening staged after the fact. Repeat visits and
++// repeat crossings never re-stage a scene; the ordinary beat + toast
++// carries the moment, as today.
++export function scenesSeenFrom(raw) {
++  if (!Array.isArray(raw)) return [];
++  return raw.filter((x) => typeof x === "string");
++}
++export function sceneMayStart(id, c) {
++  if (!c || c.scene) return false; // one scene at a time
++  if (scenesSeenFrom(c.seen).includes(id)) return false;
++  if (c.dead || c.transit || c.splash) return false;
++  if (id === "wake") {
++    return c.realm === "nova" && c.guideStep === 0 && !c.guideDone;
++  }
++  return false;
++}
++
++// What a skip does to the voice - without losing the beat.
++//   - Every beat the scene had already walked the guide past is
++//     marked skipped, in the narration queue's own skippedIds
++//     accounting (the player's own cut, exactly like skipLine).
++//   - A beat the guide has NOT reached is the guide's own: it is
++//     taken out of the queue (the scene put it there) but NOT
++//     marked skipped, because the guide step it belongs to is
++//     still to come and speaks it when the player takes that step,
++//     as the shipped opening always has.
++// guideStepIndexOf(stepId) is the guide's index for a step id;
++// guideNowIndex is the guide's current step index. A beat whose step
++// index is <= the current one has been reached.
++export const SCENE_BEAT_STEP = { "N-01": "wake", "N-02": "rifts" };
++export function sceneSkipPlan(beatIds, guideStepIndexOf, guideNowIndex) {
++  const mark = [], dequeueOnly = [];
++  for (const id of beatIds) {
++    const step = SCENE_BEAT_STEP[id];
++    const idx = step ? guideStepIndexOf(step) : -1;
++    if (idx >= 0 && idx <= guideNowIndex) mark.push(id);
++    else dequeueOnly.push(id);
++  }
++  return { mark, dequeueOnly };
++}
++
++// The world-log line a scene inscribes (design 2: "the moment's key
++// line lands where skipped words already land" - the shipped sub.log
++// path). Watched or skipped, the log says the fox woke.
++export function sceneLogLine(id, how) {
++  if (id === "wake") {
++    return {
++      op: "wake",
++      detail: `the fox wakes in Nova Prime: the rifts have opened, ten realms have appeared (${how === "skipped" ? "skipped" : "watched"})`,
++    };
++  }
++  return null;
++}

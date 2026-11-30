@@ -375,3 +375,10 @@ parser was enough to address any scroll.
   phext-cat.py/phext-put.py missing. Learned: a full nova-fox clone
   exceeds 120 s; use ls-remote first, then a long-timeout or
   shallow clone.
+- EE 1645: F-GAME-91 S-1 built (nova-fox branch ee1643-s1-wake, c3216fe,
+  tree builds/demo143, local only). Unit 2342/0 (baseline 2279/0).
+  SEAT-MEASURED, not played: no browser on this node. MR note in
+  ~/claude-work.txt. Learned: after copy-tree.sh run python3 build3.py
+  --lite before node test3.mjs; a full nova-fox clone is slow, use
+  --depth 200 --single-branch in the background; a pinned-source test
+  guards F-GAME-97 lines in game3.js (do not edit cuteMotion's hold).
