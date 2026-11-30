@@ -369,3 +369,11 @@ Durable learnings (EE 1632):
 - Phext parsing: delimiters 01 1F 1E 1D 1C 1A 19 18 17 (library..scroll).
   A delimiter increments its own level and resets every finer level to 1.
   Scrolls with no bytes are omitted.
+
+Eval EE1700 verdicts (EE 1705, CLAUDE-PLAYED, build NF_SHIP_EE:1654, report ~/eval-ee1700/work/REPORT.md):
+- F-GAME-54: PARTIAL — leg 1 HOLDS (no Hardcore entry anywhere in menu/Video/Audio/Key bindings on a free profile); legs 2-3 WILL-ONLY (gate: unlock key -> chosen coordinate).
+- F-GAME-55: WILL-ONLY — every leg needs Hardcore + a death; none reachable from a free profile.
+- F-GAME-56: WILL-ONLY — legs 1-3 need a Hardcore death; dial 168 names the Workshop on the toast but the crossing did not complete.
+- F-GAME-57: UNREACHABLE (leg 3) — 9 of 9 168 rifts buried one block (matches OPEN F-GAME-120, still present on EE 1654); legs 1-2 WILL-ONLY.
+- F-GAME-58: WILL-ONLY — golden viewport only in a rescue visit; 168 not enterable on foot.
+- Lesson: a nf_cross of crossed:false with feet y above the ring's feetY is the F-GAME-120 signature; do not nurse it. pkill -f on a command line that contains the pattern kills your own shell.
