@@ -45,3 +45,59 @@ Plan once unblocked
   "Persona pass — Mirror Will (run by claude-orchid-flow, EE <n>) — PREDICTION, not Will's ruling".
 WORK-START claude-orchid-flow — FIX F-GAME-43 — monster movement, tuning v2 — bundle received, done-check running.
 BLOCKED:reader/writer — EE 1642: bundle preflight lists ~/phext-intro/phext-cat.py + phext-put.py; absent (dir holds only incipit.phext, choose-your-own-adventure.phext). Ticket F-GAME-43.md present, sha256 5d3af7629fbd2f2a… matches. Stopped per bundle rule; done-check and clone not run. Note: console reports model claude-opus-5-5, not Sonnet 5.5 as the bundle states.
+
+=== claude-orchid-flow — F-GAME-43 — EE 1645 — RESULT ===
+DISCHARGED-UPSTREAM
+Evidence class: CLAUDE-PLAYED / seat-measured (headless harness; no human or GPU play). Not Will's verdict.
+
+Correction to my earlier line: BLOCKED:reader/writer (EE 1642) was raised on phext-cat.py/phext-put.py,
+absent from ~/phext-intro/. Per the directive to continue, I treated them as non-required: the
+done-check needs neither. They are still absent.
+
+Route observation (the bundle asked for this to be reported):
+- Clone of git@github.com:wbic16/nova-fox.git branch exo: auth OK; a full clone dropped twice
+  ("fetch-pack: unexpected disconnect while reading sideband packet"); --depth 1 --single-branch succeeded.
+- exo head is now c443d5c6ed61 ("GATE-RULES rule 7 ...", EE 1634), not a55d61d. Its history is two
+  commits (eb4345e "ION CANNON: fresh-repo import ... (C2)" -> c443d5c) and builds/ holds only demo142.
+  So the fresh-repo consolidation looks to have landed INTO this same repo URL. I did not look for another home.
+- a55d61ded7c8 remains fetchable by SHA, so I ran the done-check against it (the ticket's written-against).
+- Not checked: branch ee1632-fgame52-rebase @ 8e8212c (ls-remote showed only refs/heads/exo).
+
+Done-check (written-against exo@a55d61d, builds/demo141, stamp NF_SHIP_EE:1630):
+ 1. Ticket F-GAME-43.md sha256 5d3af7629fbd2f2a91415e9a7d7c22b23bee01406f1d82b80fd6dd515fd3dba2 (matches bundle prefix).
+ 2. Unit suite: `node test3.mjs` in builds/demo141, node v24.22.1 -> 2279 passed, 0 failed, exit 0.
+    Log: ~/nova-fox-work/test141.out (sha256 957ce590...). Its F-GAME-43 section: 8/8 ok.
+ 3. Code vs ticket text (world.js @ a55d61d):
+    - radius: guard uses FAMILIAR_RANGE_CELLS = 24 (line 372)                       ticket: 24 cells
+    - life:   LOGIN_GUARD_TICKS = 60 (line 380)                                      ticket: 60 ticks
+    - end:    tick ends guard when fox >24 cells from login cell or ticks run out    ticket: first of the two
+    - gates:  hunt gated by !guardOn; rise gated by !guardOn (lines ~2308, ~2468)    ticket: no engage / no rise
+    - clear:  armLoginGuard() disengages every engaged monster at once (line 2815)   ticket: pre-login engagement cleared
+    - arming: game3.js:170 (spawn) and :6508 (respawn)
+ 4. My own trace, independent of the suite (script: /tmp/claude-1000/-home-wbic16/32069b76-f83b-4232-91ef-13eaefe1ff6b/scratchpad/fg43-trace.mjs;
+    run against world.js@a55d61d; deterministic, no RNG seed needed for these steps):
+    Steps: Subspace(); 24 monsters (surface/husk/flicker/bracehold/stalker kinds) staged at 1..23 cells around
+    login cell (12,12), 3 pre-engaged / aggroed; armLoginGuard(12,12); fox held at bx25,bz25 (the login cell).
+    Observed: 59 ticks -> guard held, engaged-monster-ticks 0, strikes 0, 0 extra rises.
+              tick 60 -> guard ended. 3 more ticks -> 20/24 engaged (normal rules resume).
+    Control (same layout, 4 monsters at 1..8 cells, NO guard): 4/4 engaged, 7 strikes within 10 ticks.
+              So the swarm is reproducible in this harness; the guard is what removes it.
+    Boundary: fox exactly 24 cells out -> guard held; 25 cells out -> guard ended.
+    Expected (ticket): 0 engagements / 0 strikes for the guard's life; ends on leaving radius or 60 ticks.
+    Observed = expected on every line.
+ 5. Current exo head (c443d5c, demo142): world.js still has FAMILIAR_RANGE_CELLS = 24, LOGIN_GUARD_TICKS = 60,
+    and game3.js still calls armLoginGuard at spawn (170) and respawn (6508). I did not run demo142's suite.
+
+Verdict: the fixture's bar already holds on demo141. Nothing to build; no branch created, no commit,
+nothing staged, no NF_SHIP_EE stamp, no push, no awsbox.
+
+Limits (what this does NOT show):
+- Played path "fresh login places the fox at Arrival with monsters staged": I exercised the Subspace tick
+  with the fox held at the login cell, not a real browser login. The view-side arming is read, not executed.
+  A TESTER replay in the real client is still the right confirmation.
+- EE 1333/1361 failure was Will's report on older builds; I reproduced the no-guard swarm only synthetically.
+- Ticket status says "OPEN (EE 1364) ... CLAIMED-BY-CHAT": whether to close it is Penelope's/Will's call.
+
+Needs from Penelope: none to close this. Optional: confirm whether the fresh-repo import at c443d5c is
+the expected new home, and whether phext-cat.py / phext-put.py are still meant to be staged.
+Working copies (not committed anywhere): ~/nova-fox-work/{nf,w141,test141.out}
