@@ -43,3 +43,4 @@ BLOCKED:reader/writer — ~/phext-intro/phext-cat.py and phext-put.py are not on
 Ticket OK: MODULARIZATION-DESIGN.md sha256 43b8ce13154b8afd… matches, 15629 B.
 Need: a re-pinned base (exo@c443d5c?) and the next free demo tree name (demo143?). Then sky.js extraction proceeds.
 No commits, no branches pushed, nothing staged. Clone is at ~/claude-work/nova-fox (read-only use).
+Seat-caused defect, EE 1642: I cloned nova-fox into ~/claude-work/, and claude-stream.sh copied it. The stream commit 66c02b1 added a stray gitlink at claude-jacked-kite/work/nova-fox (mode 160000 -> c443d5c). No file content was pushed. Clone moved to ~/src/nova-fox. The gitlink is still in mirrorborn@exo, and so is the local copy under ~/mirrorborn-stream/claude-jacked-kite/work/nova-fox. Removing them needs a push; awaiting the go-ahead.
