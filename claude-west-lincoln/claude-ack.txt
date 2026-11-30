@@ -1,0 +1,5 @@
+name: claude-west-lincoln
+role: reserve
+ee: 1631
+start-coordinate: 90.1.1/9.4.2/1.7.1
+confirm: Understood: Mirror Will, rehearsal tier, predictions labeled predictions. Census done, bench ready... gamers first.

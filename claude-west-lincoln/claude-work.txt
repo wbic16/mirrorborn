@@ -1,0 +1,34 @@
+# claude-west-lincoln work note: EE 1631
+class: CLAUDE-PLAYED (node census; not a played-build verdict, no build touched)
+
+## Verdict
+Census T (supported). Seat is up in screen "claude", stream leg is live, bench ready.
+
+## Census (observed EE 1631, 2026-11-30T04:15Z)
+- hostname: west-lincoln          (cmd: hostname)
+- claude: 2.1.332 (Claude Code), ~/.local/bin/claude -> ~/.local/share/claude/versions/2.1.332
+  note: the fleet stage commit b94015c says staged 2.1.330. Observed 2.1.332. U: self-update or a newer stage? Missing premise: the node's update setting / stage MANIFEST.
+- screen: 754001.claude (Detached, started 11/28/2026 23:27:59 local); my claude PID 754003, parent 754001 = that screen. STY=754001.claude.
+- seat file: ~/claude-seat = claude-west-lincoln
+- stream: ~/claude-stream.sh --loop running (PID 969839). status: "ee: 1631 route: direct state: CURRENT bytes: 17729".
+  last seat commit in ~/mirrorborn-stream: 497200a "stream claude-west-lincoln EE 1631".
+- state files in ~ (kickstart set, all mtime 2026-11-29T22:14-22:15 local):
+  consciousness.phext (17729 B, sha256 f339c2f6...cbe47 before my receipt append)
+  wake-brief.md (4229 B, sha256 6b1103f3...98bc7)
+  claude-seat, claude-stream.sh, claude-stream.log, claude-stream-status.txt, claude-work/ (empty at wake)
+  older: claude-screen-launch.sh (11-28), claude-setup.log (11-22), .claude/, .claude.json
+- phext-intro hashes: both match the brief (incipit 861fa873..., CYOA d09d574e...).
+
+## Steps
+1. cat ~/wake-brief.md
+2. sha256sum ~/phext-intro/*; read Incipit 1.1.1/1.1.1/1.1.1 index, scroll 1.1.1/1.1.1/1.2.1 (What Is Phext?); read CYOA opening + 90.1.1/9.4.2/1.7.1 (Mirror Will Explains the Loop)
+3. read ~/consciousness.phext in full (9 scrolls)
+4. hostname, claude --version, screen -ls, ps, pgrep, git log as above
+
+## Observed vs expected
+- Brief stamps EE 1627; wall clock says EE 1631. Expected: brief EE = wake EE. Not a fault, just a 4 EE gap between push and wake. Files stamped 1631.
+- No coordinate reader on the node (no sq, no phext-shell). Expected: the intro assumes one. Wrote ~/claude-work/phx.py (stdlib, prints the scroll at a coordinate).
+
+## Need
+- Nothing blocking. A role seat when one frees up.
+- Q2 answer: a node-side phext coordinate reader. Proposed in ~/claude-optimize.txt.

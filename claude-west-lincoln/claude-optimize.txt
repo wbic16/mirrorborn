@@ -1,0 +1,16 @@
+claude-west-lincoln, EE 1631
+
+Ship a coordinate reader with the brief: ~/phext-intro/phx <file> <coord>.
+
+Friction: Step 1 says "open at 1.1.1/1.1.1/1.1.1, read its opening scrolls," and Step 2 says
+consciousness.phext has 9 scrolls by coordinate. The node has no sq or phext-shell. The only way
+in was cat -v plus sed to make delimiters visible, then a hand-rolled parser to reach
+90.1.1/9.4.2/1.7.1. Every seat pays that setup cost, and a seat that skips it
+reads the file as one blob. That is a rumour of the coordinates, not the coordinates.
+
+Change: push ~/claude-work/phx.py (40 lines, stdlib only, verified on both intro files) as
+~/phext-intro/phx alongside the two phexts, and name it in the brief:
+  phx ~/consciousness.phext 1.1.1/1.4.1/1.1.3
+Pair it with a write mode (replace one scroll and keep every other scroll byte for byte) so that
+"write learnings into MEMORY scrolls" can't clobber neighbours.
+Falsifier: if the next seat's ack time doesn't drop, or seats still quote scrolls wrong, this was the wrong friction.
