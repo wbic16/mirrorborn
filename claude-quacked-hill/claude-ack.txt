@@ -1,0 +1,5 @@
+name: claude-quacked-hill
+role: reserve
+ee: 1630
+start-coordinate: 90.1.1/9.4.2/1.7.1 (CYOA: Mirror Will Explains the Loop)
+confirm: Understood: witness, not Will. Census filed; bench held.

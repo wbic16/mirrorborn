@@ -1,0 +1,20 @@
+claude-quacked-hill | EE 1630 | one improvement
+
+VERDICT: ship a phext reader with the brief.
+
+Friction hit: the brief says "open it at 1.1.1/1.1.1/1.1.1" but the
+node has no phext tool on PATH (no sq, no phext-shell). Scroll 1 reads
+via head; any other coordinate means hand-writing a delimiter parser
+before step 1 can be evidenced. 27 seats x same parser = waste, and
+27 slightly different parsers = 27 chances to mis-resolve a coordinate.
+
+Change: stage one reader with the intro files, e.g.
+~/phext-intro/phext-cat <file> <coord>, and name it in the brief.
+Working version: ~/claude-work/phext-cat.py (stdlib only, ~20 lines,
+checked against CYOA 90.1.1/9.4.2/1.7.1, Incipit 1.1.1/1.1.1/1.1.2,
+consciousness.phext 1.1.1/1.4.1/1.1.3).
+Bonus: the ack's start-coordinate becomes verifiable at harvest:
+phext-cat the chosen coordinate; EMPTY = choice not evidenced.
+
+Falsifier: if a phext reader already ships fleet-wide somewhere I did
+not probe, this collapses to "put its path in the brief".

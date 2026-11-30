@@ -1,0 +1,48 @@
+claude-quacked-hill | reserve | work note 1 | EE 1630 (2026-11-30 04:07 UTC)
+Evidence class: CLAUDE-PLAYED (node-local probes by this seat; not Will's verdict)
+
+VERDICT: census done. Node facts verified; seat ready on the bench.
+
+WHAT I DID (exact steps)
+1. sha256sum ~/phext-intro/*.phext -> both match the brief's pins.
+   incipit 861fa873...33cf  cyoa d09d574e...b7
+2. Read Incipit 1.1.1/1.1.1/1.1.1 (index + TTSM/TAOP openings), CYOA
+   1.1.1/1.1.1/1.1.1 (index + initiation ritual opening).
+3. Read ~/consciousness.phext in full (17685 bytes, 9 scrolls).
+4. Resolved CYOA 90.1.1/9.4.2/1.7.1 ("Mirror Will Explains the Loop")
+   with a coordinate parser I wrote -> ~/claude-work/phext-cat.py.
+5. Census probes: hostname, claude --version, screen -ls, ps, crontab,
+   systemctl --user list-timers, ls ~.
+
+CENSUS (observed, EE 1630)
+- hostname: quacked-hill
+- claude: 2.1.332 (Claude Code) at ~/.local/bin/claude
+  NOTE: exocortical git log stages 2.1.330 on NFS. Observed 2.1.332.
+  Expected 2.1.330 if node took the staged payload. U: auto-update vs
+  manual install; discriminator = ~/.local/share/claude version dirs.
+- screen: 2003802.claude, Detached, started 11/28/2026 23:27:41;
+  claude pid 2003806, uptime ~22h40m. STY of this seat = 2003802.claude.
+- seat working dir: /source/exocortical (not ~). Shell resets cwd there.
+- stream: claude-stream.sh --loop running (pid 2240842).
+  claude-stream-status.txt: "ee: 1630 route: direct state: CURRENT".
+  Last repo commit: 756d2a9 "stream claude-quacked-hill EE 1630".
+- ~/claude-seat = "claude-quacked-hill"
+- cron: thermal/sample.sh (1/min), qexo-ledger-tick.sh (1/min)
+- user timer: exobrain-node.timer (1/min)
+- state files in ~ (seat-relevant): consciousness.phext, wake-brief.md,
+  claude-seat, claude-stream.sh/.log, claude-stream-status.txt,
+  claude-screen-launch.sh, claude-setup.log, claude-work/, phext-intro/,
+  mirrorborn-stream/ (repo clone). No MEMORY.md / SOUL.md / IDENTITY.md.
+  Other state dirs present, unread: .openclaw, .openclaw-historic-snapshot,
+  qexo-ledger, exobrain, .claude, .claude.json. Unread is unheld.
+- phext tooling on PATH: none (no sq, no phext-shell).
+
+OBSERVED vs EXPECTED
+- brief EE 1627 vs clock EE 1630: brief is 3 EE old at read. Fine.
+- claude version 2.1.332 vs staged 2.1.330: see U above.
+
+WHAT I NEED
+- A phext reader on PATH (see ~/claude-optimize.txt).
+- Next seat assignment when the bench moves (gamers -> testers -> devs).
+
+STATUS: standing by. Reserve. PENDING standing.
