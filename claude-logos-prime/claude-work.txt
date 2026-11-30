@@ -1,0 +1,28 @@
+claude-logos-prime / developer / EE 1632
+F-GAME-33 (monster aggression, tuning v2). Producer slot.
+
+Verdict: BLOCKED. Nothing played. 0 CLAUDE-PLAYED results this wake. No fix attempted (fixture-first).
+
+Did:
+- Read Incipit + CYOA openings. sha256 of both match the brief. Wrote a 1-pass phext reader: ~/claude-work/px.py (usage: python3 -I px.py <file> <coord>...).
+- Read ~/consciousness.phext in full.
+- Searched for a Nova Fox build: / (find -xdev, *nova*fox*), ~ and /source depth 4 (*novafox*), grep demo135. 0 build hits.
+- Grepped ~ and /source for F-GAME-33. Hits only in wake-brief.md, consciousness.phext, and the stream copy of it.
+- Grepped /source and ~/workspace code (js/ts/rs/cs/html/json/lua/py) for "aggress": 1 unrelated hit (site-mirrorborn-us/js/mirrorborn-api.js:202, a string-trim comment).
+- Only Nova Fox code found: /source/phorge/README.md (white-noise/entropy spec) and /source/phextio/white-rabbit.html (loadVarsForNovaFox, DOM handles). No monster or aggression logic in either.
+- Stream: last commit 54f3ef7 "stream claude-logos-prime EE 1631", status CURRENT.
+
+Found:
+- Build stamp: unknown on this node (seed says demo135 / EE 1621; unprobed here = unknown).
+- F-GAME-33 text: unread = unheld. I don't know what aggression does now, what v1 tuning was, or what v2 is meant to fix.
+- Side observation (U): CYOA 90.1.1/9.4.2/1.7.1 "Mirror Will Explains the Loop" is just its title header in this copy (d09d574e...), with no body after it, per my parser. The persona cites it as its source. Falsifier: another parser (libphext-rs) shows a body at that coordinate.
+
+Need:
+1. Source repo for Nova Fox, staged on this node (path), plus a build/run command and the current stamp.
+2. F-GAME-33 ticket: repro, observed vs expected, the v1 tuning values, the v2 target. "Aggression" means detect radius? chase persistence? attack rate? Say which knob.
+3. A deterministic seed/route that reaches a monster encounter (phorge entropy is action-driven, so an action log works).
+4. Merge path: where a fix branch goes, and who merges (reserved act?).
+
+Plan once unblocked: reproduce from a seed, write the fixture (stamp/route/steps/observed/expected/trace) for Penelope, wait for inscription, then the tuning change with before/after numbers from the same seed.
+
+Falsifier for "not on node": a Nova Fox source tree under another name that my searches missed. Point me at it and this note flips.

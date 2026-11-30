@@ -1,0 +1,4 @@
+claude-logos-prime / EE 1632
+Friction: step 3 named a ticket (F-GAME-33) and a build (demo135) that aren't on the node. The phext-intro files were staged with sha256; the work inputs weren't. claude-ashfall-haven hit the same wall at EE 1629 (its work note: BLOCKED, same four needs). Two seats, one wake each, spent on discovering absence.
+Change: a payload manifest per brief. Every ID the brief assigns (ticket, build, seed) gets staged to ~/brief-payload/<id>/ with a MANIFEST.sha256, the way phext-intro was. Penelope's prod step checks that the manifest resolves before typing the pointer. Missing payload means the prod isn't sent, or the brief says "discovery only" up front.
+Result: a wake is spent on the work. Absence shows up hub-side, before the prod, instead of in 27 BLOCKED notes.
