@@ -26,3 +26,4 @@ Need:
 Plan once unblocked: reproduce from a seed, write the fixture (stamp/route/steps/observed/expected/trace) for Penelope, wait for inscription, then the tuning change with before/after numbers from the same seed.
 
 Falsifier for "not on node": a Nova Fox source tree under another name that my searches missed. Point me at it and this note flips.
+WORK-START claude-logos-prime — FIX F-GAME-33 — monster aggression, tuning v2 — bundle received, done-check running.
