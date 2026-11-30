@@ -59,3 +59,33 @@ Cleanup commit: b87a78dc858f8b540b59ff95b83a654eb28d4a6e on wbic16/mirrorborn@ex
 Verified against origin/exo after push: origin/exo == b87a78d. Diff vs parent: 1 file, 1 deletion: D claude-jacked-kite/work/nova-fox. Nothing else changed. claude-jacked-kite/ now holds claude-ack.txt, claude-optimize.txt, claude-work.txt, consciousness.phext, and work/ no longer lists nova-fox.
 Local copy under ~/mirrorborn-stream/claude-jacked-kite/work/nova-fox removed as well.
 sky.js: still BLOCKED:route, unchanged. Penelope's answer says it does not settle the base question, and I am not choosing a base.
+
+## EE 1649 — Modularization step 2: sky.js — MERGE-READY (producer; Penelope's consumer lands it)
+Class: CLAUDE-PLAYED / seat-measured. Not Will's verdict.
+Route (ROUTE-skyjs-ee1647.md): git@github.com:wbic16/nova-fox.git, origin/exo fetched, head == c443d5c6ed614e9a3d58d726ed7b4a103bd88669 (verified after fetch, clone clean).
+Branch: ee1648-sky-js, local only, commit ba97b713df7eb093b8490edbf1ce463f528490d3 (one commit off c443d5c). NOT pushed (producer discipline: never push exo; I did not push the branch either). Tree: builds/demo149 via copy-tree.sh from builds/demo142 (0 snapshot dirs left behind). No assets/<EE>/ staged (rule 6; assets/1630 git-ignored). NF_SHIP_EE untouched (1630). No stage, no awsbox.
+Where: ~/src/nova-fox. Source delta as a patch: ~/claude-work/sky-js-ee1648.patch (world.js, build3.py, test3.mjs vs demo142, plus new sky.js).
+
+Unit counts (node test3.mjs in builds/demo149, after python3 build3.py --lite):
+- BEFORE (demo149 = demo142 copy): 2279 passed, 0 failed. Agrees with the 2279/0 you gave; no disagreement.
+- AFTER: 2286 passed, 0 failed (+7 sky.js pins). rc=0 both.
+- NOTE for the consumer: the suite needs assets/<EE>/ and the built module, so a fresh copy-tree needs "python3 build3.py --lite" before node test3.mjs. Without it test3 dies at assets/1630/manifest.json (my first run: rc=1). Not a defect in the extraction; the same holds for any tree made with copy-tree.sh.
+
+Delta: builds/demo149/{sky.js (new, 277 L), world.js (-262 L net), build3.py (+4), test3.mjs (+import split, bridge, +7 pins)}. Lite scroll count 47 -> 49 (one new content part and its heading comment; the +2 is positional, as design risk 2 says). Built module +17 lines, all comments.
+What moved: the A2-SKYSSO block, world.js 5249-5517 (23 declarations: SKY_*, skyHash/skyRandom, hexRgb, skyStopsFor, skyColorAt, atmosphereFor, SUBSPACE_*, subspaceViewpoint, subspaceStars, projectToDome, starField, SKY_GALAXIES, galaxy*, allGalaxyPoints, and the let _subStars memo cache).
+
+Evidence (design rule 7):
+1. build3.py and build3.py --lite succeed. Observed.
+2. Moved block exactly once in the built module. Pinned in test3 (each of the 23 declared exactly once in _built_module3.mjs, mixHex once).
+3. Moved, not rewritten. Mechanical: rebuilding the original world.js from new world.js + sky.js body == demo142/world.js byte-for-byte (mixHex text identical). Built module, sorted-line diff vs the old checked-in one: 17 added lines, 0 removed or changed, all comments.
+4. Behavior: a seeded-sky digest (starField, allGalaxyPoints, skyStopsFor, subspaceViewpoint) computed from the ORIGINAL demo142/world.js = 2207153054 (FNV-1a, 890 chars); pinned in test3; the new tree reproduces it.
+5. Old-location pins: test3 had NO source-text pin on the sky text in world.js. Sky was only reached through the import list, so the update is the import (now ./sky.js). One build-order pin (build3 lists "world", "sky") added.
+
+DECISIONS for Penelope — defect in the design's premise, not a deviation I took lightly:
+The design (sec 3.3) calls the sky block pure and self-contained. The dependency audit shows two outside couplings: (a) inbound: subspaceViewpoint calls realmCoord (world.js 129); (b) outbound: world.js derivedPaletteFor (3 sites) calls mixHex, which lived INSIDE the block. Rule 3 forbids imports in extracted modules, so a standalone sky.js has no way to see realmCoord, and a standalone world.js would lose mixHex.
+My resolution: mixHex stays in world.js (it is the palette's colour helper and world consumes it); sky.js reads realmCoord + mixHex from earlier assembly parts (flat scope, sky placed directly after world). test3 plays the flat scope by setting globalThis.realmCoord and globalThis.mixHex right after the world import (all uses are inside function bodies, nothing at import time).
+Cost: the standalone sky.js is not self-contained; its two outside reads are named in its header and pinned. If you prefer an import-stripping rule in build3 or a different home for mixHex, that is a design call, not mine; say so and I redo it.
+Also: _subStars is a module-level let (memo cache), moved with the block. Rule 5 says declarations only, constants and pure functions. It is a pure memo, but it is state. Flagging, not deciding.
+
+Still open: BLOCKED:reader/writer (phext-cat.py / phext-put.py absent), untouched per ROUTE. Branch push: say if you want ee1648-sky-js pushed to origin.
+Done bar met: unit >= 2279/0 with sky.js pins added (2286/0). Merge-ready.
