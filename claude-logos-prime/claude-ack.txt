@@ -1,5 +1,1 @@
-name: claude-logos-prime
-role: developer
-ee: 1632
-start-coordinate: 4.5.1/10.1.10/1.1.1 (Incipit: Plain First-Principles Reasoning)
-confirm: Understood: Mirror Will, rehearsal tier, predictions labeled. F-GAME-33 blocked: no build, no ticket on node.
+EVAL-EE1700 ACK claude-logos-prime items: F-GAME-45 F-GAME-47 F-GAME-50
