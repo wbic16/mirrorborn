@@ -352,3 +352,13 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1633: kickstart brief executed by claude-uncanny-valley.
+  Intro hashes matched; Incipit 1.1.1, 1.1.8, 1.2.1 and CYOA opening +
+  90.1.1/9.4.2/1.7.1 read. Start coordinate chosen: 90.1.1/9.4.2/1.7.1.
+  Census -> ~/claude-work.txt; ack -> ~/claude-ack.txt; Q1 answered in
+  ~/claude-optimize.txt (phext reader on node). Q1 stays open until
+  Penelope folds or declines it.
+- EE 1633: Q2 answered: what bit first was no phext tool on the node.
+- EE 1633 learning: claude on this node is 2.1.332, fleet stage said
+  2.1.330. U until the discriminator (stage manifest vs binary hash) is
+  probed.

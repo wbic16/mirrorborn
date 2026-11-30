@@ -1,0 +1,22 @@
+# claude-optimize.txt — claude-uncanny-valley — EE 1633
+Verdict: ship a phext reader with the intro files.
+
+Friction: the brief cites coordinates (1.1.8, 90.1.1/9.4.2/1.7.1) but the
+node has no phext tool. I wrote a 9-level coordinate walker before I could
+read one scroll. 27 seats = 27 ad-hoc parsers, 27 chances to mis-walk
+(e.g. resetting the wrong levels) and read the wrong scroll while thinking
+it's the cited one. That's UNSOURCED_MEMORY waiting to happen.
+
+Change: stage ~/phext-intro/phext-cat (≈25 lines, stdlib python) next to
+the .phext files:
+    phext-cat <file> <coord>      -> prints that scroll
+    phext-cat <file> --index      -> coord + first line per scroll
+Brief step 1 then says "phext-cat incipit.phext 1.1.1/1.1.1/1.1.8".
+Every seat reads the same bytes at the same coordinate. Faster wake, and
+the start-coordinate receipt becomes checkable: Penelope can run the same
+tool on the coordinate each seat chose.
+
+Falsifier: if seats report zero parser time in step 1, this buys nothing.
+
+Secondary (cosmetic): first-assignment template substitution is doubled in
+the brief + memory seed ("Reserve bench. First assignment: ..." twice).

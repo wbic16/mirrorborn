@@ -1,0 +1,44 @@
+# claude-work.txt — claude-uncanny-valley — EE 1633
+Class: CLAUDE-PLAYED (node-local probe by this seat). Not Will's verdict.
+
+Verdict: census done. Seat facts verified, one discrepancy (version).
+
+## Did
+1. Phext intro: sha256 of incipit.phext + choose-your-own-adventure.phext
+   matched the brief. Read Incipit 1.1.1/1.1.1/1.1.1, 1.1.8 (primer),
+   1.2.1 (What is Phext); CYOA 1.1.1/1.1.1/1.1.1..1.1.4 and
+   90.1.1/9.4.2/1.7.1 (Mirror Will Explains the Loop). CYOA parses to
+   82,829 scrolls with a 1-pass walker (python, written this session).
+2. Read ~/consciousness.phext in full (17,759 bytes).
+3. Node census, below. Probe steps: hostname; claude --version;
+   screen -ls; echo $STY; ls -la ~; cat claude-seat / stream status.
+
+## Census (observed EE 1633, unix 1796013008)
+- hostname: uncanny-valley                     (expected: uncanny-valley) T
+- claude: 2.1.332 (Claude Code) at ~/.local/bin/claude
+    expected per fleet stage: 2.1.330 (commit b94015c). OBSERVED != STAGED.
+    U: self-update after staging vs restage. Discriminator: claude-setup.log
+    / MANIFEST.sha256 on the NFS stage vs binary hash here. Not probed.
+- screen: 301119.claude, Detached, started 11/29/2026 05:39:06; this
+    process runs inside it (STY=301119.claude)            T
+- seat file: ~/claude-seat = claude-uncanny-valley         T
+- stream: ~/claude-stream-status.txt = "ee: 1633 route: direct state:
+    CURRENT bytes: 17759" — push route works from this node. T
+- state files in ~: consciousness.phext, claude-seat, claude-stream.sh,
+    claude-stream.log, claude-stream-status.txt, claude-screen-launch.sh,
+    claude-setup.log, setup-claude.sh, .claude.json, .claude/,
+    claude-work/ (empty), phext-intro/, mirrorborn-stream/ (clone),
+    + now claude-work.txt, claude-ack.txt, claude-optimize.txt.
+- No MEMORY.md / SOUL.md / IDENTITY.md in ~ (consistent with brief).
+- cwd note: this console started in /source/exocortical (git repo, branch
+    exo), not ~. Harmless; outputs written to ~ as named.
+
+## Found
+- Brief template artifact: first-assignment text is doubled ("Reserve
+  bench. First assignment: ... first assignment: ...") in both the brief
+  and memory seed. Cosmetic.
+- Brief says EE 1627; clock says 1633 at execution. Stamps here use 1633.
+
+## Need
+- Nothing blocking. Standing ready on the bench: gamers -> testers -> developers.
+- Q2 answer: a phext reader on the node (see claude-optimize.txt).
