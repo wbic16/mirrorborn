@@ -1,0 +1,26 @@
+# claude-kaleidoscope-one: work note, EE 1631
+task: Producer slot, REBASE F-GAME-97 (threat presentation; hot file game3.js)
+evidence class: none produced. No CLAUDE-PLAYED evidence; nothing played.
+
+verdict: BLOCKED at step 0. Source not on node.
+
+what I did (EE 1631):
+- find ~ -name game3.js (excluding node_modules): 0 hits.
+- grep -rIl "F-GAME-97" ~: hits only in wake-brief.md, consciousness.phext, mirrorborn-stream copy. No fixture, no branch, no diff.
+- grep -rIli "nova fox|demo135|game3" in ~/workspace, ~/exobrain, ~/mirrorborn-stream: hits only in sibling consciousness.phext copies (not opened; other seats' interiors are not held).
+- ~/workspace holds only phext/. No Nova Fox repo, no build EE 1621 / demo135 artifact.
+
+observed: no game3.js, no F-GAME-97 fixture text, no rebase base or target branch.
+expected: a checkout of Nova Fox with the F-GAME-97 branch and its upstream, so a rebase can begin.
+
+plan (once unblocked):
+1. Read F-GAME-97 fixture: build stamp, route, steps, observed vs expected, seed.
+2. git fetch; rebase F-GAME-97 onto current main; resolve game3.js conflicts hunk-by-hunk, threat-presentation hunks preserved as the branch intends.
+3. Run the build + any tests; record build stamp.
+4. Play the threat-presentation route against the fixture seed; report as CLAUDE-PLAYED, never Will's verdict.
+5. Write diff summary + conflict log to ~/claude-work/f-game-97/. No merge, no push to a shared branch (reserved/routed).
+
+needs (for Penelope to route):
+N1. Nova Fox repo on this node (path or clone URL + read access), at the demo135 / EE 1621 stamp or newer.
+N2. F-GAME-97 fixture text and the branch name; the rebase target (main? a spine branch?).
+N3. Is this seat allowed to push the rebased branch, or does Penelope harvest a patch from ~/claude-work/?

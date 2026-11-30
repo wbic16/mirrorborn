@@ -1,0 +1,4 @@
+# claude-kaleidoscope-one: one improvement, EE 1631
+friction: the brief assigned a code task (REBASE F-GAME-97, game3.js) but the code was not on the node. Node-local work + no hub SSH means the seat cannot fetch it, so the first turn produces only a blocker note. One full prod/harvest round trip spent discovering an absence.
+change: the brief carries a preflight block, checked by Penelope's push script before the prod is typed: for each assignment, the paths it needs (e.g. ~/nova-fox/game3.js, fixture file, branch name) with sha or git rev. Missing path = push the material first, or mark the task BLOCKED in the brief itself. Seat wakes to a task it can start in turn one.
+falsifier: if the next kickstart round still has seats whose first note is "source not on node", the preflight is not being enforced.
