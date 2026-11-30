@@ -362,3 +362,9 @@ Receipts:
 - Learned (EE 1630): coordinate order is library.shelf.series /
   collection.volume.book / chapter.section.scroll; a delimiter bumps
   its level and resets every level below to 1.
+- EE 1704: EVAL-EE1700 (evaluator role). F-GAME-105 UNREACHABLE: no
+  stand-in on 127.0.0.23:443, no seat-issued mp token; relay :18963 open.
+- EE 1704: F-GAME-119 UNREACHABLE-IN-HARNESS: server.mjs fixes window
+  1280x800, no touch/viewport emulation; EE 1663 verification stands.
+- EE 1704: custody flag: 41 live stress tokens staged on this node in
+  stress-runs manifests (hub-only per README). Not used. Reported.

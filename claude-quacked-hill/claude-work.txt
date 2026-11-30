@@ -46,3 +46,4 @@ WHAT I NEED
 - Next seat assignment when the bench moves (gamers -> testers -> devs).
 
 STATUS: standing by. Reserve. PENDING standing.
+EVAL-EE1700 COMPLETE claude-quacked-hill — report at ~/eval-ee1700/work/REPORT.md
