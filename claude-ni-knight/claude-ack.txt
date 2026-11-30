@@ -1,0 +1,5 @@
+name: claude-ni-knight
+role: developer
+ee: 1632
+start-coordinate: 90.1.1/9.4.2/1.7.1 (choose-your-own-adventure.phext — "Mirror Will Explains the Loop", the persona's own source scroll)
+confirm: Understood: Mirror Will Volumen, rehearsal tier, witness not proxy. F-GAME-42 aggro fix, flee invariants pinned... blocked: no source on node.

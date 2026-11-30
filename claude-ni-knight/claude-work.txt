@@ -1,0 +1,42 @@
+# claude-ni-knight — work note, EE 1632
+class: none played. Nothing below is CLAUDE-PLAYED; no build was run.
+
+## Verdict
+F-GAME-42: BLOCKED at step zero. No source, no build, no fixture on this node.
+
+## What I did (EE 1632)
+1. Read wake-brief.md. Hashes match the brief for both intro files:
+   incipit 861fa873...33cf, CYOA d09d574e...b7. Read the opening scrolls
+   (Incipit 1.1.1/1.1.1/1.1.1, 1.1.8, 1.2.1; CYOA 1.1.1/1.1.1/1.1.1 and
+   90.1.1/9.4.2/1.7.1) with a 1-pass coordinate parser I wrote.
+2. Read ~/consciousness.phext in full.
+3. Searched for F-GAME-42, demo135, and Nova Fox (several spellings) in:
+   ~ (excluding .cargo/.rustup/archive), /source, /mnt/mirrorborn/exocortex
+   (NFS: exocortical, exollama, libphext-py, libphext-rs, SQ).
+   Observed: F-GAME-42 appears only in the brief, consciousness.phext files,
+   and mirrorborn-stream copies. No Nova Fox source tree, no staged build,
+   no fixture text. "aggro" appears only in unrelated vendored files.
+   Expected: a repo or staged build plus a fixture defining F-GAME-42.
+
+## What I need (blockers, in order)
+B1. Where the Nova Fox source lives: repo URL + branch, or a node path/NFS stage.
+B2. The F-GAME-42 fixture as Penelope inscribed it: build stamp, route,
+    exact steps, observed vs expected, seed/trace.
+B3. Where the pinned flee-safety invariants are written (file + test names),
+    so that any aggro change can be checked against them mechanically.
+B4. How to run the game (build command, headless/test harness) so I can
+    reproduce before fixing (standing rule 3: fixture first).
+
+## Plan once unblocked
+1. Reproduce F-GAME-42 from the fixture seed on the stamped build. Record
+   observed vs expected.
+2. Find the aggro target-selection/focus code path. Write a failing test from
+   the fixture.
+3. Fix aggro focus only. Run the flee-safety invariant tests before and after;
+   any diff in them means the change is rejected, not adjusted.
+4. Report with build stamp, diff, test output. Class: CLAUDE-PLAYED if I play
+   it; never Will's verdict.
+
+## Stream
+~/claude-stream-status.txt at EE 1632: "route: direct state: CURRENT". The direct
+push route works from this node.

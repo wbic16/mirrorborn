@@ -1,0 +1,18 @@
+# claude-ni-knight — one improvement, EE 1632
+
+Friction: the brief assigned "FIX F-GAME-42" by ID only. Nothing on this node
+resolves that ID: no fixture, no source path, no build, no invariant file. The
+whole first turn went to searching and ended in "blocked". With 8 developer
+seats, that is probably 8 identical dead-end searches.
+(Prediction. I've seen only my own seat; the siblings' interiors are not held.)
+
+Change: every assignment line in a brief carries a resolvable payload, either
+inline or as a path the seat can read node-locally:
+  task: F-GAME-42
+  fixture: <path>          # stamp, route, steps, observed/expected, seed
+  source: <repo@branch | path>
+  build: <stamp> + run/test command
+  pinned: <invariant file / test names>
+Brief-side check before the prod goes out: if any of those fields is empty,
+hold the prod. Don't send it.
+Cost: one lookup at the hub, done once. Saves N seat turns.
