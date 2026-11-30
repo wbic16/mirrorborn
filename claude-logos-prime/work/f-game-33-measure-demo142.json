@@ -1,0 +1,1920 @@
+{
+ "tree": "/home/wbic16/nova-fox/builds/demo142",
+ "detailRun": {
+  "ticks": 277,
+  "cellsWalked": 396,
+  "monstersSeen": 35,
+  "engagedEver": 15,
+  "contact": 15,
+  "landed": 15,
+  "action": 15,
+  "forced": 15,
+  "disengageEvents": 0,
+  "maxEngagedAtOnce": 15,
+  "engagedTicks": 261,
+  "veerTicks": 0,
+  "inCorridor24": 16,
+  "monsters": [
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 0,
+    "g0": [
+     -21,
+     -15
+    ],
+    "lat0": 20,
+    "along0": -26,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 0,
+    "g0": [
+     15,
+     -20
+    ],
+    "lat0": 25,
+    "along0": 10,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 0,
+    "g0": [
+     45,
+     -12
+    ],
+    "lat0": 17,
+    "along0": 40,
+    "engT": 16,
+    "contactT": 37
+   },
+   {
+    "kind": "moss",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 0,
+    "g0": [
+     -22,
+     11
+    ],
+    "lat0": 6,
+    "along0": -27,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 0,
+    "g0": [
+     51,
+     22
+    ],
+    "lat0": 17,
+    "along0": 46,
+    "engT": 20,
+    "contactT": 41
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 0,
+    "g0": [
+     -9,
+     49
+    ],
+    "lat0": 44,
+    "along0": -14,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 0,
+    "g0": [
+     57,
+     46
+    ],
+    "lat0": 41,
+    "along0": 52,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "moss",
+    "role": "stalker",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 18,
+    "g0": [
+     70,
+     -9
+    ],
+    "lat0": 14,
+    "along0": 65,
+    "engT": 31,
+    "contactT": 55
+   },
+   {
+    "kind": "thicket",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 18,
+    "g0": [
+     87,
+     6
+    ],
+    "lat0": 1,
+    "along0": 82,
+    "engT": 40,
+    "contactT": 49
+   },
+   {
+    "kind": "thicket",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 18,
+    "g0": [
+     83,
+     54
+    ],
+    "lat0": 49,
+    "along0": 78,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 40,
+    "g0": [
+     102,
+     23
+    ],
+    "lat0": 18,
+    "along0": 97,
+    "engT": 56,
+    "contactT": 72
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 40,
+    "g0": [
+     108,
+     45
+    ],
+    "lat0": 40,
+    "along0": 103,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "moss",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 63,
+    "g0": [
+     144,
+     -24
+    ],
+    "lat0": 29,
+    "along0": 139,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 63,
+    "g0": [
+     146,
+     13
+    ],
+    "lat0": 8,
+    "along0": 141,
+    "engT": 82,
+    "contactT": 92
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 63,
+    "g0": [
+     148,
+     47
+    ],
+    "lat0": 42,
+    "along0": 143,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 85,
+    "g0": [
+     167,
+     -13
+    ],
+    "lat0": 18,
+    "along0": 162,
+    "engT": 102,
+    "contactT": 120
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 85,
+    "g0": [
+     181,
+     11
+    ],
+    "lat0": 6,
+    "along0": 176,
+    "engT": 106,
+    "contactT": 115
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 85,
+    "g0": [
+     177,
+     53
+    ],
+    "lat0": 48,
+    "along0": 172,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 108,
+    "g0": [
+     202,
+     -23
+    ],
+    "lat0": 28,
+    "along0": 197,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 108,
+    "g0": [
+     216,
+     15
+    ],
+    "lat0": 10,
+    "along0": 211,
+    "engT": 132,
+    "contactT": 143
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 108,
+    "g0": [
+     201,
+     45
+    ],
+    "lat0": 40,
+    "along0": 196,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 130,
+    "g0": [
+     230,
+     24
+    ],
+    "lat0": 19,
+    "along0": 225,
+    "engT": 147,
+    "contactT": 169
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 152,
+    "g0": [
+     267,
+     46
+    ],
+    "lat0": 41,
+    "along0": 262,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 175,
+    "g0": [
+     301,
+     13
+    ],
+    "lat0": 8,
+    "along0": 296,
+    "engT": 191,
+    "contactT": 200
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 175,
+    "g0": [
+     311,
+     39
+    ],
+    "lat0": 34,
+    "along0": 306,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "thicket",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 197,
+    "g0": [
+     343,
+     -11
+    ],
+    "lat0": 16,
+    "along0": 338,
+    "engT": 224,
+    "contactT": 232
+   },
+   {
+    "kind": "thicket",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 197,
+    "g0": [
+     332,
+     18
+    ],
+    "lat0": 13,
+    "along0": 327,
+    "engT": 214,
+    "contactT": 221
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 197,
+    "g0": [
+     330,
+     42
+    ],
+    "lat0": 37,
+    "along0": 325,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "thicket",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 219,
+    "g0": [
+     364,
+     -16
+    ],
+    "lat0": 21,
+    "along0": 359,
+    "engT": 243,
+    "contactT": 255
+   },
+   {
+    "kind": "moss",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 219,
+    "g0": [
+     363,
+     41
+    ],
+    "lat0": 36,
+    "along0": 358,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "hunter",
+    "contact": true,
+    "landed": true,
+    "action": true,
+    "engaged": true,
+    "firstTick": 242,
+    "g0": [
+     396,
+     -12
+    ],
+    "lat0": 17,
+    "along0": 391,
+    "engT": 261,
+    "contactT": 270
+   },
+   {
+    "kind": "moss",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 242,
+    "g0": [
+     408,
+     51
+    ],
+    "lat0": 46,
+    "along0": 403,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 264,
+    "g0": [
+     426,
+     -21
+    ],
+    "lat0": 26,
+    "along0": 421,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 264,
+    "g0": [
+     434,
+     10
+    ],
+    "lat0": 5,
+    "along0": 429,
+    "engT": null,
+    "contactT": null
+   },
+   {
+    "kind": "surface",
+    "role": "stalker",
+    "contact": false,
+    "landed": false,
+    "action": false,
+    "engaged": false,
+    "firstTick": 264,
+    "g0": [
+     440,
+     38
+    ],
+    "lat0": 33,
+    "along0": 435,
+    "engT": null,
+    "contactT": null
+   }
+  ]
+ },
+ "constants": {
+  "FAMILIAR_RANGE_CELLS": 24,
+  "DISENGAGE_TICKS": 10,
+  "DISENGAGE_HARD_MULT": 1.5
+ },
+ "traversals": [
+  {
+   "realm": "elven",
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 35,
+   "engagedEver": 15,
+   "contact": 15,
+   "landed": 15,
+   "action": 15,
+   "forced": 15,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 15,
+   "engagedTicks": 261,
+   "veerTicks": 0,
+   "inCorridor24": 16
+  },
+  {
+   "realm": "elven",
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 38,
+   "engagedEver": 15,
+   "contact": 15,
+   "landed": 15,
+   "action": 15,
+   "forced": 15,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 15,
+   "engagedTicks": 261,
+   "veerTicks": 8,
+   "inCorridor24": 16
+  },
+  {
+   "realm": "elven",
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 45,
+   "engagedEver": 22,
+   "contact": 5,
+   "landed": 21,
+   "action": 22,
+   "forced": 22,
+   "disengageEvents": 14,
+   "maxEngagedAtOnce": 10,
+   "engagedTicks": 267,
+   "veerTicks": 6,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    37,
+    11
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 34,
+   "engagedEver": 15,
+   "contact": 15,
+   "landed": 15,
+   "action": 15,
+   "forced": 15,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 15,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 17
+  },
+  {
+   "realm": "elven",
+   "start": [
+    37,
+    11
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 41,
+   "engagedEver": 13,
+   "contact": 13,
+   "landed": 13,
+   "action": 13,
+   "forced": 13,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 13,
+   "engagedTicks": 277,
+   "veerTicks": 37,
+   "inCorridor24": 16
+  },
+  {
+   "realm": "elven",
+   "start": [
+    37,
+    11
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 46,
+   "engagedEver": 20,
+   "contact": 10,
+   "landed": 20,
+   "action": 20,
+   "forced": 20,
+   "disengageEvents": 16,
+   "maxEngagedAtOnce": 13,
+   "engagedTicks": 277,
+   "veerTicks": 16,
+   "inCorridor24": 22
+  },
+  {
+   "realm": "elven",
+   "start": [
+    -40,
+    20
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 32,
+   "engagedEver": 16,
+   "contact": 16,
+   "landed": 16,
+   "action": 16,
+   "forced": 16,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 17
+  },
+  {
+   "realm": "elven",
+   "start": [
+    -40,
+    20
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 31,
+   "engagedEver": 16,
+   "contact": 14,
+   "landed": 16,
+   "action": 16,
+   "forced": 16,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 20,
+   "inCorridor24": 15
+  },
+  {
+   "realm": "elven",
+   "start": [
+    -40,
+    20
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 42,
+   "engagedEver": 24,
+   "contact": 5,
+   "landed": 21,
+   "action": 24,
+   "forced": 24,
+   "disengageEvents": 17,
+   "maxEngagedAtOnce": 11,
+   "engagedTicks": 277,
+   "veerTicks": 11,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    100,
+    -60
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 34,
+   "engagedEver": 14,
+   "contact": 14,
+   "landed": 14,
+   "action": 14,
+   "forced": 14,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 14,
+   "engagedTicks": 270,
+   "veerTicks": 0,
+   "inCorridor24": 19
+  },
+  {
+   "realm": "elven",
+   "start": [
+    100,
+    -60
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 34,
+   "engagedEver": 12,
+   "contact": 12,
+   "landed": 12,
+   "action": 12,
+   "forced": 12,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 12,
+   "engagedTicks": 270,
+   "veerTicks": 14,
+   "inCorridor24": 17
+  },
+  {
+   "realm": "elven",
+   "start": [
+    100,
+    -60
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 47,
+   "engagedEver": 19,
+   "contact": 3,
+   "landed": 17,
+   "action": 19,
+   "forced": 19,
+   "disengageEvents": 15,
+   "maxEngagedAtOnce": 8,
+   "engagedTicks": 273,
+   "veerTicks": 5,
+   "inCorridor24": 24
+  },
+  {
+   "realm": "elven",
+   "start": [
+    250,
+    33
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 35,
+   "engagedEver": 20,
+   "contact": 17,
+   "landed": 18,
+   "action": 19,
+   "forced": 19,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 19,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 22
+  },
+  {
+   "realm": "elven",
+   "start": [
+    250,
+    33
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 36,
+   "engagedEver": 18,
+   "contact": 17,
+   "landed": 17,
+   "action": 18,
+   "forced": 18,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 17,
+   "engagedTicks": 277,
+   "veerTicks": 20,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    250,
+    33
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 44,
+   "engagedEver": 25,
+   "contact": 7,
+   "landed": 23,
+   "action": 25,
+   "forced": 25,
+   "disengageEvents": 17,
+   "maxEngagedAtOnce": 11,
+   "engagedTicks": 277,
+   "veerTicks": 8,
+   "inCorridor24": 27
+  },
+  {
+   "realm": "elven",
+   "start": [
+    -130,
+    -90
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 30,
+   "engagedEver": 16,
+   "contact": 16,
+   "landed": 15,
+   "action": 16,
+   "forced": 16,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 19
+  },
+  {
+   "realm": "elven",
+   "start": [
+    -130,
+    -90
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 36,
+   "engagedEver": 16,
+   "contact": 15,
+   "landed": 16,
+   "action": 16,
+   "forced": 16,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 8,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    -130,
+    -90
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 38,
+   "engagedEver": 21,
+   "contact": 5,
+   "landed": 19,
+   "action": 21,
+   "forced": 21,
+   "disengageEvents": 14,
+   "maxEngagedAtOnce": 9,
+   "engagedTicks": 277,
+   "veerTicks": 9,
+   "inCorridor24": 24
+  },
+  {
+   "realm": "elven",
+   "start": [
+    64,
+    64
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 30,
+   "engagedEver": 18,
+   "contact": 16,
+   "landed": 16,
+   "action": 18,
+   "forced": 18,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 17,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    64,
+    64
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 30,
+   "engagedEver": 17,
+   "contact": 16,
+   "landed": 16,
+   "action": 17,
+   "forced": 17,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 8,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    64,
+    64
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 39,
+   "engagedEver": 20,
+   "contact": 7,
+   "landed": 19,
+   "action": 20,
+   "forced": 20,
+   "disengageEvents": 14,
+   "maxEngagedAtOnce": 8,
+   "engagedTicks": 277,
+   "veerTicks": 9,
+   "inCorridor24": 23
+  },
+  {
+   "realm": "elven",
+   "start": [
+    0,
+    200
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 37,
+   "engagedEver": 18,
+   "contact": 16,
+   "landed": 16,
+   "action": 17,
+   "forced": 17,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 17,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "elven",
+   "start": [
+    0,
+    200
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 36,
+   "engagedEver": 16,
+   "contact": 14,
+   "landed": 14,
+   "action": 16,
+   "forced": 16,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 15,
+   "engagedTicks": 277,
+   "veerTicks": 28,
+   "inCorridor24": 18
+  },
+  {
+   "realm": "elven",
+   "start": [
+    0,
+    200
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 44,
+   "engagedEver": 22,
+   "contact": 6,
+   "landed": 19,
+   "action": 22,
+   "forced": 22,
+   "disengageEvents": 19,
+   "maxEngagedAtOnce": 14,
+   "engagedTicks": 277,
+   "veerTicks": 16,
+   "inCorridor24": 23
+  },
+  {
+   "realm": "nova",
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 29,
+   "engagedEver": 12,
+   "contact": 12,
+   "landed": 12,
+   "action": 12,
+   "forced": 12,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 11,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 16
+  },
+  {
+   "realm": "nova",
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 33,
+   "engagedEver": 13,
+   "contact": 12,
+   "landed": 13,
+   "action": 13,
+   "forced": 13,
+   "disengageEvents": 2,
+   "maxEngagedAtOnce": 12,
+   "engagedTicks": 277,
+   "veerTicks": 18,
+   "inCorridor24": 14
+  },
+  {
+   "realm": "nova",
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 44,
+   "engagedEver": 20,
+   "contact": 7,
+   "landed": 17,
+   "action": 20,
+   "forced": 20,
+   "disengageEvents": 14,
+   "maxEngagedAtOnce": 7,
+   "engagedTicks": 277,
+   "veerTicks": 15,
+   "inCorridor24": 22
+  },
+  {
+   "realm": "nova",
+   "start": [
+    37,
+    11
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 33,
+   "engagedEver": 17,
+   "contact": 16,
+   "landed": 16,
+   "action": 17,
+   "forced": 17,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "nova",
+   "start": [
+    37,
+    11
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 37,
+   "engagedEver": 17,
+   "contact": 15,
+   "landed": 15,
+   "action": 16,
+   "forced": 16,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 10,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "nova",
+   "start": [
+    37,
+    11
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 42,
+   "engagedEver": 20,
+   "contact": 3,
+   "landed": 16,
+   "action": 19,
+   "forced": 19,
+   "disengageEvents": 16,
+   "maxEngagedAtOnce": 8,
+   "engagedTicks": 277,
+   "veerTicks": 3,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "nova",
+   "start": [
+    -40,
+    20
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 35,
+   "engagedEver": 11,
+   "contact": 10,
+   "landed": 11,
+   "action": 11,
+   "forced": 11,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 11,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 14
+  },
+  {
+   "realm": "nova",
+   "start": [
+    -40,
+    20
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 32,
+   "engagedEver": 13,
+   "contact": 12,
+   "landed": 13,
+   "action": 13,
+   "forced": 13,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 12,
+   "engagedTicks": 277,
+   "veerTicks": 22,
+   "inCorridor24": 12
+  },
+  {
+   "realm": "nova",
+   "start": [
+    -40,
+    20
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 45,
+   "engagedEver": 20,
+   "contact": 7,
+   "landed": 15,
+   "action": 20,
+   "forced": 20,
+   "disengageEvents": 17,
+   "maxEngagedAtOnce": 12,
+   "engagedTicks": 277,
+   "veerTicks": 13,
+   "inCorridor24": 18
+  },
+  {
+   "realm": "nova",
+   "start": [
+    100,
+    -60
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 35,
+   "engagedEver": 13,
+   "contact": 10,
+   "landed": 12,
+   "action": 13,
+   "forced": 13,
+   "disengageEvents": 3,
+   "maxEngagedAtOnce": 10,
+   "engagedTicks": 272,
+   "veerTicks": 0,
+   "inCorridor24": 14
+  },
+  {
+   "realm": "nova",
+   "start": [
+    100,
+    -60
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 36,
+   "engagedEver": 12,
+   "contact": 10,
+   "landed": 11,
+   "action": 12,
+   "forced": 12,
+   "disengageEvents": 3,
+   "maxEngagedAtOnce": 9,
+   "engagedTicks": 272,
+   "veerTicks": 17,
+   "inCorridor24": 13
+  },
+  {
+   "realm": "nova",
+   "start": [
+    100,
+    -60
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 47,
+   "engagedEver": 18,
+   "contact": 4,
+   "landed": 16,
+   "action": 18,
+   "forced": 18,
+   "disengageEvents": 11,
+   "maxEngagedAtOnce": 7,
+   "engagedTicks": 266,
+   "veerTicks": 4,
+   "inCorridor24": 21
+  },
+  {
+   "realm": "nova",
+   "start": [
+    250,
+    33
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 32,
+   "engagedEver": 15,
+   "contact": 13,
+   "landed": 13,
+   "action": 15,
+   "forced": 15,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 15,
+   "engagedTicks": 253,
+   "veerTicks": 0,
+   "inCorridor24": 17
+  },
+  {
+   "realm": "nova",
+   "start": [
+    250,
+    33
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 32,
+   "engagedEver": 12,
+   "contact": 11,
+   "landed": 11,
+   "action": 12,
+   "forced": 12,
+   "disengageEvents": 0,
+   "maxEngagedAtOnce": 12,
+   "engagedTicks": 253,
+   "veerTicks": 18,
+   "inCorridor24": 14
+  },
+  {
+   "realm": "nova",
+   "start": [
+    250,
+    33
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 45,
+   "engagedEver": 18,
+   "contact": 6,
+   "landed": 17,
+   "action": 18,
+   "forced": 18,
+   "disengageEvents": 12,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 261,
+   "veerTicks": 14,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "nova",
+   "start": [
+    -130,
+    -90
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 35,
+   "engagedEver": 18,
+   "contact": 16,
+   "landed": 17,
+   "action": 18,
+   "forced": 18,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 17,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "nova",
+   "start": [
+    -130,
+    -90
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 37,
+   "engagedEver": 18,
+   "contact": 16,
+   "landed": 17,
+   "action": 17,
+   "forced": 17,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 17,
+   "engagedTicks": 277,
+   "veerTicks": 16,
+   "inCorridor24": 18
+  },
+  {
+   "realm": "nova",
+   "start": [
+    -130,
+    -90
+   ],
+   "dir": [
+    0,
+    1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 42,
+   "engagedEver": 21,
+   "contact": 4,
+   "landed": 20,
+   "action": 21,
+   "forced": 21,
+   "disengageEvents": 15,
+   "maxEngagedAtOnce": 10,
+   "engagedTicks": 277,
+   "veerTicks": 7,
+   "inCorridor24": 23
+  },
+  {
+   "realm": "nova",
+   "start": [
+    64,
+    64
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 36,
+   "engagedEver": 22,
+   "contact": 16,
+   "landed": 19,
+   "action": 21,
+   "forced": 21,
+   "disengageEvents": 3,
+   "maxEngagedAtOnce": 19,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 23
+  },
+  {
+   "realm": "nova",
+   "start": [
+    64,
+    64
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 37,
+   "engagedEver": 20,
+   "contact": 15,
+   "landed": 19,
+   "action": 20,
+   "forced": 20,
+   "disengageEvents": 3,
+   "maxEngagedAtOnce": 17,
+   "engagedTicks": 277,
+   "veerTicks": 16,
+   "inCorridor24": 22
+  },
+  {
+   "realm": "nova",
+   "start": [
+    64,
+    64
+   ],
+   "dir": [
+    -1,
+    0
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 43,
+   "engagedEver": 21,
+   "contact": 6,
+   "landed": 19,
+   "action": 21,
+   "forced": 21,
+   "disengageEvents": 22,
+   "maxEngagedAtOnce": 14,
+   "engagedTicks": 277,
+   "veerTicks": 10,
+   "inCorridor24": 23
+  },
+  {
+   "realm": "nova",
+   "start": [
+    0,
+    200
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": false,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 37,
+   "engagedEver": 19,
+   "contact": 16,
+   "landed": 18,
+   "action": 19,
+   "forced": 19,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 18,
+   "engagedTicks": 277,
+   "veerTicks": 0,
+   "inCorridor24": 21
+  },
+  {
+   "realm": "nova",
+   "start": [
+    0,
+    200
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 4.4,
+   "ticks": 277,
+   "cellsWalked": 396,
+   "monstersSeen": 37,
+   "engagedEver": 17,
+   "contact": 15,
+   "landed": 15,
+   "action": 17,
+   "forced": 17,
+   "disengageEvents": 1,
+   "maxEngagedAtOnce": 16,
+   "engagedTicks": 277,
+   "veerTicks": 14,
+   "inCorridor24": 20
+  },
+  {
+   "realm": "nova",
+   "start": [
+    0,
+    200
+   ],
+   "dir": [
+    0,
+    -1
+   ],
+   "veer": true,
+   "bps": 6.8,
+   "ticks": 277,
+   "cellsWalked": 612,
+   "monstersSeen": 42,
+   "engagedEver": 21,
+   "contact": 4,
+   "landed": 18,
+   "action": 21,
+   "forced": 21,
+   "disengageEvents": 17,
+   "maxEngagedAtOnce": 11,
+   "engagedTicks": 277,
+   "veerTicks": 6,
+   "inCorridor24": 25
+  }
+ ],
+ "leave": [
+  {
+   "bps": 4.4,
+   "speed2": false,
+   "startGap": 8,
+   "leftRadiusAtTick": null,
+   "clearedAtTick": null,
+   "ticksBeyondRadiusUntilCleared": null,
+   "clearedByHardBreak": false,
+   "maxGapCells": 13,
+   "engagedAtEnd": true,
+   "aggro": false
+  },
+  {
+   "bps": 4.4,
+   "speed2": true,
+   "startGap": 8,
+   "leftRadiusAtTick": null,
+   "clearedAtTick": null,
+   "ticksBeyondRadiusUntilCleared": null,
+   "clearedByHardBreak": false,
+   "maxGapCells": 6,
+   "engagedAtEnd": true,
+   "aggro": false
+  },
+  {
+   "bps": 6.8,
+   "speed2": false,
+   "startGap": 8,
+   "leftRadiusAtTick": 15,
+   "clearedAtTick": 23,
+   "ticksBeyondRadiusUntilCleared": 9,
+   "clearedByHardBreak": false,
+   "maxGapCells": 36,
+   "engagedAtEnd": false,
+   "aggro": false
+  },
+  {
+   "bps": 6.8,
+   "speed2": true,
+   "startGap": 8,
+   "leftRadiusAtTick": 65,
+   "clearedAtTick": 68,
+   "ticksBeyondRadiusUntilCleared": 4,
+   "clearedByHardBreak": false,
+   "maxGapCells": 26,
+   "engagedAtEnd": false,
+   "aggro": false
+  }
+ ]
+}

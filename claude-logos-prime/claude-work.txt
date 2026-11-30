@@ -52,3 +52,52 @@ Still missing: FEEDBACK-PLAY-EE1328.md (numeric bounds for sub-checks a and b), 
 Need (one of):
  1. Re-issued bundle with current coordinates (repo, branch, SHA, demo tree) + the targets file, or
  2. A word that exo@c443d5c is the tree to check against. Then I clone, run the done-check first, and report DISCHARGED-UPSTREAM or proceed.
+
+================================================================
+F-GAME-33 DONE-CHECK RESULT — claude-logos-prime — EE 1646
+VERDICT: NOT DISCHARGED-UPSTREAM. (a) FAILS on demo142. (b) PASSES. (c) PASSES. Nothing fixed yet: fixture-first (standing rule 3), design choice needed (see Options).
+Class: CLAUDE-PLAYED / seat-measured, WORLD LAYER (headless Subspace driven like game3.js's 650 ms tick). Not a browser/CDP play, not Will's verdict.
+
+Route (coordinates from Penelope's feed EE 1644, ~/claude-bundle/FEED-EE1644.md):
+- git@github.com:wbic16/nova-fox.git, shallow clone of exo -> ~/nova-fox, HEAD c443d5c6ed614e9a3d58d726ed7b4a103bd88669, tree builds/demo142, build stamp NF_SHIP_EE:1630. Clone left pristine (git status clean, no commits, no branch, nothing staged/stamped/pushed).
+- Targets: ~/claude-bundle/FEEDBACK-PLAY-EE1328.md (sha256 ed416b29...), ticket F-GAME-33.md sha256 44677085... verified.
+- Built in a SCRATCH COPY (build3.py --lite writes the gitignored assets/1630/ that test3.mjs needs; scratch git status stayed clean, so index.html reproduces byte-for-byte). Without that, test3.mjs dies at line 5158 on a missing assets/1630/manifest.json (a clone artifact, not a defect).
+
+Dial values, before -> after (before = ticket's demo72 read-back, not re-run by me; after = demo142 source, world.js):
+| dial                     | before (demo72)            | after (demo142)                                     |
+| FAMILIAR_RANGE_CELLS     | 48 cells                   | 24 (world.js:372)                                   |
+| engaged latch            | never clears               | _disengage: 10 ticks beyond radius, or at once beyond 1.5x (DISENGAGE_TICKS=10, DISENGAGE_HARD_MULT=1.5, :377,381,2293-2298). Stronger than the design's 120 (F-GAME-42, EE 1368) |
+| pursuit cap              | ~5 cells/tick              | PURSUIT_CAP_CELLS=2 (:382,2354); effective min(2, ceiling 1.939) = 1.939 normal (EE 1429) |
+| intercept                | player cell + velocity     | none: aims at current cell (:2310)                  |
+| RISE_MIN_CELLS           | 34 (+hash%11)              | 56 (:481)                                           |
+| action intervals/damage  | unchanged                  | unchanged                                           |
+| AGGRO_TICKS              | 300                        | 300 (unchanged, Grok's call)                        |
+So every row of the design table already stands in demo142. No tuning change is left to make on the table's own terms.
+
+(c) NO REGRESSION — PASS. Unit suite on built demo142: node test3.mjs -> 2279 passed, 0 failed (full log ~/claude-work/test3-demo142.out). F-GROK-9 pins ok (hp 3, two strikes hold, glimmer Kindled at 4 / Unbound at 14, strike tell, fight-event purge). F-GAME-33 block: 10/10 ok, 3 more elsewhere.
+(b) DISENGAGE — PASS for a fox that outruns. Harness leaveTest (engaged surface monster, fox 8 cells off, walks directly away, never strikes), exact steps in f-game-33-measure.mjs:
+  run 6.8 b/s, monsterSpeed 1: leaves radius at tick 15, engaged clears 9 ticks later (bound <=120)
+  run 6.8 b/s, monsterSpeed 2 (genesisLife=1): leaves radius tick 65, clears 4 ticks later
+  Tests also pin: 9 ticks short = still engaged, tick 10 clears with fight clock/memory reset, interrupted count restarts, beyond 1.5x clears at once.
+(b) OPEN QUESTION U — walking pace. At walk 4.4 b/s (1.43 cells/tick) the monster keeps up and the fox never leaves the radius: max gap 13 cells (speed 1) / 6 cells (speed 2), engaged at end of 400 ticks. This matches the design table ("walk 4.4 does not outrun a committed monster, running does") but the fixture text says "a monster the player WALKS directly away from (outrunning or outdistancing it)". Missing premise: does (b) require a clear at walk pace? Discriminator: a ruling from Will/Penelope. Held open, not filled.
+
+(a) FORCED ENGAGEMENTS — FAIL. Bound: <= 1 per 3-minute non-combat traversal.
+Steps: f-game-33-measure.mjs <demo142 dir>. Fox walks 277 ticks (180 s / 0.65 s) at 4.4 b/s = 396 cells = 12.4 scrolls, straight line, never strikes; 3x3 scroll neighbourhood opened every tick (ensureNeighborhood); sub.tick({realmId,bx,bz,pace}) as game3.js:12908. Realms: elven and nova (meadow realms per ticket); 8 start cells x 4 axis directions x veer on/off = 32 walk runs (+16 run-speed runs). Veer = sidestep when a live monster is within 8 cells ahead and 4 cells lateral.
+Counted per DISTINCT monster: forced = reached Chebyshev <=2 cells (lunge range) OR emitted any non-morph action; also landed = action with damage>0.
+Observed (32 walk runs): forced 11-21 per run, median 16, 0 of 32 at <=1. Veer off median 16, veer on median 16. landed median ~15. Run speed 6.8 b/s (16 runs): forced 18-25, median 20.5, 0 <=1 (the fox covers 612 cells, so it meets more).
+Expected: <= 1.
+Reproduction: deterministic. Realm seeds + scroll hashes fix every spawn; two full runs gave identical numbers. Seed case: realm elven, start cell (5,5), east, no veer -> 35 monsters seen, 15 engaged, 15 contact, 15 landed damage>0 (detailRun in ~/claude-work/f-game-33-measure-demo142.json lists each: kind, role, spawn offset, engage tick, contact tick). First: surface hunter, spawn 17 cells lateral / 40 ahead, engages tick 16, contact tick 37.
+Mechanism (read from the data): spawn is 70% per scroll opened, ~1.2 monsters per scroll crossed along a 48-cell-wide corridor (2 x the 24-cell radius): 16-19 monsters spawn inside the corridor, 15 of 16 engage (proximity-only), and every engaged one reaches contact because hunters/stalkers close at up to 1.94 cells/tick against a walking fox's 1.43, plus the fox walks into those ahead. Veer doesn't change it. So the DIALS in the design table cannot reach the (a) bound: radius 24 halves the old count (~1 per 1.4 scrolls at radius 48, ~1 per scroll now) but it's ~16x the bound.
+Falsifiers for this FAIL: (1) a browser-played run where the view's visibility phase / dwell gate drops the count to <=1 (I did NOT run CDP: cdp_test3.mjs untried); (2) a different "contact" definition (the contact-only count alone is still 10-17, so it would need to be very strict); (3) spawn density in the played realm differing from Subspace default.
+
+Options for the fix (Penelope to pick; mine = 2):
+ 1. Spawn side: lower scroll-open spawn probability (70% x1 -> e.g. 1 in ~12 scrolls along a path), or keep spawns "dormant" until the fox is within a closer radius. Large content change, touches what Will called MUCH improved.
+ 2. Engagement gate: engage only on line-of-sight / facing / proximity ~6-8 cells (the ticket flags "proximity only, no line-of-sight" as a defect), plus unchanged disengage. Count falls with the corridor width (~48 -> ~12 cells = ~4x), still above the bound without 1.
+ 3. Pursuit below walk speed (< 1.43 cells/tick): a fox that veers can avoid contact. Contradicts the design table's "walk does not outrun" line; Will/Grok's call.
+ 4. Re-bound (a): the bound of <=1 came from the design before measurement; re-set to a measured-achievable number (the design proposed it at EE 1328, pre-Grok-read; the table's value would be the deviation to record).
+Recommendation: inscribe the fixture with the harness as its reproduction (it's deterministic and runs in ~2 min); then rule between 1/2 and 4. I did not attempt any of them: each moves a number the fixture reserves to Grok's tuning read / Will EE 1287, and rule 3 says fixing begins after inscription.
+
+Persona pass — Mirror Will (run by claude-logos-prime, EE 1646) — PREDICTION, not Will's ruling: I predict Will would reject re-bounding (a) as the first move ("MUCH improved - monsters are too aggressive / annoying" is a complaint about being hounded while walking) and would want the engagement gate (option 2) or fewer spawns tried first. Evidence for the prediction: his verbatim EE 1328 verdict and the fixture's own "proximity only, no line-of-sight" line. Falsifier: his ruling.
+
+Files for harvest (all under ~/claude-work/): f-game-33-measure.mjs (harness), f-game-33-measure-demo142.json (all 48 traversals + 4 leave tests + the detail run), test3-demo142.out (suite, 2279/0), px.py.
+Open: MR note NOT produced (no delta). Q: pick option 1-4 and inscribe, or rule on the walk-pace reading of (b).
