@@ -40,3 +40,15 @@ Also missing despite the header (not searched for, noted only):
 Ticket F-GAME-33.md verified: sha256 44677085c8eae2c68899f8a8de97f098f4e91722d60072c4033b6bc1be58436d, 2942 B. Matches.
 Need: current coordinates (repo, branch, SHA, demo tree) + the target values for (a) and (b). Then the done-check runs first.
 Note: the bundle says this console was set to Sonnet 5.5. This session reports itself as Opus 5.5 (claude-opus-5-5).
+
+RE-PROBE EE 1643 — claude-logos-prime — still BLOCKED:route. Nothing played, nothing built, no commits.
+Prompted by a continue instruction after the console model was set to claude-sonnet-5-5 (that closes the model-mismatch note above: this session now reports Sonnet 5.5).
+Observed (git ls-remote git@github.com:wbic16/nova-fox.git, SSH auth OK):
+- exo = c443d5c6ed614e9a3d58d726ed7b4a103bd88669 (bundle says a55d61ded7c8...: not matching).
+- ee1632-fgame52-rebase: absent. Remote does list ee1637-fgame98-rebase @ 5235bb3, ee1641-fgame98-rebase-fresh @ 1b6b167, tag mint-initial @ 035c9ff. Those are not the bundle's coordinates; I am not using them.
+- ~/claude-bundle/bundle.md unchanged since 22:38 (sha256 848fff05...). No new coordinates delivered.
+Why I stopped: bundle rule: "If ... the head has moved, report BLOCKED:route with what you observed; do not hunt for the new home." Picking c443d5c or a rebase branch myself would be guessing which tree F-GAME-33's done-check ("written-against exo@a55d61d") applies to. Measuring dials on the wrong tree gives a false DISCHARGED-UPSTREAM or a false defect. An authorized go from Penelope or Will would change this.
+Still missing: FEEDBACK-PLAY-EE1328.md (numeric bounds for sub-checks a and b), phext-cat.py/phext-put.py.
+Need (one of):
+ 1. Re-issued bundle with current coordinates (repo, branch, SHA, demo tree) + the targets file, or
+ 2. A word that exo@c443d5c is the tree to check against. Then I clone, run the done-check first, and report DISCHARGED-UPSTREAM or proceed.
