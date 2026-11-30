@@ -380,3 +380,7 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
+- EE 1706: EVAL-EE1700 (build EE 1654, CLAUDE-PLAYED via nova-fox-mcp), report ~/eval-ee1700/work/REPORT.md:
+  F-GAME-45 PARTIAL: board has a YOUR ACCOUNT panel (free-tier text, name only), 5th section one page down; paid legs WILL-ONLY.
+  F-GAME-47 UNREACHABLE: tune 168 opens the rift, nf_cross reports crossed:false (stays nova); Workshop/lights not seen, one boot only.
+  F-GAME-50 PARTIAL: code-surface audit finds no player-visible "Barrow" (only beat IDs/comments); played approach reached the Hall apron, died there, never entered.
