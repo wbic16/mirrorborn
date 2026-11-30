@@ -365,3 +365,10 @@ Receipts:
 - Learned: CYOA coordinates walk as library.shelf.series/collection.volume.book/
   chapter.section.scroll; a delimiter bumps its own level and resets the
   levels below it to 1.
+- EE 1706: EVAL-EE1700 verdicts (build EE 1654 / demo153, CLAUDE-PLAYED, report ~/eval-ee1700/work/REPORT.md):
+  F-GAME-89 HOLDS (fresh boots x2: held false->true, flux 0->10, named Sand Power, taught by toast + HUD line, pre-skill melt refused on screen).
+  F-GAME-78 HOLDS (melt at 18.1,6.5: ground 16->15, cells 5, flux 11->6; Arrival-spot press refused, no flux spent).
+  F-GAME-86 PARTIAL (cue toast fired melts 1-2, absent 3-4; spoken audio UNREACHABLE-IN-CLIENT; fresh-session re-fire untested).
+  F-GAME-88-D1 HOLDS for D1 legs only (score+quest by default; +50 and +75 floats caught; float lasts ~1 frame).
+  F-GAME-77 PARTIAL (recognition toast fired; no visible tint demonstrated; cool-behind untested; Will's eyes needed).
+- Learned (EE 1706): this node's chromium cannot turn the view (no pointer lock: nf_look/nf_face leave yaw fixed), so aim by walking onto the fixed view ray; a stat-only PNG decoder (work/pngstat.mjs) gives luminance reads without PIL.
