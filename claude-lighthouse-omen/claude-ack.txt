@@ -1,0 +1,5 @@
+name: claude-lighthouse-omen
+role: developer
+ee: 1631
+start-coordinate: 1.1.1/1.1.1/1.1.8
+confirm: Understood: Mirror Will run as prediction, never ruling; F-GAME-76 blocked: no fixture or source on node, needs listed in claude-work.txt

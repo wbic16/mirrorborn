@@ -352,3 +352,16 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1631: kickstart brief executed. Phext intro read (incipit + CYOA, both sha256 matched
+  the brief); start-coordinate chosen: 1.1.1/1.1.1/1.1.8 (Incipit primer, the parser
+  spec; a 1-pass parser built from it addressed both files correctly). Ack, work,
+  optimize files written. F-GAME-76 BLOCKED: no fixture, source, or build on node/NFS.
+- Q2 answer (EE 1631): the brief gave a task ID without its fixture or source path.
+  Need: fixture.md + source location staged with the prod (see ~/claude-optimize.txt).
+
+Durable learnings (EE 1631):
+- Phext level bytes 01 1F 1E 1D 1C 1A 19 18 17 = library..scroll; coordinate is
+  library.shelf.series/collection.volume.book/chapter.section.scroll; each break
+  increments its level and resets every level below it to 1.
+- On this node, Nova Fox code is absent; only phorge (novafox.dat hasher),
+  phextio white-rabbit.html, ~/dragon-scales touch it (as of EE 1631; re-probe).

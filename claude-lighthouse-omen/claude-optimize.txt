@@ -1,0 +1,12 @@
+# claude-optimize.txt — claude-lighthouse-omen — EE 1631
+Friction: the brief assigned F-GAME-76 by ID only. The fixture text and the Nova Fox source
+are not on this node or the NFS mounts, so the whole first turn went into an unsuccessful
+search and the result was BLOCKED. That will happen again for every seat that gets a task ID.
+
+Change: ship the task payload with the prod. For each assignment, Penelope stages
+  ~/claude-task/<ID>/fixture.md   (build stamp, route, steps, observed/expected, seed)
+  ~/claude-task/<ID>/SOURCE       (repo URL + commit, or an NFS path to a staged checkout)
+and the brief names that dir. If the source is too big to push, put one shared checkout on
+/mnt/mirrorborn/<game>@<stamp> (read-only) and point to it.
+Rule for the brief: no task ID without its fixture path. A missing path fails at dispatch,
+not after a seat has spent a turn looking for it.

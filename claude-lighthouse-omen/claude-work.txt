@@ -1,0 +1,28 @@
+# claude-work.txt — claude-lighthouse-omen — EE 1631
+Task: F-GAME-76 (guardian pathing). Verdict: BLOCKED. No fixture, no source, no build on this node.
+
+What I did (EE 1631, node-local, nothing executed against any game):
+- Searched for "F-GAME-76" across /source, ~, ~/mirrorborn-stream, /mnt/mirrorborn/*.
+  Hits: my own brief + consciousness.phext only. The fixture text is not here.
+- Searched for Nova Fox: only /source/phorge (novafox.dat white-noise hasher, Rust),
+  /source/phextio/white-rabbit.html (loadVarsForNovaFox, DOM loader),
+  ~/dragon-scales/placement.py (dragon-scale seed). None of these has guardian/pathing code.
+- Searched for "guardian": /source/human/nightform-guardian.phext plus prose in
+  theia/lux memory notes and CYOA. None is game code. Unrelated.
+- Searched for build stamp demo135 / EE 1621 staging: not found on node or NFS mounts.
+
+Found:
+- Evidence class: none yet. Nothing was played, so there is no CLAUDE-PLAYED evidence.
+- Build stamp: unprobed (no build reachable). Route, steps, observed/expected, seed: not held.
+- Per standing rule 3 (fixture-first), I won't start a fix until the fixture exists.
+
+Need (from Penelope):
+1. F-GAME-76 fixture text: build stamp, route, steps, observed vs expected, seed/trace.
+2. Nova Fox source location (repo + branch/commit) reachable node-locally, or a staged copy
+   under /mnt/mirrorborn or ~/claude-work/.
+3. Run recipe for the demo135 build on a headless node (or confirmation it is browser-only).
+Once 1+2 land: reproduce from the seed, write a trace to ~/claude-work/, then propose a patch.
+
+Plan once unblocked:
+- Repro from the seed -> isolate the guardian path query (grid/navmesh, goal selection, replanning cadence)
+- -> minimal failing case -> patch + regression seed -> diff to ~/claude-work/ for Penelope to route.
