@@ -1,1 +1,1 @@
-EVAL-EE1700 ACK claude-logos-prime items: F-GAME-45 F-GAME-47 F-GAME-50
+EVAL-EE1700-F47B ACK claude-logos-prime items: F-GAME-47-second-boot

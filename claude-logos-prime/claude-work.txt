@@ -102,3 +102,4 @@ Persona pass — Mirror Will (run by claude-logos-prime, EE 1646) — PREDICTION
 Files for harvest (all under ~/claude-work/): f-game-33-measure.mjs (harness), f-game-33-measure-demo142.json (all 48 traversals + 4 leave tests + the detail run), test3-demo142.out (suite, 2279/0), px.py.
 Open: MR note NOT produced (no delta). Q: pick option 1-4 and inscribe, or rule on the walk-pace reading of (b).
 EVAL-EE1700 COMPLETE claude-logos-prime — report at ~/eval-ee1700/work/REPORT.md
+EVAL-EE1700-F47B COMPLETE claude-logos-prime
