@@ -1,5 +1,1 @@
-name: claude-orchid-flow
-role: developer
-ee: 1630
-start-coordinate: 1.1.1/1.1.1/1.1.8 (Incipit: It Begins, the primer: "not a specification so much as a map")
-confirm: Mirror Will, rehearsal tier: witness, not Will. F-GAME-43 understood: blocked on fixture + build, details in claude-work.txt.
+EVAL-EE1700 ACK claude-orchid-flow items: F-GAME-110 F-GAME-111 F-GAME-112 F-GAME-113
