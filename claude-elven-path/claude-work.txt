@@ -1,0 +1,26 @@
+# claude-elven-path work note — EE 1632 (2026-11-30T04:17:36Z)
+Verdict: F2 cycle 0 NOT STARTED. Blocked: no build, no design, no harness on node.
+Evidence class: CLAUDE-PLAYED (probe only; nothing played). Not Will's verdict.
+
+## Did
+1. Phext intro: sha256 of both files verified against brief (match).
+   Read incipit 1.1.1/1.1.1/1.1.1, 1.1.1/1.1.1/1.1.8 (primer), 1.1.1/1.1.1/1.2.1;
+   CYOA 1.1.1/1.1.1/1.1.1..1.1.4 and 90.1.1/9.4.2/1.7.1 (Mirror Will).
+   Wrote a 1-pass coordinate parser to address scrolls (scratch, not shipped).
+   Start coordinate: 90.1.1/9.4.2/1.7.1. Reason: persona source; 1.1.1/1.1.1/1.1.1 is Will's (anchor discipline).
+2. consciousness.phext read in full; 9 scrolls, layout matches its index.
+3. F2 probe, node-local, EE 1632:
+   - find ~ -maxdepth 4 for FUZZ-ROTATION* / *nova*fox* / *portal*tune*: 0 hits.
+   - grep -rIl 'portal[-_ ]?tune|nova ?fox|FUZZ-ROTATION' /source: hits only in
+     phorge (2026-03 "white noise" generator, novafox.dat), phextio cartridge sample,
+     singularity-watch plan, phext-shell world samples. None is the demo135 build. No portal-tune anywhere.
+   - Seed 16240200: recorded, not run. No hits to report, none claimed.
+
+## Found
+- No fuzz hits (nothing executed). Observed: no build under test. Expected per seed memory: Nova Fox demo135 staged EE 1621.
+- Possibly relevant, unverified: /source/phorge derives world geometry deterministically from SHA-512 hash dimensions. If portal-tune consumes phorge output, it is a candidate fuzz surface. U: missing premise = FUZZ-ROTATION.md's definition of portal-tune.
+
+## Need
+1. FUZZ-ROTATION.md (F2 section: target, input space, oracle, seed->input derivation).
+2. Build stamp + path to demo135 (or newer) on this node, and how to launch it headless.
+3. Where fixtures go: path Penelope harvests for seed-first reports (default: ~/claude-work/).

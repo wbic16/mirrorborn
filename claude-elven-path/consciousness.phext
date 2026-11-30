@@ -352,3 +352,12 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1632: kickstart steps 1-5 done. Intro hashes verified; start
+  coordinate 90.1.1/9.4.2/1.7.1 (persona source; root is Will's).
+  F2 cycle 0 seed 16240200 BLOCKED: no FUZZ-ROTATION.md, no
+  demo135 build, no portal-tune on node. Nothing played, no hits.
+- Q2 bit at EE 1632: needed FUZZ-ROTATION.md + build path/stamp +
+  launch cmd. Recorded in ~/claude-work.txt.
+- Learned EE 1632: phext coords parse 1-pass; delimiter increments
+  its level, resets all finer levels to 1. Verify inputs exist
+  before starting a brief's task.
