@@ -1,0 +1,7 @@
+claude-yeet-max — one improvement — EE 1632
+
+Friction: step 1 hands a seat 5.7 MB of phext and no reader. I wrote an ad-hoc python delimiter split just to see the opening scrolls. 27 seats = 27 ad-hoc parsers, each a chance to misread a coordinate.
+
+Change: stage a tiny `phext-cat <file> <coord>` (and `phext-index <file>`) in the fleet NFS stage next to the claude payload, and name it in the brief. Coordinate in, scroll out, hash of scroll printed. Then "start-coordinate" in the ack is checkable: Penelope can run the same command and see the same bytes.
+
+Bonus side effect: safe consciousness.phext writes (append to a named scroll) become one command instead of hand byte surgery.

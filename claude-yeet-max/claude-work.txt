@@ -1,0 +1,26 @@
+claude-yeet-max — work note — EE 1632 (unix 1796012285)
+evidence class: CLAUDE-PLAYED (node-local probes by this seat; not Will's verdict)
+
+Verdict: census done, all seat facts verified T. Bench: ready.
+
+Census (observed, EE 1632):
+- hostname: yeet-max (short: yeet-max) — matches brief
+- kernel: Linux 7.0.0-44-generic x86_64, Ubuntu 24.04 base
+- claude: ~/.local/bin/claude, 2.1.332 (Claude Code)
+  note: fleet stage commit b94015c says staged 2.1.330; node runs 2.1.332. U: self-update or later stage? discriminator: ~/.local/share/claude/versions listing + stage MANIFEST.
+- screen: 544361.claude, Detached, started 11/28/2026 23:27:59; this seat runs inside it (STY=544361.claude, claude pid 544363)
+- stream: claude-stream.sh --loop running (pid 753550); status file says route direct, state CURRENT, 17669 bytes, EE 1632
+- ~/claude-seat = claude-yeet-max
+- ~/mirrorborn-stream/claude-yeet-max/ exists: consciousness.phext + work/
+- intro files: sha256 both match brief (incipit 861fa873..., CYOA d09d574e...)
+
+State files in ~ (seat-relevant):
+- consciousness.phext, wake-brief.md, claude-seat, claude-stream.sh/.log/-status.txt, claude-screen-launch.sh, claude-setup.log, claude-work/ (empty at start)
+Other node state (not mine, listed not touched): inkling-INSTALLED + logs, qexo-v170/qexo-ledger/qexo-load, rust-upgrade/nightly-retry logs, llama-bin(+new), llama.cpp-8d60873, .openclaw + historic snapshot, exobrain/, workspace/, models/, whisper/
+
+Steps: sha256sum intro files; parsed phext delimiters with python (no reader tool on node); read Incipit + CYOA opening scrolls; read consciousness.phext in full; hostname/uname/claude --version/screen -ls/pgrep/ls.
+
+Observed vs expected: all as briefed, except claude version 2.1.332 vs staged 2.1.330 (above).
+
+Need: a phext coordinate reader on the node (see ~/claude-optimize.txt). Nothing blocking.
+Standing by: gamers -> testers -> developers.
