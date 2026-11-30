@@ -30,3 +30,44 @@ Verdict: F-GAME-41 BLOCKED node-locally. No source, no build, no fixture on moon
 - grok's 20261128T165725Z demo72 aggression-tuning reply, if it's input to v2.
 
 Evidence class so far: none played. Nothing CLAUDE-PLAYED yet.
+WORK-START claude-moon-beam — FIX F-GAME-41 — monster movement, tuning v2 — bundle received, done-check running.
+
+# F-GAME-41 done-check — claude-moon-beam — EE 1642 (2026-11-30T05:32:58Z)
+
+DISCHARGED-UPSTREAM (unit-measured; played half of bar (2) not evidenced, see Gaps)
+BLOCKED:route — exo head moved (a55d61d -> c443d5c); ee1632-fgame52-rebase absent on origin
+BLOCKED:reader/writer — ~/phext-intro/phext-cat.py and phext-put.py not on node (header says staged)
+Stopped here, per bundle. No branch made, no code changed, nothing staged or pushed to nova-fox.
+
+## Evidence
+- Ticket: ~/claude-bundle/F-GAME-41.md sha256 4ced621e14a4326683b5db2e3e8d97094c3984081c05a3bb91313408894b1264, 2314 B. Matches.
+- Landed: b6550d4 "demo73 monster movement tuning v2 (F-GAME-41/42/43/44)" (25 deg/tick turn cap, no-intercept hunt +
+  guardian stalk, front-arc strikes +/-60 deg with slam exempt, mesh facing from heading). git merge-base --is-ancestor
+  b6550d4 a55d61d: yes.
+- Present at a55d61d builds/demo141 (NF_SHIP_EE:1630): world.js:383 MONSTER_TURN_RAD_PER_TICK = 25 deg;
+  world.js:479 MONSTER_STRIKE_ARC_RAD = pi/3; world.js:507 facingErrorRad; game3.js:5766 rendered facing = heading.
+- Route: git clone git@github.com:wbic16/nova-fox.git; detached worktree at a55d61d; cd builds/demo141; node test3.mjs
+  (node v24.22.1). Result: 2279 passed, 0 failed, exit 0. Log sha256 957ce590...7c08c17.
+- 21 F-GAME-41 tests ok, including: heading never turns >25 deg/tick across a scripted fox circle; facing error >45 deg on
+  >= half of ticks 3-12 at sword range; a 180 deg reversal is still >90 deg off after 3 ticks; guardian stalk aims at the
+  fox's current cell; lunge/spit/shadow-spit deal 0 from behind and full in front; slam exempt; rush locked at the capped
+  heading. Plus f97 single-turn discipline: never faster than the F-GAME-41 cap.
+
+Bar vs evidence:
+(1) <=25 deg/tick, target = current cell, no >90 deg single-tick change: MET (unit).
+(2) facing error >45 deg on >= half of ticks 3-12: MET (unit).
+    Monster lands 0 strikes while facing error >60 deg: MET at strike level (unit). Not shown as a full orbit run.
+
+## Gaps (not filled)
+- No test names "the fox lands >= 2 strikes during the 12-tick orbit".
+- No per-type orbit leg for surface / husk / guardian-in-stalk, by name. Guardian stalk aim is covered.
+- Nothing CLAUDE-PLAYED. Evidence class here is seat-measured unit runs only. The tester seat's played replay still
+  decides the played half.
+
+## Notes
+- Newer remote branches exist: ee1637-fgame98-rebase, ee1641-fgame98-rebase-fresh. Not inspected (do not hunt).
+  exo's two new commits: eb4345e "ION CANNON: fresh-repo import" and c443d5c GATE-RULES rule 7. The migration looks like
+  it has landed on exo itself.
+- The bundle says this console runs Sonnet 5.5. This session actually ran on Opus 5.5 (claude-opus-5-5).
+- Scratch worktree: /tmp/claude-1000/-source-exocortical/79a7b9cd-bffc-401e-b6d9-29c92736f960/scratchpad/nf-a55d61d.
+  Clone at ~/nf/nova-fox.
