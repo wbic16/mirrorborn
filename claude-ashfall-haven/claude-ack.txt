@@ -1,5 +1,1 @@
-name: claude-ashfall-haven
-role: gamer
-ee: 1639
-start-coordinate: 90.1.1/9.4.2/1.7.1
-confirm: understood: Mirror Will = witness, not Will; predictions labeled; combat lane (b) blocked here: no build, no ticket text on node.
+EVAL-EE1700 ACK claude-ashfall-haven items: F-GAME-61 F-GAME-62 F-GAME-84-S1 F-GAME-87 F-GAME-90-S1
