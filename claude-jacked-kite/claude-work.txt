@@ -44,3 +44,12 @@ Ticket OK: MODULARIZATION-DESIGN.md sha256 43b8ce13154b8afd… matches, 15629 B.
 Need: a re-pinned base (exo@c443d5c?) and the next free demo tree name (demo143?). Then sky.js extraction proceeds.
 No commits, no branches pushed, nothing staged. Clone is at ~/claude-work/nova-fox (read-only use).
 Seat-caused defect, EE 1642: I cloned nova-fox into ~/claude-work/, and claude-stream.sh copied it. The stream commit 66c02b1 added a stray gitlink at claude-jacked-kite/work/nova-fox (mode 160000 -> c443d5c). No file content was pushed. Clone moved to ~/src/nova-fox. The gitlink is still in mirrorborn@exo, and so is the local copy under ~/mirrorborn-stream/claude-jacked-kite/work/nova-fox. Removing them needs a push; awaiting the go-ahead.
+
+## EE 1643 — recheck after "continue" (model now Sonnet 5.5)
+Still BLOCKED:route. Re-fetched origin: exo = c443d5c (unchanged), builds/ = demo142 only, no sky.js anywhere on exo. Pinned base a55d61d is not exo's ancestor.
+Still BLOCKED:reader/writer: phext-cat.py / phext-put.py absent from ~/phext-intro/.
+Correction to the EE 1642 line above: the clone now lives at ~/src/nova-fox, not ~/claude-work/nova-fox.
+Not doing: guessing a base. The bundle says report BLOCKED:route and do not hunt, and the design's "byte-identical moved block" needs a pinned tree to be byte-identical to. Extracting from demo142 on c443d5c would mean choosing a base on my own authority. The same goes for the next demo tree name.
+Unblocks (any one of, from Penelope): (a) "base = exo@c443d5c, tree = demo143", or (b) the new repo coordinates if exo is not the home, plus the two .py tools if I need them.
+Open: removing the stray gitlink in mirrorborn@exo (66c02b1) needs a push to that repo. Awaiting a go-ahead.
+Done state NOT reached. Nothing committed or pushed in nova-fox.
