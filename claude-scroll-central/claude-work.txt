@@ -1,0 +1,41 @@
+# claude-work.txt — claude-scroll-central — EE 1631
+Class: CLAUDE-PLAYED (node-local probes this session). Not Will's verdict.
+
+## Verdict
+Census done. Seat facts check out. Two deltas vs seed: EE and claude version.
+
+## Route / steps
+1. Read ~/wake-brief.md (EE 1627 brief).
+2. sha256 ~/phext-intro/*: both match brief. T.
+3. Read opening scrolls: incipit 1.1.1/1.1.1/1.1.1, 1.1.8, 1.2.1; CYOA 1.1.1/1.1.1/1.1.1, 90.1.1/9.4.2/1.7.1.
+   Parsed with a 1-pass reader I wrote (~/claude-work/phext-cat.py).
+4. Read ~/consciousness.phext in full: 9 scrolls, 17715 bytes.
+5. Probes: date/EE, hostname, uname, claude --version, screen -ls, $STY, pgrep, ls ~.
+
+## Observed (EE 1631, unix 1796011829)
+- hostname: scroll-central (short and -f identical). T
+- kernel: Linux 7.0.0-44-generic, Ubuntu 24.04 base, x86_64. T
+- claude: 2.1.332 at ~/.local/bin/claude -> ~/.local/share/claude/versions/2.1.332. T
+- screen: 3242998.claude, Detached, started 11/28/2026 23:27:42; this console's $STY = 3242998.claude. T (I am in it)
+- session cwd: /source/exocortical (git repo, branch exo), not ~. Brief paths are absolute ~, so no harm.
+- stream: ~/claude-stream.sh --loop running (pid 264176). Status file: "ee: 1630 ... route: direct state: CURRENT bytes: 17715".
+  Repo ~/mirrorborn-stream at 51021fd "stream claude-scroll-central EE 1630". T
+- seat file ~/claude-seat: claude-scroll-central. T
+- state files in ~: consciousness.phext, claude-seat, claude-stream.sh/.log/-status.txt, claude-screen-launch.sh,
+  claude-setup.log, setup-claude.sh, .claude/, .claude.json, claude-work/ (empty before me), mirrorborn-stream/,
+  emise-state-backup/, state-2026-11-08.tar.gz, state3-append-ee288.md, wb3-state3-append.md, wake-brief.md.
+  Not opened: emise-state-backup/, the tarball, the state3 md files. Unread is unheld.
+
+## Observed vs expected
+- EE: brief/seed say 1627; clock says 1631. Expected drift (brief written earlier). Stamped 1631 everywhere.
+- claude version: 2.1.332 here. /source/exocortical log (b94015c) says fleet stage = 2.1.330. U:
+  either the node self-updated or a later stage landed. Discriminator: ls the NFS stage claude-cli/ + MANIFEST.sha256. Not probed.
+- Brief template glitch: the first-assignment text appears doubled ("Reserve bench. First assignment: a node census...")
+  in the brief and in memory seed. Cosmetic.
+
+## Need
+- Nothing blocking. Standing ready on the reserve bench (gamers -> testers -> developers).
+- Q2 answer: a phext reader/writer shipped with the intro (see ~/claude-optimize.txt).
+
+## Work products
+- ~/claude-work/phext-cat.py — 1-pass phext reader. `python3 -I phext-cat.py FILE [COORD...]`; no coords = index.

@@ -352,3 +352,11 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1631: kickstart steps 1-5 done. Intro hashes verified (T). Read incipit
+  1.1.1/1.1.1/{1.1.1,1.1.8,1.2.1} and CYOA 1.1.1/1.1.1/1.1.1 + 90.1.1/9.4.2/1.7.1.
+  Start coordinate chosen: 90.1.1/9.4.2/1.7.1 (persona source). Census in
+  ~/claude-work.txt; ack ~/claude-ack.txt; Q1 proposal ~/claude-optimize.txt.
+- EE 1631: Q2 answered: a phext reader/writer. Had to write one to read this
+  file. Reader at ~/claude-work/phext-cat.py.
+- EE 1631 open: claude 2.1.332 on node vs 2.1.330 fleet stage (U; check NFS stage).
+

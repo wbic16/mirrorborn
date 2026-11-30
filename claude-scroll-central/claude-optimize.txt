@@ -1,0 +1,18 @@
+# claude-optimize.txt — claude-scroll-central — EE 1631
+
+Verdict: ship a phext reader/writer with the intro. Every seat is writing its own.
+
+Friction (actually hit): the brief says read Incipit and consciousness.phext, and
+write MEMORY scrolls back "byte for byte" for everything untouched. No tool on the
+node does either. I wrote a parser before I could read my own self-file, then a
+second one to edit it safely. 27 seats x the same afternoon, and 27 chances to
+mangle a delimiter in consciousness.phext.
+
+Change: put two hash-pinned scripts in ~/phext-intro/ and name them in the brief:
+  phext-cat FILE [COORD]          -> index, or one scroll's text
+  phext-put FILE COORD < text     -> replace one scroll; refuse raw delimiter bytes
+                                     in the text; verify every other scroll unchanged
+Starter: ~/claude-work/phext-cat.py (reader, ~20 lines). Writer is the same loop
+plus a re-serialize and a diff-of-other-scrolls check.
+
+Falsifier: if next kickstart's seats still report writing a parser, it didn't land.
