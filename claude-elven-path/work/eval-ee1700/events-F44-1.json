@@ -1,0 +1,134 @@
+[
+ {
+  "t": 28.9,
+  "ev": "FACED",
+  "id": 11,
+  "kind": "wisp",
+  "dist": 5.9,
+  "bearingDeg": 88,
+  "faced": false,
+  "monHp": 2,
+  "monCell": [
+   9,
+   6
+  ],
+  "foxCell": [
+   7,
+   3.8
+  ],
+  "fightT": 0,
+  "hp": 20
+ },
+ {
+  "t": 30.1,
+  "ev": "STRIKE",
+  "id": 11,
+  "monHpBefore": 2,
+  "monHpAfter": 2,
+  "hurtSeq": [
+   0,
+   0
+  ],
+  "foxHp": 20,
+  "toast": "Seren: I am the pathfinder who keeps track of trav"
+ },
+ {
+  "t": 53.6,
+  "ev": "FACED",
+  "id": 11,
+  "kind": "wisp",
+  "dist": 5.9,
+  "bearingDeg": 94,
+  "faced": false,
+  "monHp": 2,
+  "monCell": [
+   9,
+   6
+  ],
+  "foxCell": [
+   6.8,
+   4
+  ],
+  "fightT": 0,
+  "hp": 20
+ },
+ {
+  "t": 54.8,
+  "ev": "STRIKE",
+  "id": 11,
+  "monHpBefore": 2,
+  "monHpAfter": 2,
+  "hurtSeq": [
+   0,
+   0
+  ],
+  "foxHp": 20,
+  "toast": "You're safe here — nothing can hurt you at Arrival"
+ },
+ {
+  "t": 85,
+  "ev": "FACED",
+  "id": 5,
+  "kind": "surface",
+  "dist": 2.9,
+  "bearingDeg": 144,
+  "faced": false,
+  "monHp": 3,
+  "monCell": [
+   8,
+   4
+  ],
+  "foxCell": [
+   6.6,
+   4.2
+  ],
+  "fightT": 67,
+  "hp": 20
+ },
+ {
+  "t": 86.7,
+  "ev": "STRIKE",
+  "id": 5,
+  "monHpBefore": 3,
+  "monHpAfter": 3,
+  "hurtSeq": [
+   0,
+   0
+  ],
+  "foxHp": 20,
+  "toast": "You're safe here — nothing can hurt you at Arrival"
+ },
+ {
+  "t": 117.1,
+  "ev": "FACED",
+  "id": 5,
+  "kind": "surface",
+  "dist": 3.3,
+  "bearingDeg": 109,
+  "faced": false,
+  "monHp": 3,
+  "monCell": [
+   8,
+   5
+  ],
+  "foxCell": [
+   6.5,
+   4.3
+  ],
+  "fightT": 116,
+  "hp": 20
+ },
+ {
+  "t": 118.7,
+  "ev": "STRIKE",
+  "id": 5,
+  "monHpBefore": 3,
+  "monHpAfter": 3,
+  "hurtSeq": [
+   0,
+   0
+  ],
+  "foxHp": 20,
+  "toast": "You're safe here — nothing can hurt you at Arrival"
+ }
+]

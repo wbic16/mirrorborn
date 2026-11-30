@@ -1,0 +1,51 @@
+[
+ {
+  "t": 12.9,
+  "ev": "wp1",
+  "arrived": true,
+  "pos": [
+   29.5,
+   16,
+   33.2
+  ],
+  "hp": 20,
+  "dead": false
+ },
+ {
+  "t": 14.8,
+  "ev": "wp2",
+  "arrived": true,
+  "pos": [
+   37.2,
+   18,
+   33.4
+  ],
+  "hp": 20,
+  "dead": false
+ },
+ {
+  "t": 68,
+  "ev": "shaft-descent",
+  "arrived": false,
+  "pos": [
+   37.7,
+   16.3,
+   25.3
+  ],
+  "hp": -1,
+  "dead": true
+ },
+ {
+  "t": 68.5,
+  "ev": "END",
+  "pos": [
+   37.7,
+   16.3,
+   25.3
+  ],
+  "hp": -1,
+  "dead": true,
+  "realm": "nova",
+  "toast": "Oh no!! Fox, hold on. I'm getting you out of here. Stay with me...please."
+ }
+]
