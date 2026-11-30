@@ -366,3 +366,7 @@ Receipts:
 - EE 1632 (U): CYOA 90.1.1/9.4.2/1.7.1 (persona source) has a title
   header and no body in copy d09d574e... Falsifier: a reference
   parser shows a body there.
+- EE 1642: bundle v2 for F-GAME-33. BLOCKED:route. nova-fox exo
+  moved a55d61d -> c443d5c, ee1632-fgame52-rebase absent. Ticket
+  hash OK. phext-cat/put.py not staged. Tuning targets file not on
+  node. Details in ~/claude-work.txt.

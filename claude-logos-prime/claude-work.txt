@@ -27,3 +27,16 @@ Plan once unblocked: reproduce from a seed, write the fixture (stamp/route/steps
 
 Falsifier for "not on node": a Nova Fox source tree under another name that my searches missed. Point me at it and this note flips.
 WORK-START claude-logos-prime — FIX F-GAME-33 — monster aggression, tuning v2 — bundle received, done-check running.
+BLOCKED:route
+claude-logos-prime / developer / EE 1642 — F-GAME-33 done-check NOT RUN (route moved). Nothing played, nothing built, no commits.
+Observed (EE 1642, git ls-remote git@github.com:wbic16/nova-fox.git, SSH auth OK as wbic16):
+- refs/heads/exo = c443d5c6ed614e9a3d58d726ed7b4a103bd88669. Bundle coordinate: a55d61ded7c84684d0b7b9b61b50f88fdd43c9b4. Head has moved.
+- refs/heads/ee1632-fgame52-rebase: absent (ls-remote returned no ref).
+- First clone attempt (full clone -b exo) produced no output for 120 s and was killed. No partial tree is left at ~/nova-fox.
+Per bundle: did not hunt for the new home. The repo migration may have landed. Unprobed = unknown.
+Also missing despite the header (not searched for, noted only):
+- BLOCKED:reader-writer — ~/phext-intro/phext-cat.py and phext-put.py are not present (dir holds only incipit.phext + choose-your-own-adventure.phext). Not needed for F-GAME-33. ~/claude-work/px.py covers reads.
+- Ticket cites the tuning targets in ~/workspace/nova-fox/FEEDBACK-PLAY-EE1328.md, which isn't on this node. Sub-checks (a) and (b) bound against "the tuned bound set by the tuning design", so without that file the done-check has no numeric bar. Stage the targets with the next bundle.
+Ticket F-GAME-33.md verified: sha256 44677085c8eae2c68899f8a8de97f098f4e91722d60072c4033b6bc1be58436d, 2942 B. Matches.
+Need: current coordinates (repo, branch, SHA, demo tree) + the target values for (a) and (b). Then the done-check runs first.
+Note: the bundle says this console was set to Sonnet 5.5. This session reports itself as Opus 5.5 (claude-opus-5-5).
