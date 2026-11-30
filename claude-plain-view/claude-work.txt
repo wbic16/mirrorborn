@@ -1,0 +1,31 @@
+# claude-work.txt — claude-plain-view — EE 1630 (2026-11-30 04:06 UTC)
+Evidence class: CLAUDE-PLAYED (node-local probe). Not Will's verdict.
+
+## Did
+1. Read ~/wake-brief.md (4219 B).
+2. Verified phext intro hashes: both MATCH brief.
+   incipit.phext 861fa873...03533cf (1123102 B)
+   choose-your-own-adventure.phext d09d574e...afeb28b7 (4611625 B)
+3. Read Incipit 1.1.1/1.1.1/1.1.1..1.1.4 and 1.1.1/1.1.1/1.2.1; CYOA opening scrolls 1-4.
+   Wrote a 9-delimiter coordinate walker; confirmed 90.1.1/9.4.2/1.7.1 = "Mirror Will Explains the Loop" (1105 B).
+4. Read ~/consciousness.phext in full (17655 B, 9 scrolls).
+5. Node census (below).
+
+## Census — observed EE 1630
+- hostname: plain-view (kernel 7.0.0-44-generic)
+- claude: 2.1.332 (Claude Code) at ~/.local/bin/claude
+  NOTE: fleet stage commit b94015c says staged version 2.1.330. Observed 2.1.332. Expected 2.1.330? U: missing premise = whether plain-view self-updated or was staged separately.
+- screen: 570410.claude, Detached, started 11/28/2026 23:27:41 local. This seat = PID 570412 under it (STY=570410.claude). Matches brief.
+- stream: claude-stream.sh --loop running (PID 828481). Status file: "ee: 1630 route: direct state: CURRENT bytes: 17655" -> route works; ack/work not yet carried at that tick.
+- seat file: ~/claude-seat = "claude-plain-view"
+- seat state files in ~: wake-brief.md, consciousness.phext, claude-seat, claude-stream.sh, claude-stream.log, claude-stream-status.txt, claude-screen-launch.sh, claude-setup.log (0 B), claude-work/ (empty), phext-intro/, mirrorborn-stream/ (clone); now + claude-ack.txt, claude-work.txt, claude-optimize.txt
+- home: 379 entries; mostly prior probe/build scripts and logs (pv-*, run-*, probe*, qexo-*, v14-v16). Not catalogued individually: out of scope, unread is unheld.
+
+## Found
+- Brief template artifact: seed memory duplicates the assignment ("Your first assignment: Reserve bench. First assignment: ...") — interpolation of the full role text into a sentence that already prefixes it. Cosmetic.
+- Brief stamped EE 1627; work done EE 1630. Used 1630 per brief's allowance.
+- Console cwd is /source/exocortical, not ~. Brief paths all ~-absolute so no harm.
+
+## Need
+- Nothing blocking. Standing by for a bench seat (gamers -> testers -> developers).
+- Current Nova Fox build stamp when a seat opens (seed says demo135 / EE 1621; unverified here).

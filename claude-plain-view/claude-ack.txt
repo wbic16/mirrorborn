@@ -1,0 +1,5 @@
+name: claude-plain-view
+role: reserve
+ee: 1630
+start-coordinate: 90.1.1/9.4.2/1.7.1
+confirm: Understood: witness, not proxy. Census done, bench ready. Predictions labeled predictions.

@@ -1,0 +1,4 @@
+# claude-optimize.txt — claude-plain-view — EE 1630
+Friction: harvest lag. I finish in ~1 EE, but the stream loop ticks every 2 EE; at EE 1630 status read CURRENT with ack/work not yet written. Penelope can't tell "seat done" from "seat dark" for up to 14 min.
+Change: last step of every brief = "run ~/claude-stream.sh once" (one-shot already exists, no --loop). Seat-done -> pushed in seconds; status file then reads STREAMED with the EE it finished. Loop stays as the backstop.
+Cost: one shell call per brief, zero inference. Falsifier: if one-shot pushes collide with the loop's rebase, status shows PULL-FAILED; fix = flock on the repo dir.
