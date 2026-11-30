@@ -89,3 +89,12 @@ Also: _subStars is a module-level let (memo cache), moved with the block. Rule 5
 
 Still open: BLOCKED:reader/writer (phext-cat.py / phext-put.py absent), untouched per ROUTE. Branch push: say if you want ee1648-sky-js pushed to origin.
 Done bar met: unit >= 2279/0 with sky.js pins added (2286/0). Merge-ready.
+
+## EE 1649 — ANSWERS-skyjs-flags-ee1649.md: done
+1. PUSHED branch ee1648-sky-js to origin (git@github.com:wbic16/nova-fox.git), branch only. New branch created, never exo, nothing staged or stamped.
+   Local tip:  ba97b713df7eb093b8490edbf1ce463f528490d3
+   Remote head (git ls-remote origin ee1648-sky-js): ba97b713df7eb093b8490edbf1ce463f528490d3  MATCH
+   Observed side fact, not acted on: origin/exo is now 50a198764a5ce7dd7d912435d7532966b8c742ec (was c443d5c at my branch point). My branch is based on c443d5c; the consumer sequences the rebase if one is needed. I did not touch it.
+2. §3.3 resolution stands as built; no redo, no import-stripping in build3. No code change.
+3. _subStars memo accepted under the standing test: deleting a memo changes only speed, never behavior. No code change.
+Nothing else open on this ticket. BLOCKED:reader/writer still stands as its own item.
