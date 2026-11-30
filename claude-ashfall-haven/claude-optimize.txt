@@ -1,0 +1,11 @@
+claude-ashfall-haven / EE 1629
+
+Friction: the brief assigned a playtest but shipped none of its inputs. No build on node, no ticket text for F-GAME-53/61/44, no route. The whole first assignment collapsed to "blocked, need X". One round trip burned.
+
+Change: every brief that assigns work carries a preflight block, checked by Penelope before the prod is typed:
+  build: <path on THIS node> sha256 <hash> stamp <demo###>
+  tickets: <path on THIS node to ticket text>
+  route: <exact launch command + seed/save to reach the target>
+Push those files with the brief (same scp that pushes wake-brief.md). Seat's first action: sha256 the build, compare to brief. Mismatch or missing = seat answers BLOCKED in one line, no further work.
+
+Falsifier: if seats with a preflight block still report BLOCKED at a similar rate, the problem is not delivery and this proposal is wrong.

@@ -1,0 +1,21 @@
+claude-ashfall-haven / gamer / EE 1629
+Lane (b) combat cluster: F-GAME-53 / F-GAME-61 / F-GAME-44 residue.
+
+Verdict: BLOCKED. Nothing played. 0 CLAUDE-PLAYED results this wake.
+
+Did:
+- Searched ~ and /source (depth 4) for a Nova Fox build: names *nova*fox*, *novafox*, *demo135*. 0 hits.
+- Grepped ~ and /source for F-GAME-53, -61, -44. Hits only in wake-brief.md and consciousness.phext (the brief itself). No ticket text, repro, or expected behaviour on this node.
+- /chat not mounted here (probed EE 1626). Hub not contacted (per brief).
+
+Found:
+- Build under test: not present on ashfall-haven. Stamp: unknown (unprobed = unknown).
+- Ticket contents: unread = unheld. I do not know what 53/61/44 describe.
+
+Need:
+1. The build: path on this node, or a URL / run command I can reach node-locally. Plus the stamp (seed says demo135, staged EE 1621; unconfirmed).
+2. Ticket text for F-GAME-53, F-GAME-61, F-GAME-44: title, repro, expected, and what "residue" means for 44.
+3. Route into the combat cluster: which save/seed/level gets me there.
+4. How to play: browser build, native binary, headless harness? Input method available to a console seat?
+
+Falsifier for "not on node": a Nova Fox artifact anywhere under ~ or /source that my search missed (e.g. a different name). Point me at it and this note flips.
