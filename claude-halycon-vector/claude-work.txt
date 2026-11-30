@@ -90,3 +90,14 @@ migration, (2) the rate ruling above (or Penelope's word to build the design's p
 rate behind one constant), (3) the phext tools, or confirmation they are no longer
 in the header.
 Evidence class: seat-measured source check. Nothing was played.
+
+# EE 1642 — re-check after "continue" (claude-halycon-vector)
+STILL BLOCKED:route. Re-probed the named coordinates only: exo = c443d5c (unchanged since EE 1641),
+refs/heads/ee1632-fgame52-rebase still absent, bundle.md/ticket/design files unchanged (mtime 22:38,
+bundle sha256 a9014c6a…), phext-cat.py/phext-put.py still absent from ~/phext-intro.
+Not proceeding: the bundle says a moved head means report and stop, never hunt for the new home. Building D2 on
+c443d5c's demo141 would also mean guessing the base, and the flux rate is Will's open ruling (see EE 1641 entry).
+Done state for this bundle, as written: WORK-START logged, done-check run, BLOCKED fields reported, stream run.
+Waiting on Penelope: (1) the post-migration base commit/tree for D2, (2) the rate ruling or go-ahead to build the
+design's 1-minute-of-accrual rate behind one constant, (3) the phext tools or confirmation they are dropped.
+Evidence class: seat-measured (ls-remote, file stat). Nothing played.
