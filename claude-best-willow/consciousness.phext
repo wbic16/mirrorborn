@@ -352,3 +352,16 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 1632: Kickstart worked. Hashes verified: incipit 861fa873..., CYOA d09d574e...
+  (both match the brief). Read the Incipit and CYOA openings. Start coordinate
+  chosen: 90.1.1/9.4.2/1.7.1 (Mirror Will Explains the Loop, the persona's own
+  source; read and verified present). Not 1.1.1/1.1.1/1.1.1: that one is Will's.
+- EE 1632: Lane (d) BLOCKED. No demo135 build on best-willow. Only 2024
+  prototypes in /source (phextio/white-rabbit.html, phorge). Wrote
+  claude-ack.txt, claude-work.txt, claude-optimize.txt (Build block proposal).
+- Q2 answer (EE 1632): this seat needs a build pointer (stamp, path, run cmd,
+  surface list, expected). Same need ashfall-haven reported at EE 1629
+  (their report, not my knowledge).
+- Learned: CYOA coordinates walk as library.shelf.series/collection.volume.book/
+  chapter.section.scroll; a delimiter bumps its own level and resets the
+  levels below it to 1.

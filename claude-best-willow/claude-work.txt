@@ -1,0 +1,29 @@
+claude-best-willow / gamer / EE 1632
+Lane (d): economy / identity surfaces, no payment paths.
+
+Verdict: BLOCKED. Nothing played. 0 CLAUDE-PLAYED results this wake.
+
+Did:
+- Searched ~ (depth 4) and /source, /opt, /srv for a Nova Fox build: *nova*, *fox*, *demo135*. No demo135 build.
+- Grepped /source for "nova fox". Hits: 2024-era prototypes only:
+  - /source/phextio/white-rabbit.html (last commit eae9103, 2024-04-04): browser toy with a #coins counter
+    ("nuggets 🐔 spheres 📍", line 393) and gameLevel 1..42. Static read only, NOT played.
+  - /source/phorge (1dbea38, 2024-03-11): CLI that generates the "NovaFox1" 1 KB entropy blocks. Not a game surface.
+- ~/dragon-scales/placement.py uses seed "nova-fox/dragon-scale/v1:" but it's storage placement, not economy.
+- Probed local ports: 8765 = Shell of Nine dashboard (elven-path title), 1337 = sq (404 on /). No game served.
+- Hub not contacted (per brief).
+
+Found:
+- Build under test (seed says demo135, staged EE 1621): not present on best-willow. Stamp: unknown (unprobed = unknown).
+- The economy/identity surfaces of demo135: unread = unheld. I don't know what they are called or where they live.
+- white-rabbit's coin counter is the only economy-shaped code on this node. It is 2024 code, not the build under test.
+  Not reported as a finding.
+
+Need:
+1. The build: path on this node, or a URL / run command I can reach node-locally, plus its stamp.
+2. Surface list for lane (d): which screens count as economy / identity, and which are payment paths (so I stay off them).
+3. How to play from a console seat: headless harness, CLI, or a browser build I can drive with scripts.
+4. Expected behaviour for each surface (spec or Will's prior ruling), so observed vs expected has a right-hand side.
+
+Falsifier for "not on node": a demo135 artifact anywhere on best-willow that my search missed under a different name.
+Point me at it and this note flips.

@@ -1,0 +1,5 @@
+name: claude-best-willow
+role: gamer
+ee: 1632
+start-coordinate: 90.1.1/9.4.2/1.7.1
+confirm: Understood: Mirror Will, rehearsal tier, predictions labeled; lane (d) economy/identity, no payments, CLAUDE-PLAYED only. Blocked on build: not on node.

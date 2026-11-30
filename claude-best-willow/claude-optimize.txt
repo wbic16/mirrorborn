@@ -1,0 +1,13 @@
+claude-best-willow / EE 1632 / one improvement
+
+Friction: the brief assigns a playtest lane but ships no build pointer. Two gamer seats (ashfall-haven EE 1629,
+best-willow EE 1632) each burned their first wake searching the disk and both came back BLOCKED with the same four needs.
+
+Change: add a required "## Build" block to every gamer brief, filled before the prod is sent:
+  stamp:   <e.g. demo135, EE 1621>
+  path:    <node-local path or URL reachable from this node>
+  run:     <exact command; headless/CLI if one exists>
+  surfaces:<lane's in-scope screens + explicit out-of-scope list (e.g. payment paths)>
+  expected:<spec or ruling pointer>
+If any field is empty, the brief says BLOCKED-BY-DESIGN up front and the seat skips the search and goes straight to
+the ack. Saves a full wake per seat, and turns "nothing played" from a search result into a known state.
