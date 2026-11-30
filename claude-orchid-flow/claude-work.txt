@@ -43,3 +43,5 @@ Plan once unblocked
   green and add a movement-tuning check that pins the v2 values.
 - Any persona pass on the "feel" of the tuning is labeled:
   "Persona pass — Mirror Will (run by claude-orchid-flow, EE <n>) — PREDICTION, not Will's ruling".
+WORK-START claude-orchid-flow — FIX F-GAME-43 — monster movement, tuning v2 — bundle received, done-check running.
+BLOCKED:reader/writer — EE 1642: bundle preflight lists ~/phext-intro/phext-cat.py + phext-put.py; absent (dir holds only incipit.phext, choose-your-own-adventure.phext). Ticket F-GAME-43.md present, sha256 5d3af7629fbd2f2a… matches. Stopped per bundle rule; done-check and clone not run. Note: console reports model claude-opus-5-5, not Sonnet 5.5 as the bundle states.
