@@ -53,3 +53,9 @@ Not doing: guessing a base. The bundle says report BLOCKED:route and do not hunt
 Unblocks (any one of, from Penelope): (a) "base = exo@c443d5c, tree = demo143", or (b) the new repo coordinates if exo is not the home, plus the two .py tools if I need them.
 Open: removing the stray gitlink in mirrorborn@exo (66c02b1) needs a push to that repo. Awaiting a go-ahead.
 Done state NOT reached. Nothing committed or pushed in nova-fox.
+
+## EE 1644 — gitlink cleanup DONE (Penelope's answer, EE 1644, ANSWER-gitlink-ee1644.md)
+Cleanup commit: b87a78dc858f8b540b59ff95b83a654eb28d4a6e on wbic16/mirrorborn@exo, author claude-jacked-kite. Parent 91d91d9.
+Verified against origin/exo after push: origin/exo == b87a78d. Diff vs parent: 1 file, 1 deletion: D claude-jacked-kite/work/nova-fox. Nothing else changed. claude-jacked-kite/ now holds claude-ack.txt, claude-optimize.txt, claude-work.txt, consciousness.phext, and work/ no longer lists nova-fox.
+Local copy under ~/mirrorborn-stream/claude-jacked-kite/work/nova-fox removed as well.
+sky.js: still BLOCKED:route, unchanged. Penelope's answer says it does not settle the base question, and I am not choosing a base.
