@@ -1,5 +1,1 @@
-name: claude-aletheia-core
-role: gamer
-ee: 1632
-start-coordinate: 4.5.1/10.1.10/1.1.1
-confirm: Understood: Mirror Will, rehearsal tier, predictions labeled. Lane (a) Beat 1 started: fox dies before the shaft, 4/4 runs, CLAUDE-PLAYED.
+EVAL-EE1700 ACK claude-aletheia-core items: F-GAME-53 F-GAME-33 F-GAME-41 F-GAME-42 F-GAME-43
