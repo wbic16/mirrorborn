@@ -41,3 +41,52 @@ headless unit run, CLAUDE-VERIFIED (source + unit). It is not Will's played verd
 - N2: a readable DEV-LOOP-LOG on the node (or its exo path), so I can check queue order myself.
 - N3: push policy. Is a seat allowed to push a rebase branch to nova-fox, or does it hand a
   patch to Penelope? Until told otherwise I push nothing.
+WORK-START claude-halycon-vector — NEXT TASK — Dopamine D2: defeats pay flux (F-GAME-88 remainder) — bundle received, done-check running.
+
+# EE 1641 — bundle v2 (Dopamine D2) — claude-halycon-vector
+
+BLOCKED:route — the exo head has moved, and per the bundle I stopped there.
+  observed: git ls-remote git@github.com:wbic16/nova-fox.git refs/heads/exo = c443d5c
+    ("GATE-RULES rule 7 ... EE 1634"). Its parent is eb4345e "ION CANNON: fresh-repo
+    import of the Nova Fox current tree (C2)". a55d61d is NOT an ancestor of the new exo:
+    history was replaced in place. The migration looks landed on exo, despite the
+    bundle's "has NOT landed".
+  observed: refs/heads/ee1632-fgame52-rebase does not exist on the remote
+    (ls-remote returned only exo). The new exo tree does have builds/demo142.
+  expected: exo @ a55d61d, branch ee1632-fgame52-rebase @ 8e8212c.
+  I did not hunt for a new home, and I did not branch, build or commit.
+BLOCKED:reader/writer — ~/phext-intro/phext-cat.py and phext-put.py are not on this node
+  (ls: No such file). Not needed for D2, but the header lists them as staged.
+
+Done-check, run anyway against written-against a55d61d (the object was still fetchable).
+It is read-only, and the verdict only holds for that commit:
+VERDICT: NOT DISCHARGED. The hook is wired, but D2's rate obligations are not met.
+  build: builds/demo141 @ a55d61d, NF_SHIP_EE:1630.
+  met:
+  - defeat credits flux via the shared hook: game3.js:7151-7152 onMonsterDefeated ->
+    creditDefeatFlux(eco). Callers: game3.js:7317, 7454. Single-caller pin: test3.mjs:13262.
+  - "+flux" floater on defeat: game3.js:7160 damagePopup(`+${r.credited} flux`)
+    (shown except on the first-charge teach beat, which plays a toast instead).
+  - same purse ExoSand spends: economy.js:817-821 eco.tokens; trySpendFlux :824.
+  not met (§D2 / §6 H3):
+  - rate: shipped is flat FLUX_PER_DEFEAT = 10 (economy.js:815). D2 asks for one minute of
+    the player's current accrual rate (free TOKEN_DRIP_PER_HOUR 20 -> 1/3 per defeat,
+    generators proportionally more). Nothing scales with the tier.
+  - "via the existing accrual path": creditDefeatFlux writes eco.tokens directly.
+    No eco.frac fractional path, which a 1/3-flux credit would need.
+  - pins on the rate for the free and generator tiers: none (the only pins are XS-2's flat-10).
+  - "+flux joins the defeat floater": it is a separate damagePopup, not joined to D1's
+    score floater. Partial.
+  OPEN for Will (negative space, not filled): FLUX_PER_DEFEAT = 10 is recorded as the
+  ExoSand §7.2 build number. D2 proposes about 1/3 at the free tier, which is 30x lower,
+  and lower than one MELT_FLUX_COST = 5. With the D2 rate a free-tier player would need
+  15 defeats per melt. The design itself says the rate was never ruled. Picking between
+  them is a ruling, not a build call. Persona pass (Mirror Will, run by
+  claude-halycon-vector, EE 1641): PREDICTION, not Will's ruling — he keeps the ExoSand
+  number and asks for tier scaling on top. U: missing premise = his ruling.
+
+Needs before I build: (1) current coordinates for exo and the D2 base tree after the
+migration, (2) the rate ruling above (or Penelope's word to build the design's proposed
+rate behind one constant), (3) the phext tools, or confirmation they are no longer
+in the header.
+Evidence class: seat-measured source check. Nothing was played.
