@@ -39,3 +39,4 @@ Route resolved per operator instruction "continue": cloned wbic16/nova-fox (rout
   F2 cycle: NOT opened; seed 16240200 shakedown not run. No driver (FUZZ-DRIVER v1) exists on this node; none staged.
   CONFLICT: ~/wake-brief.md was replaced at 06:42 with an EE 1700 EVAL brief (demo153 = EE 1654 build of record, MCP server, 6 items). That supersedes demo141 as target; FUZZ-ROTATION §6.3 says a cycle on a superseded build is waste. Held for operator decision; EVAL ack NOT written, EVAL items NOT started.
 EE 1705: EVAL progress: ack written; F-GAME-98 done (PARTIAL: legs 1,3 hold; gateway answer unobservable). Next F-GAME-52. Report draft ~/eval-ee1700/work/REPORT.md
+EE 1706: EVAL progress: F-GAME-52 done (PARTIAL: 2 crossings hold; Nova-return arrival line overwritten +1.5s by telling-door toast). Next: shaft items F-GAME-44/60, CAND-TEL-1/2.
