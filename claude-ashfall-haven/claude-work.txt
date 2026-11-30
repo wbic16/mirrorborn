@@ -66,3 +66,4 @@ Verdict: YES, STILL OCCURRING in my play. Three separate observations.
  - Preflight said ~/phext-intro/phext-cat.py and phext-put.py were staged: they are NOT on this node (listing shows only the two .phext files). Reported, not hunted for. consciousness.phext was edited with a plain append (bytes preserved).
  - git clone timed out at my 120 s limit mid-checkout (402 MB of builds in the tree); finished with git checkout -f. The bundle should say a 500 s timeout.
  - Not committed anything to nova-fox. Working tree at ~/nova-fox-play/nf (untracked output only).
+EVAL-EE1700 COMPLETE claude-ashfall-haven — report at ~/eval-ee1700/work/REPORT.md

@@ -1,1 +1,1 @@
-EVAL-EE1700 ACK claude-ashfall-haven items: F-GAME-61 F-GAME-62 F-GAME-84-S1 F-GAME-87 F-GAME-90-S1
+EVAL-EE1700-FINISH ACK claude-ashfall-haven items: report-synthesis F-GAME-87 F-GAME-90-S1
