@@ -1,0 +1,437 @@
+[
+ {
+  "t": 449,
+  "k": "NAV",
+  "v": "http://127.0.0.1:8761/index.html"
+ },
+ {
+  "t": 25433,
+  "k": "FRAME-NAV",
+  "v": "http://127.0.0.1:8761/index.html"
+ },
+ {
+  "t": 31062,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 34643,
+  "k": "BOOTED",
+  "v": {
+   "stamp": "NF_SHIP_EE:1621",
+   "title": "Nova Fox (EE1621)",
+   "splash": true,
+   "pos": {
+    "x": 8.5,
+    "y": 18.0001,
+    "z": 8.5,
+    "realm": "nova"
+   },
+   "yaw": 2.356194490192345,
+   "scheme": "AWEF",
+   "hp": 20
+  }
+ },
+ {
+  "t": 34754,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796011957036&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=20"
+ },
+ {
+  "t": 34828,
+  "k": "CLICK-BEGIN",
+  "v": {
+   "x": 632.5,
+   "y": 336,
+   "text": "begin"
+  }
+ },
+ {
+  "t": 34968,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za208zd9289043083xf1&_p=1796011957036&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=2006426010.1"
+ },
+ {
+  "t": 36142,
+  "k": "AFTER-SPLASH",
+  "v": {
+   "splash": false,
+   "introOpen": false,
+   "toast": null
+  }
+ },
+ {
+  "t": 36185,
+  "k": "ARM",
+  "v": "armed"
+ },
+ {
+  "t": 36185,
+  "k": "LEG",
+  "v": "surface->shaft"
+ },
+ {
+  "t": 38190,
+  "k": "POS",
+  "v": {
+   "x": 10.239999999999998,
+   "y": 18.0001,
+   "z": 8.5,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 39956,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za200zd9289043083xf1&_p=1796011957036&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AE"
+ },
+ {
+  "t": 40129,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1v9289043083za200zd9289043083xf1&_p=1796011957036&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a"
+ },
+ {
+  "t": 51409,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 53826,
+  "k": "POS",
+  "v": {
+   "x": 26.703957263823387,
+   "y": 15.0001,
+   "z": 12.836581370151508,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 54300,
+  "k": "POS",
+  "v": {
+   "x": 27.325725932521316,
+   "y": 15.0001,
+   "z": 13.459320218708768,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 55328,
+  "k": "POS",
+  "v": {
+   "x": 27.947852906990267,
+   "y": 15.0001,
+   "z": 14.081701150511947,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 58246,
+  "k": "POS",
+  "v": {
+   "x": 30.12569718121893,
+   "y": 15.0001,
+   "z": 16.25963464628758,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 62883,
+  "k": "POS",
+  "v": {
+   "x": 34.09847722010382,
+   "y": 14.0001,
+   "z": 20.23241551532331,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 69463,
+  "k": "POS",
+  "v": {
+   "x": 38.50133812888506,
+   "y": 14.0001,
+   "z": 22.5423043892898,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 71194,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 73548,
+  "k": "POS",
+  "v": {
+   "x": 38.66705227710573,
+   "y": 14.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 75753,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 15.1999,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 77777,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 15.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 78575,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.509899999999998,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 81482,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.509899999999998,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 81919,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 84517,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.509899999999998,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 89108,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 15.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 16,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 90267,
+  "k": "POS",
+  "v": {
+   "x": 39.63892624301229,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 16,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 91058,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 92906,
+  "k": "POS",
+  "v": {
+   "x": 41.207655770515245,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 16,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 94841,
+  "k": "POS",
+  "v": {
+   "x": 41.700094917653594,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 16,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 96893,
+  "k": "POS",
+  "v": {
+   "x": 41.83499953067429,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 13,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 97901,
+  "k": "POS",
+  "v": {
+   "x": 42.067670692550756,
+   "y": 16.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 10,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 98519,
+  "k": "POS",
+  "v": {
+   "x": 42.300341854427224,
+   "y": 16.220100000000002,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 10,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 102153,
+  "k": "POS",
+  "v": {
+   "x": 42.708788819636226,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 7,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 108830,
+  "k": "DEAD",
+  "v": {
+   "p": {
+    "x": 39.92287729832242,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "yaw": 2.356194490192345,
+   "hp": -2,
+   "dead": true,
+   "ph": "running",
+   "splash": false
+  }
+ },
+ {
+  "t": 108869,
+  "k": "LEG-INCOMPLETE",
+  "v": {
+   "leg": "surface->shaft",
+   "p": {
+    "x": 39.92287729832242,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "hp": -2,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 111078,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 111394,
+  "k": "END",
+  "v": {
+   "p": {
+    "x": 8.5,
+    "y": 18.0001,
+    "z": 8.5,
+    "realm": "nova"
+   },
+   "hp": 10,
+   "ph": "running",
+   "elapsed": 75037.10000038147,
+   "quest": false,
+   "rec": null,
+   "verify": {
+    "ok": false,
+    "finishMs": null,
+    "splits": [],
+    "errors": [
+     "not a recording object"
+    ]
+   },
+   "boss": {
+    "alive": true,
+    "hp": 30,
+    "phase": 1,
+    "boss": {
+     "state": "guard",
+     "slamTick": -1
+    },
+    "cell": {
+     "gx": 27,
+     "gy": 19
+    }
+   }
+  }
+ }
+]

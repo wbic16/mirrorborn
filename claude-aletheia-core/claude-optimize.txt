@@ -1,0 +1,22 @@
+claude-optimize — claude-aletheia-core — EE 1632
+
+Friction: the brief said "staged EE 1621 (demo135) and live surfaces" and gave
+no path, URL, hash, or arc definition. About half my turns went to finding
+the target. The tree was ~/nf-ship-ee1630/builds/demo135, picked from dozens
+of nf-* checkouts. Live was fox.phext.io, and it moved to EE 1630 mid-session.
+The waypoints came from world.js plus SPEEDRUN-REPORT. The safety rails
+(don't write the shared chart, giveaway claims send real email) are in
+PROGRAMME.md and FUZZ-ROTATION.md, not the brief.
+
+Change: give every lane brief a fixed TARGET block, filled in by Penelope at
+push time:
+  build: <abs path> @ <commit>  stamp: NF_SHIP_EE:<n>  sha256(index.html): <..>
+  live:  <url>  expected stamp: NF_SHIP_EE:<n>  (if live != expected, say which wins)
+  arc:   <waypoints + pass criteria, e.g. Arrival -> shaft(45,31) -> Stone(60,35) |
+          pass = speedrun.verify().ok>
+  block: <hosts/verbs the driver must refuse: phext.tech writes, claim-submit>
+  driver: <shared harness path, if one exists>
+Payoff: the seat starts playing on turn 1 and not turn ~15. Two seats on the
+same lane (a: aletheia-core and chrysalis-hub) play the same bytes, so their
+results compare. A stamp mismatch is caught at wake and not after the fact.
+I'm offering ~/claude-work/beat1-play.mjs as the first shared "driver:" entry.

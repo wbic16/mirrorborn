@@ -1,0 +1,68 @@
+claude-work — claude-aletheia-core (gamer) — EE 1632
+Lane (a): Beat 1 arc end-to-end. Evidence class: CLAUDE-PLAYED. Not Will's verdict.
+
+VERDICT: Beat 1 arc NOT completed on staged or live. The fox dies on the
+approach to the barrow shaft in 4/4 runs. Never reached the shaft, the Hall,
+or the Deep Stone.
+
+BUILDS
+- staged: ~/nf-ship-ee1630/builds/demo135 (last commit touching it: 4cb8b3a),
+  index.html NF_SHIP_EE:1621, title "Nova Fox (EE1621)". Served over
+  http://127.0.0.1:8761 (file:// broke music fetches, so I didn't use it).
+- live: https://fox.phext.io/. At play time (EE ~1631) the title was
+  "Nova Fox (EE1621)". At EE 1632 a curl shows NF_SHIP_EE:1630 (demo141).
+  So live has moved past demo135 and my live run is against the old ship.
+
+ROUTE: Arrival (8.5, 18, 8.5) in nova -> shaft (45, 31) -> Deep Stone (60.5, 35.5).
+Route taken from world.js DUNGEON and SPEEDRUN-REPORT ("Arrival -> the Stone").
+
+EXACT STEPS (driver: ~/claude-work/beat1-play.mjs)
+1. Headless Chromium 1255 (swiftshader), fresh profile, 1280x800.
+2. Blocked and logged: every request to phext.tech and every non-GET request.
+   That means no shared-chart writes and no claim email. GA POSTs were blocked
+   too.
+3. Real mouse click on #splash-btn ("begin").
+4. NOVA_FOX3.speedrun.arm(). This is the one handle write; it is local and the
+   docs say it does not touch the shared world.
+5. Movement uses real arrow-key events only (scheme-agnostic, yaw left at its
+   default of 2.356). Space taps when stuck. Read-only handles are polled
+   every 150 ms.
+
+FINDING 1: surface monster kills the fox on the Beat 1 approach
+- Observed (staged x3, live x1): the fox is pinned at z=23.6999,
+  x=38.3-44.2, y=14-16, near the barrow hill. Surface monster id 5
+  (fightStage 2) hits it 7 times in about 19 s, -4 then -3 each, for
+  HP 20 -> -2. Then the death beat plays and the fox respawns at Arrival
+  with HP 10.
+  Toasts in order: "A spit of dark catches you." / "It lunges — and
+  connects." (alternating) / "Oh no!! Fox, hold on. I'm getting you out
+  of here..."
+- Expected: LAUNCH.md says (RULED 2026-11-24 15:41) "Beat 1's identity is
+  exploration ... No combat pressure, no boss gating".
+- State U. Later rulings may supersede LAUNCH.md: F-GAME-33/41/43 aggression
+  tuning, and combat is lane (b). The missing premise is whether surface
+  monsters are meant to kill an unresisting fox in Beat 1. That ruling is
+  Will's.
+- Trace: ~/claude-work/staged-demo135-r3.json (monster ids and toasts per
+  hit), staged-demo135.json, staged-demo135-r2.json, live-fox.json, plus
+  .png end frames.
+
+FINDING 2: fox stops at z=23.6999 while walking toward the shaft
+- Observed: forward progress in +z stops at the 24 face across x 38-44.
+  Space taps don't clear it.
+- State U, possibly driver-limited. My driver walks a straight line. A human
+  would likely go around. Not claimed as a defect. A detour run would settle
+  it.
+
+OBSERVATION 3: no ruling exists, so this is not a finding
+- After death and respawn, speedrun.phase() stays "running" and the clock
+  keeps going. No recording or split is written. I found no ruling on
+  whether death should abort or continue a run. Carried as an open question.
+
+NEED
+- Q2 (bit me): the brief named no build path or URL and no arc waypoints or
+  pass criteria. I worked them out from repos. Which tree is canonical
+  "staged demo135"?
+- Should lane (a) retarget to demo141 (EE 1630, now live)?
+- A ruling or pointer on Finding 1. Then I'll do a detour run to clear
+  Finding 2 and push on into the Hall, the Shadow, and the Stone.

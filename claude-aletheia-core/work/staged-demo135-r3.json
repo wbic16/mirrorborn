@@ -1,0 +1,755 @@
+[
+ {
+  "t": 471,
+  "k": "NAV",
+  "v": "http://127.0.0.1:8761/index.html"
+ },
+ {
+  "t": 25591,
+  "k": "FRAME-NAV",
+  "v": "http://127.0.0.1:8761/index.html"
+ },
+ {
+  "t": 32423,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 36704,
+  "k": "BOOTED",
+  "v": {
+   "stamp": "NF_SHIP_EE:1621",
+   "title": "Nova Fox (EE1621)",
+   "splash": true,
+   "pos": {
+    "x": 8.5,
+    "y": 18.0001,
+    "z": 8.5,
+    "realm": "nova"
+   },
+   "yaw": 2.356194490192345,
+   "scheme": "AWEF",
+   "hp": 20
+  }
+ },
+ {
+  "t": 36893,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za208zd9289043083xf1&_p=1796012227069&gcd=13l3l3l3l1l1&npa=0&dma=0&cid="
+ },
+ {
+  "t": 36977,
+  "k": "CLICK-BEGIN",
+  "v": {
+   "x": 632.5,
+   "y": 336,
+   "text": "begin"
+  }
+ },
+ {
+  "t": 36985,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za208zd9289043083xf1&_p=1796012227069&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1848558789"
+ },
+ {
+  "t": 38088,
+  "k": "AFTER-SPLASH",
+  "v": {
+   "splash": false,
+   "introOpen": false,
+   "toast": "Nova Prime! Welcome Home, Fox. Your items are on the left."
+  }
+ },
+ {
+  "t": 38132,
+  "k": "ARM",
+  "v": "armed"
+ },
+ {
+  "t": 38132,
+  "k": "LEG",
+  "v": "surface->shaft"
+ },
+ {
+  "t": 41979,
+  "k": "BLOCKED",
+  "v": "POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za200zd9289043083xf1&_p=1796012227069&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu="
+ },
+ {
+  "t": 41982,
+  "k": "BLOCKED",
+  "v": "POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bi0h2v9289043083za200zd9289043083xf1&_p=1796012227069&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae"
+ },
+ {
+  "t": 43790,
+  "k": "POS",
+  "v": {
+   "x": 15.079999999999993,
+   "y": 17.0001,
+   "z": 8.5,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 44859,
+  "k": "POS",
+  "v": {
+   "x": 16.39999999999999,
+   "y": 17.0001,
+   "z": 8.5,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 52471,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 52791,
+  "k": "POS",
+  "v": {
+   "x": 25.80525787633006,
+   "y": 15.0001,
+   "z": 11.89896340306559,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 58631,
+  "k": "POS",
+  "v": {
+   "x": 31.352400049796856,
+   "y": 15.0001,
+   "z": 17.45591828119645,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 60161,
+  "k": "POS",
+  "v": {
+   "x": 32.28578097443652,
+   "y": 15.0001,
+   "z": 18.389299258889274,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 65074,
+  "k": "POS",
+  "v": {
+   "x": 36.977269973623834,
+   "y": 14.0001,
+   "z": 21.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 68607,
+  "k": "POS",
+  "v": {
+   "x": 38.51547409154296,
+   "y": 14.0001,
+   "z": 22.54179952682915,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 72423,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 73489,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 15.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 74940,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.509899999999998,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 77347,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 15.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 79136,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 79797,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 15.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 88216,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 88741,
+  "k": "POS",
+  "v": {
+   "x": 38.6999,
+   "y": 14.650099999999998,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 20,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 88919,
+  "k": "HP-DROP",
+  "v": {
+   "from": 20,
+   "to": 16,
+   "p": {
+    "x": 38.6999,
+    "y": 15.0701,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 18,
+     "gy": 11,
+     "fightTicks": 15,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 1,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "Seren: I am the pathfinder who keeps track of travelers overdue for Homecoming. Three travelers have not yet come home, Fox — meet 3 of them, then come back to me."
+  }
+ },
+ {
+  "t": 91854,
+  "k": "HP-DROP",
+  "v": {
+   "from": 16,
+   "to": 13,
+   "p": {
+    "x": 40.67322770540532,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 18,
+     "gy": 11,
+     "fightTicks": 20,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 92503,
+  "k": "BLOCKED",
+  "v": "GET https://phext.tech/api/v2/version"
+ },
+ {
+  "t": 95764,
+  "k": "HP-DROP",
+  "v": {
+   "from": 13,
+   "to": 10,
+   "p": {
+    "x": 43.72351896007989,
+    "y": 15.120099999999999,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 21,
+     "gy": 10,
+     "fightTicks": 26,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 97921,
+  "k": "HP-DROP",
+  "v": {
+   "from": 10,
+   "to": 7,
+   "p": {
+    "x": 43.852655303130824,
+    "y": 16.220100000000002,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 21,
+     "gy": 10,
+     "fightTicks": 29,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 98075,
+  "k": "POS",
+  "v": {
+   "x": 43.852655303130824,
+   "y": 16.220100000000002,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 7,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 100398,
+  "k": "POS",
+  "v": {
+   "x": 44.09034064454979,
+   "y": 16.0701,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 7,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 101640,
+  "k": "HP-DROP",
+  "v": {
+   "from": 7,
+   "to": 4,
+   "p": {
+    "x": 44.1794726475819,
+    "y": 15.950100000000003,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 22,
+     "gy": 10,
+     "fightTicks": 35,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 103629,
+  "k": "HP-DROP",
+  "v": {
+   "from": 4,
+   "to": 1,
+   "p": {
+    "x": 43.075736117231926,
+    "y": 15.120099999999999,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 21,
+     "gy": 10,
+     "fightTicks": 38,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 105669,
+  "k": "POS",
+  "v": {
+   "x": 42.38458989122593,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 1,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 106880,
+  "k": "POS",
+  "v": {
+   "x": 41.841526920202085,
+   "y": 15.0001,
+   "z": 23.6999,
+   "realm": "nova",
+   "hp": 1,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 107352,
+  "k": "HP-DROP",
+  "v": {
+   "from": 1,
+   "to": -2,
+   "p": {
+    "x": 41.70678189051066,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "near": [
+    {
+     "id": 5,
+     "kind": "surface",
+     "hp": 3,
+     "gx": 20,
+     "gy": 10,
+     "fightTicks": 44,
+     "fightStage": 2,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 6,
+     "kind": "guardian",
+     "hp": 30,
+     "gx": 27,
+     "gy": 19,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    },
+    {
+     "id": 11,
+     "kind": "wisp",
+     "hp": 2,
+     "gx": 9,
+     "gy": 6,
+     "fightTicks": 0,
+     "fightStage": 0,
+     "recoilTicks": 0,
+     "guardTicks": 0,
+     "hurtSeq": 0
+    }
+   ],
+   "toast": "Oh no!! Fox, hold on. I'm getting you out of here. Stay with me...please."
+  }
+ },
+ {
+  "t": 107352,
+  "k": "DEAD",
+  "v": {
+   "p": {
+    "x": 41.70678189051066,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "yaw": 2.356194490192345,
+   "hp": -2,
+   "dead": true,
+   "ph": "running",
+   "splash": false
+  }
+ },
+ {
+  "t": 107373,
+  "k": "LEG-INCOMPLETE",
+  "v": {
+   "leg": "surface->shaft",
+   "p": {
+    "x": 41.70678189051066,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "hp": -2,
+   "ph": "running"
+  }
+ },
+ {
+  "t": 109970,
+  "k": "END",
+  "v": {
+   "p": {
+    "x": 8.5,
+    "y": 18.0001,
+    "z": 8.5,
+    "realm": "nova"
+   },
+   "hp": 10,
+   "ph": "running",
+   "elapsed": 71167.80000019073,
+   "quest": false,
+   "rec": null,
+   "verify": {
+    "ok": false,
+    "finishMs": null,
+    "splits": [],
+    "errors": [
+     "not a recording object"
+    ]
+   },
+   "boss": {
+    "alive": true,
+    "hp": 30,
+    "phase": 1,
+    "boss": {
+     "state": "guard",
+     "slamTick": -1
+    },
+    "cell": {
+     "gx": 27,
+     "gy": 19
+    }
+   }
+  }
+ }
+]

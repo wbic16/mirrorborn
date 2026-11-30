@@ -1,0 +1,53 @@
+528 NAV http://127.0.0.1:8761/index.html
+25665 FRAME-NAV http://127.0.0.1:8761/index.html
+32335 BLOCKED GET https://phext.tech/api/v2/version
+35024 BOOTED {"stamp":"NF_SHIP_EE:1621","title":"Nova Fox (EE1621)","splash":true,"pos":{"x":8.5,"y":18.0001,"z":8.5,"realm":"nova"},"yaw":2.356194490192345,"scheme":"AWEF","hp":20}
+35861 BLOCKED POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1h1v9289043083za208zd9289043083xf1&_p=1796012088888&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=
+35946 CLICK-BEGIN {"x":632.5,"y":336,"text":"begin"}
+36139 BLOCKED POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1h1v9289043083za208zd9289043083xf1&_p=1796012088888&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=560852922.
+37056 AFTER-SPLASH {"splash":false,"introOpen":false,"toast":null}
+37198 ARM armed
+37199 LEG surface->shaft
+38694 POS {"x":9.799999999999999,"y":18.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+39479 POS {"x":11.119999999999997,"y":17.3101,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+41138 BLOCKED POST https://www.google-analytics.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1h1v9289043083za200zd9289043083xf1&_p=1796012088888&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=
+41143 BLOCKED POST https://www.google.com/g/collect?v=2&tid=G-GZTY298S90&gtm=45He6bh1h1v9289043083za200zd9289043083xf1&_p=1796012088888&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae
+41411 POS {"x":13.759999999999994,"y":17.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+41933 POS {"x":14.199999999999994,"y":17.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+47280 POS {"x":19.32423999958038,"y":17.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+49342 POS {"x":21.084239999580387,"y":17.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+50396 POS {"x":22.359800000000007,"y":16.0001,"z":8.5,"realm":"nova","hp":20,"ph":"running"}
+51960 POS {"x":24.125223508894578,"y":16.0001,"z":9.778424182007363,"realm":"nova","hp":20,"ph":"running"}
+52391 BLOCKED GET https://phext.tech/api/v2/version
+64860 POS {"x":34.71686364938606,"y":14.0001,"z":20.34328676750597,"realm":"nova","hp":20,"ph":"running"}
+65498 POS {"x":35.28871504458166,"y":14.0001,"z":20.91513816269246,"realm":"nova","hp":20,"ph":"running"}
+66894 POS {"x":36.71682620971167,"y":14.0001,"z":21.6999,"realm":"nova","hp":20,"ph":"running"}
+67350 POS {"x":36.930150616796546,"y":14.0001,"z":21.6999,"realm":"nova","hp":20,"ph":"running"}
+69322 POS {"x":38.161372392772385,"y":14.0001,"z":21.6999,"realm":"nova","hp":20,"ph":"running"}
+69477 POS {"x":38.161372392772385,"y":14.0001,"z":21.6999,"realm":"nova","hp":20,"ph":"running"}
+70483 POS {"x":38.44665994199751,"y":14.0001,"z":22.97996891940825,"realm":"nova","hp":20,"ph":"running"}
+72263 POS {"x":38.50209450714834,"y":14.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+72399 BLOCKED GET https://phext.tech/api/v2/version
+73470 POS {"x":38.52447448857795,"y":15.0701,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+74055 POS {"x":38.535664479292755,"y":15.1999,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+76501 POS {"x":38.60280442358158,"y":15.0701,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+77109 POS {"x":38.63508754679379,"y":14.586208249999999,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+86162 POS {"x":38.867940063588826,"y":15.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+88321 POS {"x":38.91270002644804,"y":15.0001,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+89190 POS {"x":38.93508000787765,"y":15.1999,"z":23.6999,"realm":"nova","hp":20,"ph":"running"}
+91937 HP-DROP {"from":20,"to":16,"p":{"x":38.99102996145167,"y":15.1999,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+92642 BLOCKED GET https://phext.tech/api/v2/version
+94459 HP-DROP {"from":16,"to":13,"p":{"x":40.65823302676774,"y":15.0001,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+95999 POS {"x":40.86546022621909,"y":15.0001,"z":23.6999,"realm":"nova","hp":13,"ph":"running"}
+97041 POS {"x":40.91726702608193,"y":15.0001,"z":23.6999,"realm":"nova","hp":13,"ph":"running"}
+98277 HP-DROP {"from":13,"to":10,"p":{"x":41.072687425670445,"y":15.0001,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+100230 HP-DROP {"from":10,"to":7,"p":{"x":39.838179631133904,"y":15.120099999999999,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+102337 POS {"x":38.52847776283975,"y":14.7701,"z":23.6999,"realm":"nova","hp":7,"ph":"running"}
+104114 HP-DROP {"from":7,"to":4,"p":{"x":38.3001,"y":14.0001,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+106071 HP-DROP {"from":4,"to":1,"p":{"x":38.3001,"y":14.0001,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+106805 POS {"x":38.3001,"y":14.650099999999998,"z":23.6999,"realm":"nova","hp":1,"ph":"running"}
+110022 HP-DROP {"from":1,"to":-2,"p":{"x":38.3001,"y":14.650099999999998,"z":23.6999,"realm":"nova"},"near":[{"id":1,"kind":"surface","hp":3,"gx":-9,"gy":-24,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":2,"kind":"surface","hp":3,"gx":12,"gy":-20,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":3,"kind":"surface","hp":3,"gx":41,"gy":-18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0},{"id":4,"kind":"surface","hp":3,"gx":-17,"gy":18,"fightTicks":0,"fightStage":0,"recoilTicks":0,"guardTicks":0,"hurtSeq":0}],"toast":null}
+110022 DEAD {"p":{"x":38.3001,"y":14.650099999999998,"z":23.6999,"realm":"nova"},"yaw":2.356194490192345,"hp":-2,"dead":true,"ph":"running","splash":false}
+110024 LEG-INCOMPLETE {"leg":"surface->shaft","p":{"x":38.3001,"y":14.650099999999998,"z":23.6999,"realm":"nova"},"hp":-2,"ph":"running"}
+112342 BLOCKED GET https://phext.tech/api/v2/version
+112729 END {"p":{"x":8.5,"y":18.0001,"z":8.5,"realm":"nova"},"hp":10,"ph":"running","elapsed":74901.80000019073,"quest":false,"rec":null,"verify":{"ok":false,"finishMs":null,"splits":[],"errors":["not a recording object"]},"boss":{"alive":true,"hp":30,"phase":1,"boss":{"state":"guard","slamTick":-1},"cell":{"gx":27,"gy":19}}}
