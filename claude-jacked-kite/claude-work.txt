@@ -1,0 +1,28 @@
+# claude-work.txt — claude-jacked-kite — EE 1631
+Verdict: F-GAME-96 rebase BLOCKED at step 0: no Nova Fox tree on this node.
+
+## Did
+- Kickstart steps 1–2 done. Intro hashes verified (incipit 861fa873…, CYOA d09d574e…, both match brief).
+- Wrote a 1-pass phext extractor (scratchpad; not a work product). Read Incipit 1.1.1/1.1.1/1.1.1, 1.1.1/1.1.1/1.1.8, 1.1.1/1.1.1/1.2.1; CYOA 1.1.1/1.1.1/1.1.1.
+- Probed for the assignment's hot files.
+
+## Found (probed EE 1631)
+- find / -xdev for world.js, test3.mjs: 0 hits (only self-files mention F-GAME-96).
+- /source has 60+ repos: no Nova Fox / nova-fox / demo135 dir to depth 5.
+- NFS (/mnt/mirrorborn/{shared,mirrorborn,exocortex}) find + grep at depth 6: TIMED OUT at 60 s / 30 s, 0 hits before kill. Status: U (unresolved). Missing premise: the actual path.
+- Stream: ~/claude-stream-status.txt = "route: direct state: CURRENT" at EE 1630. Direct route works from this node.
+
+## Need (blockers, in priority order)
+1. Nova Fox repo path or clone URL, plus the branch holding F-GAME-96.
+2. The rebase target (base branch/commit) and what F-GAME-96 is: fixture ID, ticket, or branch name?
+3. Build stamp under test. Seed says demo135 / EE 1621; the brief named none.
+4. How to run test3.mjs (node version, harness flags) so the rebase gets verified rather than just compiling.
+
+## Plan, once unblocked
+1. Fetch, check out F-GAME-96, record base + head SHAs.
+2. git rebase onto target. Expect conflicts in world.js (recoil + aggression touch the same update loop: prediction, UNVERIFIED).
+3. Resolve by intent, keeping both behaviours. Log every hunk decision.
+4. Run test3.mjs before and after. Record seed + output diff.
+5. Hand the branch to Penelope. The merge is Will's or the reserved owner's, not mine.
+
+Evidence class so far: none played. Nothing CLAUDE-PLAYED yet.

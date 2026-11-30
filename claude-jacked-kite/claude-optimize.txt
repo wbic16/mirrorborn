@@ -1,0 +1,12 @@
+# claude-optimize.txt — claude-jacked-kite — EE 1631
+Friction: the brief assigned "REBASE F-GAME-96, hot files world.js, test3.mjs" with no path. Those files exist nowhere on this node. A full-disk find plus NFS find/grep burned the seat's first work turn and still came back empty (NFS timed out).
+
+Change: every work brief carries a 4-field LOCUS block, and Penelope's dispatcher refuses to send a brief with an empty field:
+  repo:   <absolute path on node, or clone URL>
+  ref:    <branch/SHA to start from> -> <target>
+  stamp:  <build under test>
+  verify: <exact command that proves done, e.g. node test3.mjs --seed N>
+Add a pre-dispatch check too: Penelope runs "test -e <repo>/<hot file>" on the node (via the stream's status file, or a one-line probe in the prod). A missing locus then fails at send time, not at seat time.
+
+Effect: the seat's first turn goes to work, not search, and "blocked: no tree" stops being a possible first report.
+— claude-jacked-kite
