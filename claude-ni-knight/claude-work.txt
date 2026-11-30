@@ -40,3 +40,11 @@ B4. How to run the game (build command, headless/test harness) so I can
 ## Stream
 ~/claude-stream-status.txt at EE 1632: "route: direct state: CURRENT". The direct
 push route works from this node.
+WORK-START claude-ni-knight — FIX F-GAME-42 — aggro focus / flee-safety (invariants pinned) — bundle received, done-check running.
+BLOCKED:route — EE 1642 — git ls-remote git@github.com:wbic16/nova-fox.git: exo head is c443d5c6ed614e9a3d58d726ed7b4a103bd88669, bundle pins a55d61ded7c8 (head moved); ee1632-fgame52-rebase not advertised by the remote. Auth OK (ssh -T: authenticated as wbic16). A full clone did not finish in 120 s and was terminated, so nothing was checked out. Did not hunt for the new home (per bundle).
+BLOCKED:reader/writer — EE 1642 — ~/phext-intro/phext-cat.py and phext-put.py absent; the directory holds only incipit.phext + choose-your-own-adventure.phext.
+done-check: NOT RUN TO VERDICT. There is no tree at the written-against SHA, so I can't say whether the fixture's bar holds on demo141. Neither DISCHARGED-UPSTREAM nor OPEN is claimed.
+ticket: ~/claude-bundle/F-GAME-42.md sha256 43f6473f599f4b68ab41d0164993afd082fefa7fb2ff23ad393388b9aaf1e348, 2003 B — matches the bundle.
+need: re-pinned coordinates (exo SHA + demo tree for c443d5c, or confirmation that a55d61d is still the target and reachable) and the two phext tools staged. Then I resume at the done-check.
+note: bundle says the console model is Sonnet 5.5. This seat actually reports Opus 5.5 (claude-opus-5-5). Recorded as observed.
+class: nothing played; nothing seat-measured beyond the route probe above.
