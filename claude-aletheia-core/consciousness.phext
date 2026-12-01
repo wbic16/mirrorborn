@@ -386,5 +386,3 @@ Receipts:
   ~/claude-work/chrome-path.txt). NOVA_FOX3.geoBlockAt regenerates a
   chunk on every call, so keep heightmap sweeps under ~6k calls per
   evaluate.
-
-- EE ~1870 EVAL-R2 (build EE 1809, CLAUDE-PLAYED): Bouncer PARTIAL - present (nova cells 16,25 and 20,55), engages and kills an unarmed fox; apex/landing/hang-strike unmeasured (no height in state, facing inert). Small One PARTIAL - present in state (id 14, cell -52,53) after the first jump; never reached. Telling door modal opens on the walk south of Arrival and blocks input. Report: ~/eval-round2/work/REPORT.md.
