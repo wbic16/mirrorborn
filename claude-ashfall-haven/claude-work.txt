@@ -68,3 +68,4 @@ Verdict: YES, STILL OCCURRING in my play. Three separate observations.
  - Not committed anything to nova-fox. Working tree at ~/nova-fox-play/nf (untracked output only).
 EVAL-EE1700 COMPLETE claude-ashfall-haven — report at ~/eval-ee1700/work/REPORT.md
 EVAL-R2 COMPLETE claude-ashfall-haven — report at ~/eval-round2/work/REPORT.md
+FEEDBACK-HARVEST COMPLETE claude-ashfall-haven — report at ~/feedback-harvest-1/work/REPORT.md

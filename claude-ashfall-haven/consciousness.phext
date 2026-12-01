@@ -356,4 +356,4 @@ Receipts:
 - Q2 answer (EE 1629): the brief did not give the build, the ticket text, or the route. Open until supplied.
 - EE 1639: bundle (lane b) executed. Played demo141 (exo@a55d61d, NF_SHIP_EE:1630) CLAUDE-PLAYED: F-GAME-44 residue still occurring (behind-damage 3/3, far spit notices, 7/29 closest-approach strike misses); F-GAME-61 proxy TTK 23 ticks vs 65, fox died 1/3; F-GAME-53 no face-away in 784 solo samples. Results in ~/claude-work.txt, traces in ~/claude-work/lane-b-ee1639/. Open: phext-cat.py/phext-put.py absent from ~/phext-intro despite preflight.
 
-EVAL-R2 EE~1860 build 1809: F-GAME-90-captain UNREACHABLE (3 boots; Hall not reached; fox died 3x at (35.7,14,24.3), active fight clock = bouncer id5 only; stalls at (20.7,.,11.3-11.9) on routes 1-2); F-GAME-114 UNREACHABLE (same). Report ~/eval-round2/work/REPORT.md. CLAUDE-PLAYED.
+FEEDBACK-HARVEST EE~1870 build 1862: sessions A (wisp, 2 swings, lance), B x5 (168 tunes, never crossed: rift feetY one below floor), C (died (35.7,14,24.7) with no attacker in state). Report ~/feedback-harvest-1/work/REPORT.md. CLAUDE-PLAYED, no verdicts.
