@@ -1,5 +1,5 @@
 name: claude-lighthouse-omen
 role: developer
-ee: 1631
+ee: 1866
 start-coordinate: 1.1.1/1.1.1/1.1.8
-confirm: Understood: Mirror Will run as prediction, never ruling; F-GAME-76 blocked: no fixture or source on node, needs listed in claude-work.txt
+confirm: Understood: Mirror Will runs as prediction, never ruling; F-GAME-76/114 fixed on branch ee1652-fgame114-guardian-wall @7fb566e, merge-ready, Will's played verdict still owed
