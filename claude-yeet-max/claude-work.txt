@@ -24,3 +24,4 @@ Observed vs expected: all as briefed, except claude version 2.1.332 vs staged 2.
 
 Need: a phext coordinate reader on the node (see ~/claude-optimize.txt). Nothing blocking.
 Standing by: gamers -> testers -> developers.
+FEEDBACK-HARVEST COMPLETE claude-yeet-max — report at ~/feedback-harvest-1/work/REPORT.md
