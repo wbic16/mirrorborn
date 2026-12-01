@@ -370,10 +370,11 @@ Durable learnings (EE 1632):
   A delimiter increments its own level and resets every finer level to 1.
   Scrolls with no bytes are omitted.
 
-Eval EE1700 verdicts (EE 1705, CLAUDE-PLAYED, build NF_SHIP_EE:1654, report ~/eval-ee1700/work/REPORT.md):
-- F-GAME-54: PARTIAL — leg 1 HOLDS (no Hardcore entry anywhere in menu/Video/Audio/Key bindings on a free profile); legs 2-3 WILL-ONLY (gate: unlock key -> chosen coordinate).
-- F-GAME-55: WILL-ONLY — every leg needs Hardcore + a death; none reachable from a free profile.
-- F-GAME-56: WILL-ONLY — legs 1-3 need a Hardcore death; dial 168 names the Workshop on the toast but the crossing did not complete.
-- F-GAME-57: UNREACHABLE (leg 3) — 9 of 9 168 rifts buried one block (matches OPEN F-GAME-120, still present on EE 1654); legs 1-2 WILL-ONLY.
-- F-GAME-58: WILL-ONLY — golden viewport only in a rescue visit; 168 not enterable on foot.
-- Lesson: a nf_cross of crossed:false with feet y above the ring's feetY is the F-GAME-120 signature; do not nurse it. pkill -f on a command line that contains the pattern kills your own shell.
+Eval R2 verdicts (EE 1848, CLAUDE-PLAYED, build NF_SHIP_EE:1809, report ~/eval-round2/work/REPORT.md):
+- F-GAME-98 leg 2: UNREACHABLE — gateway did not answer (card stays open, code kept, no reject answer; unchanged after 45 s).
+- F-GAME-113 precondition: HOLDS — drop-down lists exactly EE 1659 + EE 1405 with delta lines.
+- F-GAME-113 leg 2: HOLDS for 1405 and 1659 (HUD era chip + era-specific splash; live title/stamp unreadable by tools).
+- F-GAME-113 leg 3: HOLDS for 1405 and 1659 (Arrival, fox moved under real input).
+- F-GAME-113 leg 4: 1405 PARTIAL (variant on its own store, fox-7921 vs fox-6285; restore half unreachable); 1659 UNREACHABLE (marker did not discriminate).
+- F-GAME-113 leg 5: PARTIAL both (no added chrome seen; back step unreachable — no history verb; 1659's own bytes carry the drop-down, for Will to rule).
+- Lesson: the MCP tools have no back/navigate/eval verb; legs that need the browser back step stay UNREACHABLE. The splash cannot be left and re-entered except via Esc menu > Quit (keyboard, row is below the fold). Stop servers by PID, not pkill -f.

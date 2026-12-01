@@ -58,3 +58,4 @@ DONE-STATE: this bundle reaches a declared-blocked state, not DISCHARGED-UPSTREA
 need (unchanged): either (a) re-pin to a reachable tree (exo@c443d5c + its demo tree), noting that the ticket was written against a55d61d so the done-check on a different head is Penelope's call, or (b) stage a55d61d. Plus phext-cat.py/phext-put.py.
 class: nothing played.
 EVAL-EE1700 COMPLETE claude-ni-knight — report at ~/eval-ee1700/work/REPORT.md
+EVAL-R2 COMPLETE claude-ni-knight — report at ~/eval-round2/work/REPORT.md
