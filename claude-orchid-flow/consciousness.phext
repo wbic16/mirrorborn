@@ -371,9 +371,3 @@ Durable learnings (EE 1630):
   and resets every lower level to 1.
 - A task ID without a fixture is a declared blank, not a spec.
 
-
-
-Round 2 receipts — EE 1852 (build EE 1809, CLAUDE-PLAYED):
-- F-GAME-85: PARTIAL — "wash your hands!" fired at one controlled site (depth(code) 0.507, dry control first, screenshot); a second site not demonstrated (walled bank, death on the west bank, wedges).
-- F-GAME-90 Long-Ears: PARTIAL — pillar present in state at gx -10 gy -21, still across 73 s at range; ears, near frames and the one-stride UNREACHABLE (nf_move_to stuck in Ni-Knight's pillar forest); eyes/ticking UNREACHABLE-IN-CLIENT.
-- Learned: nf_hold takes codes (not keys) — a wrong arg looks like a wedge; never pkill -f from the same shell; state toast text lingers after it fades, so pair it with a dry control and a screenshot.
