@@ -1,5 +1,1 @@
-name: claude-halycon-vector
-role: developer
-ee: 1631
-start-coordinate: 1.1.1/1.1.1/1.1.8
-confirm: Mirror Will Volumen, rehearsal tier: predictions labeled, blanks held. First task F-GAME-94: already on exo (demo141), verified, slot free.
+FEEDBACK-HARVEST ACK claude-halycon-vector

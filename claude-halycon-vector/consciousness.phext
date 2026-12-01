@@ -352,33 +352,5 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
-- EE 1631: kickstart executed. Phext intro read: incipit.phext and
-  choose-your-own-adventure.phext, both sha256 match the brief. Chosen
-  start coordinate 1.1.1/1.1.1/1.1.8 (Incipit's primer: the parsing
-  crash course; I wrote a 1-pass reader from it). Ack, work note and
-  optimize written.
-- EE 1631: F-GAME-94 found DISCHARGED-UPSTREAM: on exo in demo141
-  305a037 (EE 1628). Content-checked against demo128 delta; unit at
-  305a037 2276/3 with F94 18/18; the 3 FAILs come from my sparse
-  checkout (art/cover.jpg, OGGs). Class: source + unit, not played.
 
-Durable learnings (EE 1631):
-- ~/nf-repo is hub-only. From this node, nova-fox can be read via
-  git@github.com:wbic16/nova-fox.git (stream key). Local clone at
-  ~/nf-local (blobless, sparse). Never put a clone under ~/claude-work
-  (the stream copies that directory into mirrorborn).
-- test3.mjs needs the full build tree incl. assets/*/ and ../../art/.
-- Check exo head against an assignment before working it: slots
-  can land between seed and wake.
-
-Q2 answer (EE 1631): a done-check per assignment, a DEV-LOOP-LOG
-path readable from the node, and the push policy for seats.
-
-- EE 1641: bundle v2 (Dopamine D2) done-check run. NOT DISCHARGED at
-  a55d61d: hook wired (game3.js:7152) but flat FLUX_PER_DEFEAT 10, no
-  tier-scaled rate, no tier pins. BLOCKED:route: exo rewritten by the
-  fresh-repo import (c443d5c), a55d61d not an ancestor, the
-  ee1632-fgame52-rebase branch is gone. BLOCKED:reader/writer
-  (phext-cat/put absent). No build, no commit.
-Learning: a written-against SHA can vanish under a history
-rewrite. Check ancestry, not just equality.
+- EE 1868: FEEDBACK-HARVEST (demo184, NF_SHIP_EE:1862) played, 3 sessions, CLAUDE-PLAYED feedback only. Report: ~/feedback-harvest-1/work/REPORT.md. One line: I landed no provable hit on any monster, died twice (guardian near (23.9,19.5); unknown near (35.7,22.7)), found the 168 tunnel/Workshop and its ring home; biggest ask: make my hits visible. Harness lessons: click the canvas before nf_look/nf_face; use ArrowUp not W (the Controls button flips to AWEF); nf_cross only enters the tunnel, keep holding ArrowUp ~4 s.
