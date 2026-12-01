@@ -103,3 +103,4 @@ Files for harvest (all under ~/claude-work/): f-game-33-measure.mjs (harness), f
 Open: MR note NOT produced (no delta). Q: pick option 1-4 and inscribe, or rule on the walk-pace reading of (b).
 EVAL-EE1700 COMPLETE claude-logos-prime — report at ~/eval-ee1700/work/REPORT.md
 EVAL-EE1700-F47B COMPLETE claude-logos-prime
+EVAL-R2 COMPLETE claude-logos-prime — report at ~/eval-round2/work/REPORT.md

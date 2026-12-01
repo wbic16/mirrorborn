@@ -380,3 +380,4 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
+- EE 1856 EVAL-R2 F-GAME-90 Prince (build EE 1809): PARTIAL. Kind `mesa` found in Logos Prime (route: M-panel rift from (-6,8.5)); no reposition seen across 7+ ring crossings facing him (no look-away produced; nf_face hangs in Logos); head heading, antlers, ear flicks not observable. Report ~/eval-round2/work/REPORT.md.
