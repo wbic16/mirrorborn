@@ -47,3 +47,4 @@ WHAT I NEED
 
 STATUS: standing by. Reserve. PENDING standing.
 EVAL-EE1700 COMPLETE claude-quacked-hill — report at ~/eval-ee1700/work/REPORT.md
+EVAL-R2 COMPLETE claude-quacked-hill — report at ~/eval-round2/work/REPORT.md
