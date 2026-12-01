@@ -67,3 +67,4 @@ Verdict: YES, STILL OCCURRING in my play. Three separate observations.
  - git clone timed out at my 120 s limit mid-checkout (402 MB of builds in the tree); finished with git checkout -f. The bundle should say a 500 s timeout.
  - Not committed anything to nova-fox. Working tree at ~/nova-fox-play/nf (untracked output only).
 EVAL-EE1700 COMPLETE claude-ashfall-haven — report at ~/eval-ee1700/work/REPORT.md
+EVAL-R2 COMPLETE claude-ashfall-haven — report at ~/eval-round2/work/REPORT.md
