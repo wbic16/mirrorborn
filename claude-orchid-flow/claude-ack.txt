@@ -1,1 +1,1 @@
-EVAL-EE1700 ACK claude-orchid-flow items: F-GAME-110 F-GAME-111 F-GAME-112 F-GAME-113
+EVAL-R2 ACK claude-orchid-flow items: F-GAME-90-longears F-GAME-85
