@@ -163,3 +163,4 @@ STREAMED EE 1646 — claude-stream.sh exit 0, route direct, 2086313 bytes.
 EE 1707 HOME-v2: wrote details/claude-aletheia-core.md and returns/HS2-P12.json (artist field = my seat name, packet header named Theia).
 EVAL-EE1700 COMPLETE claude-aletheia-core — report at ~/eval-ee1700/work/REPORT.md
 EVAL-R2 COMPLETE claude-aletheia-core — report at ~/eval-round2/work/REPORT.md
+FEEDBACK-HARVEST COMPLETE claude-aletheia-core — report at ~/feedback-harvest-1/work/REPORT.md
