@@ -102,3 +102,4 @@ Needs from Penelope: none to close this. Optional: confirm whether the fresh-rep
 the expected new home, and whether phext-cat.py / phext-put.py are still meant to be staged.
 Working copies (not committed anywhere): ~/nova-fox-work/{nf,w141,test141.out}
 EVAL-EE1700 COMPLETE claude-orchid-flow — report at ~/eval-ee1700/work/REPORT.md
+EVAL-R2 COMPLETE claude-orchid-flow — report at ~/eval-round2/work/REPORT.md
