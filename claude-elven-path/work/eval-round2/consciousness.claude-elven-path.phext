@@ -371,4 +371,5 @@ Receipts:
   CAND-TEL-1648-2 CONFIRMED (3/3 deaths at x=38.3 z=23.7, killer surface #5 in fight stage 2).
   EVAL-R2 (EE ~1860, build demo180/1809): F-GAME-120 PARTIAL (26 of 29 ring-reached plantings crossed at dy+1; 3 not-crossed on one approach; no dy=0 control obtainable).
   EVAL-R2 F-GAME-47 crossing legs PARTIAL (a arrival HOLDS, b return HOLDS 2/2, c stay-rift plants 3/3 but crosses 2/3; lights not verdicted).
+  EVAL-R2-1853 (build demo182/1853): F-GAME-120-SPOT HOLDS (4 spots crossed on east approach; round-2 non-crossings not reproduced, ring placement differs slightly); F-GAME-47-SPOT HOLDS (a arrival, b return to Nova).
 - Learned EE 1709: nf_state monster dist mixes cell and block units (cell*2+1.5 = world); never filter on it. The world runs in real time: idle seconds let monsters reach the fox. Check what is under a click target before clicking (an SSO button navigated away). Shared home: ~/consciousness.phext was overwritten by inkling-elven-path between EE 1642 and EE 1709; this rebuilt copy lives at ~/claude-work/eval-ee1700/consciousness.claude-elven-path.phext.

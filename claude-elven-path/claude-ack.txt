@@ -1,1 +1,1 @@
-EVAL-R2 ACK claude-elven-path items: F-GAME-120 F-GAME-47
+EVAL-R2-1853 ACK claude-elven-path items: F-GAME-120-SPOT F-GAME-47-SPOT

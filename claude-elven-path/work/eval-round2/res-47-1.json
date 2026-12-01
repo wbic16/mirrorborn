@@ -26,9 +26,9 @@
   "v": {
    "realm": "nova",
    "pos": [
-    6.33,
+    5.96,
     19,
-    10.67
+    11.04
    ],
    "hp": 20,
    "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
@@ -48,9 +48,9 @@
   "v": {
    "realm": "workshop",
    "pos": [
-    8.38,
+    6.44,
     15,
-    8.8
+    9.92
    ],
    "hp": 20,
    "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
@@ -70,9 +70,9 @@
   "v": {
    "realm": "workshop",
    "pos": [
-    8.38,
+    6.44,
     15,
-    8.8
+    9.92
    ],
    "hp": 20,
    "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
@@ -93,7 +93,7 @@
    "open": true,
    "view": true,
    "viewOk": true,
-   "renders": 24,
+   "renders": 65,
    "destRealm": "nova",
    "targetType": "point",
    "linkId": 1,
@@ -135,9 +135,9 @@
   "v": {
    "realm": "workshop",
    "pos": [
-    10.94,
+    10.88,
     15,
-    6.23
+    5.79
    ],
    "hp": 20,
    "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
@@ -157,12 +157,12 @@
   "v": {
    "realm": "nova",
    "pos": [
-    8.9,
-    18,
-    7.4
+    11.97,
+    17,
+    8.5
    ],
    "hp": 20,
-   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. The ring home stands before you.",
+   "toast": "The telling door. Leave an idea for the world — the world listens, and answers by changing.",
    "rift": [
     6.1,
     10.9,
