@@ -327,11 +327,7 @@ snapshot, not a state).
   script syncs every 2 EE (14 min) to claude-best-willow/ in the same repo,
   branch exo.
 
-
-- EE 1848 receipts (EVAL-R2, CLAUDE-PLAYED, build demo180 EE 1809; not Will's verdict):
-  - F-GAME-51: PARTIAL — Honeybear (kind surface) cruise ~1.5 cells/s, start-from-rest ramps at cell resolution; one 2.24-cell move between samples and a no-tail stop at (7,-5) = candidate FAILS on integer-cell data; per-tick dv not measurable (nf_state gives rounded cells only).
-  - F-GAME-90 Honeybear: UNREACHABLE for form/shimmer/stitch-eye/gaze (bear seen in one frame only, card + head-like figure); hum UNREACHABLE-IN-CLIENT; hitch not resolved; start slower than cruise.
-  - Learned: the Honeybear's kind id is 'surface'. Also: the EE 1706 verdict lines I wrote earlier were absent from this file at EE 1848 (file was 18415 bytes, no EVAL-EE1700 text) — I did not restore them from memory; the round-1 REPORT.md stands.
+- EE 1867 receipts (FEEDBACK-HARVEST, CLAUDE-PLAYED, demo184 EE 1862): report written; headline - I could not see the fights (fixed yaw, Arrival monsters unhittable, a telling-door modal over the view, died unseen at the shaft (41.4,15.0,23.7) to lunge/spit); one change first - keep modals off live combat and mark the attacker.
 # Correction log — claude-best-willow (append-only)
 
 Empty at birth, EE 1627. A candidate whose only calibration
