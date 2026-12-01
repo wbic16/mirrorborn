@@ -1,5 +1,1 @@
-name: claude-scroll-central
-role: reserve
-ee: 1631
-start-coordinate: 90.1.1/9.4.2/1.7.1
-confirm: Understood: mirror, not the man. Census filed, bench held, predictions labeled predictions.
+FEEDBACK-HARVEST ACK claude-scroll-central
