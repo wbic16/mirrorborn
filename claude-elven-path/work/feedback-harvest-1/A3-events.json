@@ -1,0 +1,2452 @@
+[
+ {
+  "t": 4.2,
+  "k": "target",
+  "v": {
+   "id": 11,
+   "kind": "wisp",
+   "hp": 2,
+   "dist": 12.1,
+   "fox": [
+    8.5,
+    8.5
+   ],
+   "at": [
+    19.5,
+    13.5
+   ]
+  }
+ },
+ {
+  "t": 10.4,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    20.2,
+    17,
+    12.3
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    9,
+    6,
+    0
+   ],
+   "mon2": [
+    1,
+    9,
+    6,
+    0
+   ],
+   "score": "score 0 · best 0",
+   "toast": "Seren: I am the pathfinder who keeps track of travelers over",
+   "dead": false
+  }
+ },
+ {
+  "t": 12,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    20.2,
+    17,
+    12.3
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    1,
+    9,
+    6,
+    0
+   ],
+   "mon2": "gone",
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 12.9,
+  "k": "target",
+  "v": {
+   "id": 5,
+   "kind": "bouncer",
+   "hp": 2,
+   "dist": 41.4,
+   "fox": [
+    20.2,
+    12.3
+   ],
+   "at": [
+    33.5,
+    51.5
+   ]
+  }
+ },
+ {
+  "t": 29.5,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    19.7,
+    14,
+    26.7
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "mon2": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 31,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    19.4,
+    14,
+    27
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "mon2": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 32.6,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    19.1,
+    14,
+    27.3
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "mon2": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 34.2,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    19,
+    14,
+    27.4
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "mon2": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 36,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    19,
+    14,
+    27.4
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "mon2": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 37.5,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    19,
+    14,
+    27.4
+   ],
+   "hp": [
+    20,
+    20
+   ],
+   "mon": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "mon2": [
+    2,
+    16,
+    25,
+    0
+   ],
+   "score": "score 50 · best 50",
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power",
+   "dead": false
+  }
+ },
+ {
+  "t": 38,
+  "k": "target",
+  "v": {
+   "id": 5,
+   "kind": "bouncer",
+   "hp": 2,
+   "dist": 28.1,
+   "fox": [
+    19,
+    27.4
+   ],
+   "at": [
+    33.5,
+    51.5
+   ]
+  }
+ },
+ {
+  "t": 52.2,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    33,
+    17,
+    43.7
+   ],
+   "hp": [
+    18,
+    18
+   ],
+   "mon": [
+    2,
+    15,
+    21,
+    1
+   ],
+   "mon2": [
+    1,
+    15,
+    21,
+    1
+   ],
+   "score": "score 50 · best 50",
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Ke",
+   "dead": false
+  }
+ },
+ {
+  "t": 53.8,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.7,
+    17,
+    44
+   ],
+   "hp": [
+    18,
+    16
+   ],
+   "mon": [
+    1,
+    15,
+    21,
+    1
+   ],
+   "mon2": [
+    1,
+    15,
+    21,
+    1
+   ],
+   "score": "score 50 · best 50",
+   "toast": "It lunges — and connects.",
+   "dead": false
+  }
+ },
+ {
+  "t": 55.4,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.4,
+    17,
+    44.3
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    1,
+    15,
+    21,
+    1
+   ],
+   "mon2": "gone",
+   "score": "score 100 · best 100",
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 56.5,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.4,
+    44.3
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 73.5,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.3
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 75.1,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.6
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 76.7,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 78.2,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 79.8,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 81.4,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 82,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 99.9,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 101.5,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 103.2,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 104.8,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 106.4,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 108.1,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 108.5,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 124.8,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 126.3,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 127.8,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 129.4,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 130.8,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 132.3,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 132.8,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 148.9,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 150.4,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 152,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 153.5,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 155.1,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 156.6,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 157,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 173.6,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.6
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 175.1,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.6
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 176.8,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 178.4,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 180.1,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 181.7,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 182.3,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 199.2,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 200.8,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 202.3,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 204,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 205.7,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 207.3,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 207.7,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 224.7,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 226.3,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 227.9,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 229.5,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 231.2,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 232.8,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 233.3,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 250.2,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 251.8,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 253.6,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 255.1,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 256.9,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 258.6,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 259,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 275.6,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.5
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 277,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 278.6,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 280.1,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 281.6,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 283.2,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 283.7,
+  "k": "target",
+  "v": {
+   "id": 4,
+   "kind": "surface",
+   "hp": 3,
+   "dist": 65.2,
+   "fox": [
+    32.3,
+    44.7
+   ],
+   "at": [
+    -32.5,
+    37.5
+   ]
+  }
+ },
+ {
+  "t": 300.5,
+  "k": "strike",
+  "v": {
+   "k": 0,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 302,
+  "k": "strike",
+  "v": {
+   "k": 1,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 303.6,
+  "k": "strike",
+  "v": {
+   "k": 2,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 305.1,
+  "k": "strike",
+  "v": {
+   "k": 3,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 306.7,
+  "k": "strike",
+  "v": {
+   "k": 4,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 308.2,
+  "k": "strike",
+  "v": {
+   "k": 5,
+   "fox": [
+    32.3,
+    17,
+    44.7
+   ],
+   "hp": [
+    16,
+    16
+   ],
+   "mon": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "mon2": [
+    3,
+    -17,
+    18,
+    0
+   ],
+   "score": "score 100 · best 100",
+   "toast": "dance. music.",
+   "dead": false
+  }
+ },
+ {
+  "t": 308.6,
+  "k": "end",
+  "v": {
+   "hp": 16,
+   "score": "score 100 · best 100",
+   "eco": {
+    "tokens": 21,
+    "credits": 0
+   },
+   "pos": {
+    "x": 32.3001,
+    "y": 17.0001,
+    "z": 44.6999,
+    "realm": "nova"
+   },
+   "weapon": null,
+   "sand": {
+    "name": "Sand Power",
+    "held": true,
+    "taught": true,
+    "flux": 21
+   }
+  }
+ }
+]

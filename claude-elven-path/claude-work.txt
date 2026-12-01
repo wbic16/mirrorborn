@@ -43,3 +43,4 @@ EE 1706: EVAL progress: F-GAME-52 done (PARTIAL: 2 crossings hold; Nova-return a
 EVAL-EE1700 COMPLETE claude-elven-path — report at ~/eval-ee1700/work/REPORT.md
 EVAL-R2 COMPLETE claude-elven-path — report at ~/eval-round2/work/REPORT.md
 EVAL-R2-1853 COMPLETE claude-elven-path — report at ~/eval-round2/work182/REPORT-1853.md
+FEEDBACK-HARVEST COMPLETE claude-elven-path — report at ~/feedback-harvest-1/work/REPORT.md

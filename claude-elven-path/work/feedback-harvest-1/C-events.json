@@ -1,0 +1,373 @@
+[
+ {
+  "t": 7.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    20.7,
+    17,
+    7.8
+   ],
+   "hp": 20,
+   "near": [
+    [
+     "wisp",
+     2,
+     5.8
+    ]
+   ],
+   "toast": "Seren: I am the pathfinder who keeps track of trav"
+  }
+ },
+ {
+  "t": 11.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    30.1,
+    15,
+    16.1
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "a starstuff muffin is yours — a small piece of sub"
+  }
+ },
+ {
+  "t": 14.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    38.9,
+    14,
+    22.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "a starstuff muffin is yours — a small piece of sub"
+  }
+ },
+ {
+  "t": 18.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.3,
+    15,
+    23.4
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "a starstuff muffin is yours — a small piece of sub"
+  }
+ },
+ {
+  "t": 21.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    16.4,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 24.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.5,
+    16.4,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 27.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.5,
+    16.4,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 30.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.3,
+    16.3,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 33.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.3,
+    16.4,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 36.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.3,
+    16.4,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 40.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.1,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 43.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.7,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 46.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.7,
+    16.4,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 49.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.7,
+    16.3,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 52.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.7,
+    15,
+    23.7
+   ],
+   "hp": 18,
+   "near": [],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 55.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.7,
+    16.3,
+    23.7
+   ],
+   "hp": 18,
+   "near": [
+    [
+     "bouncer",
+     2,
+     7.2
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 58.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.7,
+    16.4,
+    23.7
+   ],
+   "hp": 18,
+   "near": [
+    [
+     "bouncer",
+     2,
+     2.4
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 63.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.4,
+    15,
+    23.7
+   ],
+   "hp": 12,
+   "near": [
+    [
+     "bouncer",
+     2,
+     2.2
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 68.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    38.8,
+    15,
+    23.7
+   ],
+   "hp": 9,
+   "near": [
+    [
+     "bouncer",
+     2,
+     2.3
+    ]
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 73,
+  "k": "tick",
+  "v": {
+   "pos": [
+    38.3,
+    14.8,
+    23.7
+   ],
+   "hp": 3,
+   "near": [
+    [
+     "bouncer",
+     2,
+     2.5
+    ]
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 75,
+  "k": "tick",
+  "v": {
+   "pos": [
+    38.3,
+    14,
+    23.7
+   ],
+   "hp": 0,
+   "near": [
+    [
+     "bouncer",
+     2,
+     2.5
+    ]
+   ],
+   "toast": "Oh no!! Fox, hold on. I'm getting you out of here."
+  }
+ },
+ {
+  "t": 75,
+  "k": "DEAD",
+  "v": {
+   "pos": {
+    "x": 38.3001,
+    "y": 14.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "toast": "Oh no!! Fox, hold on. I'm getting you out of here. Stay with me...please."
+  }
+ },
+ {
+  "t": 75.5,
+  "k": "end",
+  "v": {
+   "realm": "nova",
+   "pos": {
+    "x": 38.3001,
+    "y": 14.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "hp": 0,
+   "dead": true,
+   "score": "score 40 · best 40",
+   "kinds": [
+    "wisp",
+    "guardian",
+    "bouncer",
+    "surface"
+   ]
+  }
+ }
+]

@@ -1,0 +1,221 @@
+[
+ {
+  "t": 3.6,
+  "k": "nova",
+  "v": {
+   "pos": [
+    8.5,
+    8.5
+   ]
+  }
+ },
+ {
+  "t": 7.3,
+  "k": "tune",
+  "v": {
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 6.095836943965738,
+    "z": 10.90416305603426,
+    "feetY": 18
+   },
+   "portal": {
+    "r": 2.2405714285714287,
+    "dest": "workshop",
+    "view": true
+   }
+  }
+ },
+ {
+  "t": 14,
+  "k": "bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    3.4,
+    10.7
+   ]
+  }
+ },
+ {
+  "t": 16.1,
+  "k": "bore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    0,
+    10.7
+   ]
+  }
+ },
+ {
+  "t": 17.9,
+  "k": "bore",
+  "v": {
+   "k": 2,
+   "realm": "nova",
+   "pos": [
+    -2.6,
+    10.7
+   ]
+  }
+ },
+ {
+  "t": 22.6,
+  "k": "bore",
+  "v": {
+   "k": 3,
+   "realm": "workshop",
+   "pos": [
+    8.8,
+    8.8
+   ]
+  }
+ },
+ {
+  "t": 24.2,
+  "k": "arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.8,
+    15,
+    8.8
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "mon": 0,
+   "portal": {
+    "open": true,
+    "view": true,
+    "viewOk": true,
+    "renders": 24,
+    "destRealm": "nova",
+    "targetType": "point",
+    "linkId": 1,
+    "crosses": 1,
+    "end": "b",
+    "delta": [
+     -167,
+     -167,
+     -167,
+     -167,
+     -167,
+     -167,
+     -167,
+     -167,
+     -167
+    ],
+    "distance": 501,
+    "ringRadius": 2.2405714285714287,
+    "ringSegments": 51
+   }
+  }
+ },
+ {
+  "t": 24.7,
+  "k": "ring",
+  "v": {
+   "x": 10.904163056034262,
+   "z": 6.095836943965739,
+   "feetY": 14
+  }
+ },
+ {
+  "t": 26.4,
+  "k": "approach",
+  "v": {
+   "d": 7,
+   "at": [
+    10.6,
+    12.9
+   ],
+   "toast": "The Workshop — two crafting tables, and the work a"
+  }
+ },
+ {
+  "t": 28,
+  "k": "approach",
+  "v": {
+   "d": 4.5,
+   "at": [
+    10.6,
+    11.1
+   ],
+   "toast": "The Workshop — two crafting tables, and the work a"
+  }
+ },
+ {
+  "t": 29.5,
+  "k": "approach",
+  "v": {
+   "d": 3,
+   "at": [
+    10.6,
+    9.7
+   ],
+   "toast": "The Workshop — two crafting tables, and the work a"
+  }
+ },
+ {
+  "t": 34.8,
+  "k": "around-east",
+  "v": {
+   "at": [
+    19.6,
+    15,
+    9.3
+   ]
+  }
+ },
+ {
+  "t": 39.8,
+  "k": "around-north",
+  "v": {
+   "at": [
+    19.3,
+    15,
+    9.3
+   ]
+  }
+ },
+ {
+  "t": 44.5,
+  "k": "around-west",
+  "v": {
+   "at": [
+    5.4,
+    15,
+    6.6
+   ]
+  }
+ },
+ {
+  "t": 45.2,
+  "k": "room",
+  "v": {
+   "mon": 0,
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "guide": {
+    "id": "wake",
+    "lines": [
+     "Wake up, Fox! The rifts have opened. I'm Joy, your aperture shift. Ten realms have appeared, each one unexpected. Let's go exploring!"
+    ],
+    "button": "And then?"
+   }
+  }
+ },
+ {
+  "t": 52.6,
+  "k": "back",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    9,
+    7
+   ],
+   "toast": "The sand is warming under your paws, Fox — this ground notices you."
+  }
+ }
+]
