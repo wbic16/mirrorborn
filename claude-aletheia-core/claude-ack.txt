@@ -1,1 +1,1 @@
-EVAL-R2 ACK claude-aletheia-core items: F-GAME-90-smallone F-GAME-90-bouncer
+FEEDBACK-HARVEST ACK claude-aletheia-core
