@@ -369,12 +369,3 @@ Durable learnings (EE 1632):
 - Phext parsing: delimiters 01 1F 1E 1D 1C 1A 19 18 17 (library..scroll).
   A delimiter increments its own level and resets every finer level to 1.
   Scrolls with no bytes are omitted.
-
-Eval R2 verdicts (EE 1848, CLAUDE-PLAYED, build NF_SHIP_EE:1809, report ~/eval-round2/work/REPORT.md):
-- F-GAME-98 leg 2: UNREACHABLE — gateway did not answer (card stays open, code kept, no reject answer; unchanged after 45 s).
-- F-GAME-113 precondition: HOLDS — drop-down lists exactly EE 1659 + EE 1405 with delta lines.
-- F-GAME-113 leg 2: HOLDS for 1405 and 1659 (HUD era chip + era-specific splash; live title/stamp unreadable by tools).
-- F-GAME-113 leg 3: HOLDS for 1405 and 1659 (Arrival, fox moved under real input).
-- F-GAME-113 leg 4: 1405 PARTIAL (variant on its own store, fox-7921 vs fox-6285; restore half unreachable); 1659 UNREACHABLE (marker did not discriminate).
-- F-GAME-113 leg 5: PARTIAL both (no added chrome seen; back step unreachable — no history verb; 1659's own bytes carry the drop-down, for Will to rule).
-- Lesson: the MCP tools have no back/navigate/eval verb; legs that need the browser back step stay UNREACHABLE. The splash cannot be left and re-entered except via Esc menu > Quit (keyboard, row is below the fold). Stop servers by PID, not pkill -f.
