@@ -1,0 +1,62 @@
+{
+ "target": [
+  28,
+  34
+ ],
+ "approaches": [
+  {
+   "label": "east",
+   "from": [
+    29.3,
+    34.1
+   ],
+   "start": [
+    26.7,
+    16,
+    31.7
+   ],
+   "atRing": [
+    24.23,
+    15.46,
+    34.38
+   ],
+   "dy": 1.46,
+   "realmAtRing": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     23.3,
+     15,
+     34.97
+    ],
+    "hp": 20,
+    "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+    "rift": [
+     24.3,
+     34.1,
+     14
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 11,
+    "dead": false
+   }
+  }
+ ],
+ "tuner": [
+  26.7,
+  16,
+  31.7
+ ],
+ "rift": [
+  24.3,
+  34.1,
+  14
+ ],
+ "ringCell": [
+  24,
+  34
+ ],
+ "crossed": false
+}

@@ -1,0 +1,62 @@
+{
+ "target": [
+  14,
+  4
+ ],
+ "approaches": [
+  {
+   "label": "east",
+   "from": [
+    16.91,
+    6.09
+   ],
+   "start": [
+    16.28,
+    16,
+    5.66
+   ],
+   "atRing": [
+    11.93,
+    17,
+    6.07
+   ],
+   "dy": 1,
+   "realmAtRing": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     -1.91,
+     17,
+     6.27
+    ],
+    "hp": 20,
+    "toast": "You step back out of the tunnel — the crossing unmade.",
+    "rift": [
+     11.91,
+     6.09,
+     16
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 12,
+    "dead": false
+   }
+  }
+ ],
+ "tuner": [
+  13.8,
+  16.54,
+  4.2
+ ],
+ "rift": [
+  11.91,
+  6.09,
+  16
+ ],
+ "ringCell": [
+  11,
+  6
+ ],
+ "crossed": false
+}

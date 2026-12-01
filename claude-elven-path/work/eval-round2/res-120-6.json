@@ -1,0 +1,63 @@
+{
+ "target": [
+  8.5,
+  8.5
+ ],
+ "approaches": [
+  {
+   "label": "east",
+   "from": [
+    11.1,
+    10.9
+   ],
+   "start": [
+    10.81,
+    18,
+    10.57
+   ],
+   "atRing": [
+    10.3,
+    18.95,
+    10.57
+   ],
+   "dy": 0.95,
+   "realmAtRing": "nova",
+   "crossed": true,
+   "chunk": 3,
+   "after": {
+    "realm": "workshop",
+    "pos": [
+     8.03,
+     15,
+     9.72
+    ],
+    "hp": 20,
+    "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+    "rift": [
+     10.9,
+     6.1,
+     14
+    ],
+    "dest": "nova",
+    "crosses": 1,
+    "nMon": 0,
+    "dead": false
+   }
+  }
+ ],
+ "tuner": [
+  8.5,
+  18,
+  8.5
+ ],
+ "rift": [
+  6.1,
+  10.9,
+  18
+ ],
+ "ringCell": [
+  6,
+  10
+ ],
+ "crossed": true
+}

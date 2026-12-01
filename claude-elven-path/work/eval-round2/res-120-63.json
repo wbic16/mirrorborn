@@ -1,0 +1,141 @@
+{
+ "target": [
+  -22,
+  17.5
+ ],
+ "approaches": [
+  {
+   "label": "north",
+   "from": [
+    -23.87,
+    14.63
+   ],
+   "start": [
+    -23.55,
+    16,
+    15.15
+   ],
+   "atRing": [
+    -23.55,
+    16,
+    16.7
+   ],
+   "dy": 1,
+   "realmAtRing": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     -33.7,
+     18.11,
+     16.7
+    ],
+    "hp": 20,
+    "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+    "rift": [
+     -23.87,
+     19.63,
+     15
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 12,
+    "dead": false
+   }
+  },
+  {
+   "label": "south",
+   "from": [
+    -23.87,
+    24.63
+   ],
+   "start": [
+    -24.58,
+    16,
+    16.7
+   ],
+   "atRing": [
+    -24.49,
+    16.75,
+    16.7
+   ],
+   "dy": 1.75,
+   "realmAtRing": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     -33.7,
+     18.31,
+     16.7
+    ],
+    "hp": 12,
+    "toast": "A spit of dark catches you.",
+    "rift": [
+     -23.87,
+     19.63,
+     15
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 12,
+    "dead": false
+   }
+  },
+  {
+   "label": "west",
+   "from": [
+    -28.87,
+    19.63
+   ],
+   "start": [
+    -27.48,
+    16.14,
+    16.29
+   ],
+   "atRing": [
+    -23.48,
+    16,
+    19.33
+   ],
+   "dy": 1,
+   "realmAtRing": "nova",
+   "crossed": true,
+   "chunk": 1,
+   "after": {
+    "realm": "workshop",
+    "pos": [
+     8.8,
+     15,
+     8.8
+    ],
+    "hp": 1,
+    "toast": "You're safe here — nothing can hurt you at Arrival.",
+    "rift": [
+     10.9,
+     6.1,
+     14
+    ],
+    "dest": "nova",
+    "crosses": 1,
+    "nMon": 1,
+    "dead": false
+   }
+  }
+ ],
+ "tuner": [
+  -21.47,
+  17,
+  17.23
+ ],
+ "rift": [
+  -23.87,
+  19.63,
+  15
+ ],
+ "ringCell": [
+  -24,
+  19
+ ],
+ "crossed": true
+}

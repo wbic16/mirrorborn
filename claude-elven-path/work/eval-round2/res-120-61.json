@@ -1,0 +1,102 @@
+{
+ "target": [
+  8.5,
+  8.5
+ ],
+ "approaches": [
+  {
+   "label": "north",
+   "from": [
+    6.1,
+    5.9
+   ],
+   "start": [
+    6.53,
+    19,
+    6.02
+   ],
+   "atRing": [
+    6.09,
+    20.43,
+    7.7
+   ],
+   "dy": 2.43,
+   "realmAtRing": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     3.3,
+     20,
+     7.7
+    ],
+    "hp": 20,
+    "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+    "rift": [
+     6.1,
+     10.9,
+     18
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 11,
+    "dead": false
+   }
+  },
+  {
+   "label": "south",
+   "from": [
+    6.1,
+    15.9
+   ],
+   "start": [
+    3.3,
+    20,
+    7.7
+   ],
+   "atRing": [
+    6,
+    19,
+    10.91
+   ],
+   "dy": 1,
+   "realmAtRing": "nova",
+   "crossed": true,
+   "chunk": 1,
+   "after": {
+    "realm": "workshop",
+    "pos": [
+     7.15,
+     15,
+     8.8
+    ],
+    "hp": 20,
+    "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+    "rift": [
+     10.9,
+     6.1,
+     14
+    ],
+    "dest": "nova",
+    "crosses": 1,
+    "nMon": 0,
+    "dead": false
+   }
+  }
+ ],
+ "tuner": [
+  8.5,
+  18,
+  8.5
+ ],
+ "rift": [
+  6.1,
+  10.9,
+  18
+ ],
+ "ringCell": [
+  6,
+  10
+ ],
+ "crossed": true
+}

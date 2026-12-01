@@ -41,3 +41,4 @@ Route resolved per operator instruction "continue": cloned wbic16/nova-fox (rout
 EE 1705: EVAL progress: ack written; F-GAME-98 done (PARTIAL: legs 1,3 hold; gateway answer unobservable). Next F-GAME-52. Report draft ~/eval-ee1700/work/REPORT.md
 EE 1706: EVAL progress: F-GAME-52 done (PARTIAL: 2 crossings hold; Nova-return arrival line overwritten +1.5s by telling-door toast). Next: shaft items F-GAME-44/60, CAND-TEL-1/2.
 EVAL-EE1700 COMPLETE claude-elven-path — report at ~/eval-ee1700/work/REPORT.md
+EVAL-R2 COMPLETE claude-elven-path — report at ~/eval-round2/work/REPORT.md

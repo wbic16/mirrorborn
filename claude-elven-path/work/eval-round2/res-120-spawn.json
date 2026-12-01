@@ -1,0 +1,177 @@
+{
+ "label": "f120-spawn",
+ "approaches": [
+  {
+   "axis": [
+    -1,
+    0
+   ],
+   "start": [
+    10.71,
+    18,
+    10.72
+   ],
+   "startRealm": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     10.3,
+     18,
+     10.72
+    ],
+    "hp": 20,
+    "toast": "the Small Sword is yours — a small sword, bright and ready — it reaches a little farther than your bare paw. A weapon. Swung, it hits for 1 at 5.2 blocks — three landed swings fell a glimmer. In hand it strikes with F; swap what the hand holds with Z.",
+    "rift": [
+     6.1,
+     10.9,
+     18
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 11,
+    "dead": false
+   },
+   "ys": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ]
+  },
+  {
+   "axis": [
+    0,
+    1
+   ],
+   "start": [
+    6,
+    19,
+    6.16
+   ],
+   "startRealm": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     6.17,
+     19,
+     7.7
+    ],
+    "hp": 20,
+    "toast": "the Small Sword is yours — a small sword, bright and ready — it reaches a little farther than your bare paw. A weapon. Swung, it hits for 1 at 5.2 blocks — three landed swings fell a glimmer. In hand it strikes with F; swap what the hand holds with Z.",
+    "rift": [
+     6.1,
+     10.9,
+     18
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 11,
+    "dead": false
+   },
+   "ys": [
+    20.41,
+    19,
+    19,
+    19,
+    19
+   ]
+  },
+  {
+   "axis": [
+    1,
+    0
+   ],
+   "start": [
+    3.45,
+    20,
+    7.7
+   ],
+   "startRealm": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     19.7,
+     17,
+     10.7
+    ],
+    "hp": 20,
+    "toast": "Seren: I am the pathfinder who keeps track of travelers overdue for Homecoming. Three travelers have not yet come home, Fox — meet 3 of them, then come back to me.",
+    "rift": [
+     6.1,
+     10.9,
+     18
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 11,
+    "dead": false
+   },
+   "ys": [
+    17,
+    17,
+    17,
+    17,
+    17
+   ]
+  },
+  {
+   "axis": [
+    0,
+    -1
+   ],
+   "start": [
+    17.3,
+    17,
+    10.7
+   ],
+   "startRealm": "nova",
+   "crossed": false,
+   "end": {
+    "realm": "nova",
+    "pos": [
+     8.3,
+     17,
+     -1.7
+    ],
+    "hp": 20,
+    "toast": "You're safe here — nothing can hurt you at Arrival.",
+    "rift": [
+     6.1,
+     10.9,
+     18
+    ],
+    "dest": "workshop",
+    "crosses": 0,
+    "nMon": 12,
+    "dead": false
+   },
+   "ys": [
+    17,
+    18,
+    17,
+    17,
+    17
+   ]
+  }
+ ],
+ "tuner": [
+  8.5,
+  18,
+  8.5
+ ],
+ "rift": {
+  "x": 6.095836943965738,
+  "z": 10.90416305603426,
+  "feetY": 18
+ },
+ "dest": "workshop",
+ "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+ "ringCell": [
+  6,
+  10
+ ]
+}

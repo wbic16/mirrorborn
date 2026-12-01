@@ -1,0 +1,575 @@
+[
+ {
+  "k": "in-workshop",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    9,
+    15,
+    8.71
+   ],
+   "hp": 20,
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "rift": [
+    10.9,
+    6.1,
+    14
+   ],
+   "dest": "nova",
+   "crosses": 1,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "tuner",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    6.11,
+    15,
+    10.39
+   ],
+   "hp": 20,
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "rift": [
+    10.9,
+    6.1,
+    14
+   ],
+   "dest": "nova",
+   "crosses": 1,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "tune149",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    6.11,
+    15,
+    10.39
+   ],
+   "hp": 20,
+   "toast": "A rift opens — a far-off place in this world. Walk through.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false,
+   "portal": {
+    "open": true,
+    "view": true,
+    "viewOk": true,
+    "renders": 41,
+    "destRealm": "workshop",
+    "targetType": "pocket",
+    "linkId": 2,
+    "crosses": 0,
+    "end": "a",
+    "delta": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "distance": 0,
+    "ringRadius": 1,
+    "ringSegments": 24
+   }
+  }
+ },
+ {
+  "k": "atRing",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.23,
+    15,
+    8.28
+   ],
+   "hp": 20,
+   "toast": "A rift opens — a far-off place in this world. Walk through.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis-1,0#0",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    0.83,
+    15,
+    8.28
+   ],
+   "hp": 20,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis-1,0#1",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -4.94,
+    15,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis-1,0#2",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -4.94,
+    15,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis-1,0#3",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -4.94,
+    15,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis-1,0#4",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -4.94,
+    15,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis-1,0#5",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -4.94,
+    15,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis1,0#0",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    9.7,
+    15,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis1,0#1",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    9.7,
+    16.37,
+    8.37
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis1,0#2",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    9.7,
+    16.39,
+    8.43
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis1,0#3",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    10.45,
+    15,
+    9.38
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis1,0#4",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    19.18,
+    15,
+    9.38
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": [
+    8.52,
+    7.99,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis1,0#5",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -30.97,
+    15,
+    -345.46
+   ],
+   "hp": 20,
+   "toast": "Whoa, Fox! This place is entirely new! That tune was powerful.",
+   "rift": [
+    -33.9,
+    -349.1,
+    14
+   ],
+   "dest": "workshop",
+   "crosses": 1,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,-1#0",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.03,
+    15,
+    -318.72
+   ],
+   "hp": 20,
+   "toast": "The rift folds shut — you have wandered beyond its reach.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,-1#1",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.03,
+    15,
+    -309.93
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,-1#2",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.03,
+    15,
+    -301.11
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,-1#3",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -30.95,
+    15,
+    -292.5
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,-1#4",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -30.93,
+    15,
+    -283.85
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,-1#5",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -30.87,
+    15,
+    -274.34
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,1#0",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -30.87,
+    15,
+    -247.77
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,1#1",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -30.73,
+    15,
+    -239.14
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,1#2",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.06,
+    15,
+    -230.46
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,1#3",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.41,
+    15,
+    -221.56
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,1#4",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.41,
+    15,
+    -213.25
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "axis0,1#5",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    -31.49,
+    15,
+    -203.97
+   ],
+   "hp": 20,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "rift": null,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "crossed",
+  "v": null
+ }
+]

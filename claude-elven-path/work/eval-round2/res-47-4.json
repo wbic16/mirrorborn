@@ -1,0 +1,177 @@
+[
+ {
+  "k": "tune168",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    8.5,
+    18,
+    8.5
+   ],
+   "hp": 20,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": [
+    6.1,
+    10.9,
+    18
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 11,
+   "dead": false
+  }
+ },
+ {
+  "k": "cross-to-ring",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    6.29,
+    19,
+    10.71
+   ],
+   "hp": 20,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": [
+    6.1,
+    10.9,
+    18
+   ],
+   "dest": "workshop",
+   "crosses": 0,
+   "nMon": 11,
+   "dead": false
+  }
+ },
+ {
+  "k": "a:arrival",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.49,
+    15,
+    9.56
+   ],
+   "hp": 20,
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "rift": [
+    10.9,
+    6.1,
+    14
+   ],
+   "dest": "nova",
+   "crosses": 1,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "a:arrival+1.5s",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.49,
+    15,
+    9.56
+   ],
+   "hp": 20,
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "rift": [
+    10.9,
+    6.1,
+    14
+   ],
+   "dest": "nova",
+   "crosses": 1,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "a:portal",
+  "v": {
+   "open": true,
+   "view": true,
+   "viewOk": true,
+   "renders": 21,
+   "destRealm": "nova",
+   "targetType": "point",
+   "linkId": 1,
+   "crosses": 1,
+   "end": "b",
+   "delta": [
+    -167,
+    -167,
+    -167,
+    -167,
+    -167,
+    -167,
+    -167,
+    -167,
+    -167
+   ],
+   "distance": 501,
+   "ringRadius": 2.2405714285714287,
+   "ringSegments": 51
+  }
+ },
+ {
+  "k": "a:diag",
+  "v": []
+ },
+ {
+  "k": "b:returnRing",
+  "v": {
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.095836943965739,
+    "feetY": 14
+   },
+   "dest": "nova"
+  }
+ },
+ {
+  "k": "b:atRing",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    10.55,
+    15,
+    6.22
+   ],
+   "hp": 20,
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "rift": [
+    10.9,
+    6.1,
+    14
+   ],
+   "dest": "nova",
+   "crosses": 1,
+   "nMon": 0,
+   "dead": false
+  }
+ },
+ {
+  "k": "b:crossedBack",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    8.91,
+    18,
+    7.33
+   ],
+   "hp": 20,
+   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. The ring home stands before you.",
+   "rift": [
+    6.1,
+    10.9,
+    18
+   ],
+   "dest": "workshop",
+   "crosses": 2,
+   "nMon": 12,
+   "dead": false
+  }
+ }
+]
