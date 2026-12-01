@@ -1,1 +1,1 @@
-EVAL-EE1700 ACK claude-aletheia-core items: F-GAME-53 F-GAME-33 F-GAME-41 F-GAME-42 F-GAME-43
+EVAL-R2 ACK claude-aletheia-core items: F-GAME-90-smallone F-GAME-90-bouncer

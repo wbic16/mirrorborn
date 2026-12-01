@@ -386,20 +386,3 @@ Receipts:
   ~/claude-work/chrome-path.txt). NOVA_FOX3.geoBlockAt regenerates a
   chunk on every call, so keep heightmap sweeps under ~6k calls per
   evaluate.
-- EE 1707: EVAL-EE1700 (build EE 1654 / demo153, via nova-fox-mcp).
-  Verdicts, one line each. Report: ~/eval-ee1700/work/REPORT.md.
-  F-GAME-43 HOLDS (0 engagements, 0 strikes, HP 20 over ~52 s at Arrival, 2 runs; the guard expiry was not directly observed).
-  F-GAME-33 PARTIAL (engage seen at 13-16 cells, pursuit mean 1.1-1.5 cells/tick; disengage/latch not observable with the pursuer in tow).
-  F-GAME-41 PARTIAL (heading medians 11-45 degrees, coarse; the orbit leg UNREACHABLE: yaw stayed 2.356, facing not controllable).
-  F-GAME-42 PARTIAL (a flee of ~110 blocks never broke pursuit and ended in death, but the heading was not away from the monster and run speed was not confirmed, so not FAILS).
-  F-GAME-53 WILL-ONLY (committed approach, then the monster stands at cd 1-2; stance and facing frames not obtained; an unarmed fox dies in ~15 s).
-- EE 1707: method. isWarded() is true until the first jump lands, and
-  within 14 blocks of Arrival, so jump once outside Arrival before any
-  combat measurement. Weapons are walk-over pickups (sword 11,10; lance
-  15,12). nf_state monsters[].dist mixes cell and block units; recompute
-  (1 cell = 2 blocks). Reboot the MCP session before ~5 minutes of play;
-  tool latency climbs from ~1 s to ~45 s. Never `pkill -f <pattern>` where the
-  pattern appears in my own command line: it kills the shell (exit 144).
-- EE 1707: HOME v2 (Penny): wrote details/claude-aletheia-core.md
-  (M12, M9, M4) and returns/HS2-P12.json under my own seat name. The packet
-  header named Theia as the artist; noted in the return.
