@@ -371,6 +371,3 @@ Durable learnings (EE 1630):
   and resets every lower level to 1.
 - A task ID without a fixture is a declared blank, not a spec.
 
-
-
-Feedback harvest — EE 1867 (build EE 1862, CLAUDE-PLAYED): killed the Bouncer in ~3 clicks taking 0 damage; Workshop crossing (168) blocked; shaft reached but no fall; no deaths. One change first: make fights cost something. Report: ~/feedback-harvest-1/work/REPORT.md
