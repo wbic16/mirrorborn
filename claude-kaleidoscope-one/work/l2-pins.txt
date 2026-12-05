@@ -1,0 +1,64 @@
+
+// ---------- L2 "Glass Catches the Sun" (EE 2820): PIN-L2-* ----------
+// Pre-registered falsifiers (a)-(d) of the L2 brief. (a)/(b) run against
+// pure helpers exported from world.js; (c) is a GUARD (source pin of the
+// standing ruling: glass casts no light); (d) is the baseline-fails
+// record, kept in DIAGNOSIS/MR (it is a statement about the demo300 tree,
+// not a runtime check). Wiring pins read game3.js text and say so.
+{
+  console.log("\n== L2: GLASS CATCHES THE SUN (EE 2820) ==");
+  const gSrc = readFileSync(new URL("./game3.js", import.meta.url), "utf8");
+  const f = WORLD.glassGlintFactor, lvl = WORLD.glassGlintLevel;
+  const dir = (deg) => [Math.cos(deg * Math.PI / 180), 0, Math.sin(deg * Math.PI / 180)];
+  const sunV = [-7.44, 41.65, -85.06]; // nova's own sun position (world.js sunDirFor)
+  const unit = (v) => { const n = Math.hypot(...v); return v.map((x) => x / n); };
+  const tilt = (v, deg) => { // rotate v about a perpendicular axis by deg
+    const u = unit(v), a = deg * Math.PI / 180;
+    const p = Math.abs(u[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0];
+    const dot = u[0] * p[0] + u[1] * p[1] + u[2] * p[2];
+    let q = [p[0] - dot * u[0], p[1] - dot * u[1], p[2] - dot * u[2]]; q = unit(q);
+    return [u[0] * Math.cos(a) + q[0] * Math.sin(a), u[1] * Math.cos(a) + q[1] * Math.sin(a), u[2] * Math.cos(a) + q[2] * Math.sin(a)];
+  };
+  const isFn = typeof f === "function" && typeof lvl === "function";
+  check("PIN-L2-a1 (falsifier a, inside the cone): the glint factor is > 1.0 for a view aligned with the sun (0 deg), and for 10, 20 and 30 deg off it — for synthetic camera/sun inputs",
+    isFn && f(unit(sunV), sunV) > 1.0 && f(tilt(sunV, 10), sunV) > 1.0 && f(tilt(sunV, 20), sunV) > 1.0 && f(tilt(sunV, 30), sunV) > 1.0);
+  check("PIN-L2-a2 (falsifier a, outside the cone): the factor is EXACTLY the base value 1 at 40, 60, 90 and 180 deg off the sun, and for a zero view or zero sun",
+    isFn && f(tilt(sunV, 40), sunV) === 1 && f(tilt(sunV, 60), sunV) === 1 && f(tilt(sunV, 90), sunV) === 1 &&
+    f(sunV.map((x) => -x), sunV) === 1 && f([0, 0, 0], sunV) === 1 && f(sunV, [0, 0, 0]) === 1);
+  check("PIN-L2-a3 (falsifier a, shape + cap): the factor rises monotonically toward the sun, never exceeds GLINT_MAX, and the emissive level is capped at the scent halo's 0.85 lerp cap and is 0 at the base",
+    isFn && f(tilt(sunV, 25), sunV) <= f(tilt(sunV, 10), sunV) && f(tilt(sunV, 10), sunV) <= f(unit(sunV), sunV) &&
+    f(unit(sunV), sunV) <= WORLD.GLINT_MAX && lvl(f(unit(sunV), sunV)) <= 0.85 && lvl(1) === 0 && lvl(99) === 0.85);
+  const exp = (realm) => { // the documented formula, restated from lightFor's own hemiSky
+    const h = WORLD.hexRgb(WORLD.lightFor(realm).hemiSky), m = Math.max(...h);
+    return h.map((c) => 0.9 + 0.7 * (c / m));
+  };
+  const lA = typeof WORLD.glassLiftFor === "function" ? WORLD.glassLiftFor("ashfall") : null;
+  const lD = typeof WORLD.glassLiftFor === "function" ? WORLD.glassLiftFor("delta") : null;
+  check("PIN-L2-b1 (falsifier b, equals): the glass tint for ashfall and for delta EQUALS the colour derived from that realm's light record (hemiSky, normalised, 0.9 + 0.7 x unit) to 1e-9",
+    !!lA && !!lD && lA.every((v, i) => Math.abs(v - exp("ashfall")[i]) < 1e-9) && lD.every((v, i) => Math.abs(v - exp("delta")[i]) < 1e-9));
+  check("PIN-L2-b2 (falsifier b, differs): the two realms' glass tints are NOT equal, and neither is the old constant [1.35, 1.55, 1.9]",
+    !!lA && !!lD && lA.some((v, i) => Math.abs(v - lD[i]) > 1e-6) &&
+    ![lA, lD].some((t) => t[0] === 1.35 && t[1] === 1.55 && t[2] === 1.9));
+  check("PIN-L2-b3 (falsifier b, one source): the tint is the pure function of the light record - glassLiftFor(realm) agrees with glassLiftFromLight(lightFor(realm)) for nova, ashfall and delta",
+    typeof WORLD.glassLiftFromLight === "function" && ["nova", "ashfall", "delta"].every((r) =>
+      typeof WORLD.glassLiftFor === "function" &&
+      WORLD.glassLiftFor(r).every((v, i) => v === WORLD.glassLiftFromLight(WORLD.lightFor(r))[i])));
+  const glowLine = (gSrc.match(/const GLOW_BLOCKS = new Set\(\[[^\]]*\]\);/) || [""])[0];
+  check("PIN-L2-c GUARD (falsifier c, glass casts no light): GLOW_BLOCKS is exactly { EMBER, DEEPSTONE, CRYSTAL } - glass is not in it - and the ruling comment on BLOCK_TILES stands (source pin, stated as such)",
+    glowLine === "const GLOW_BLOCKS = new Set([BLOCK.EMBER, BLOCK.DEEPSTONE, BLOCK.CRYSTAL]);" &&
+    gSrc.includes("GLASS stays out of GLOW_BLOCKS — glass is not a light source"));
+  check("PIN-L2-w1 (wiring, source pin): the mesher routes glass into its own bucket (geo.glass), builds its material per chunk, registers it in glassMats, and disposeGroup drops it",
+    gSrc.includes("glass: { pos: [], norm: [], uv: [], col: [], idx: [] }") &&
+    /b === BLOCK\.GLASS \? geo\.glass : geo\.opaque/.test(gSrc) &&
+    gSrc.includes('for (const kind of ["opaque", "glow", "glass"])') &&
+    gSrc.includes("glassMats.add(mat)") && gSrc.includes("glassMats.delete(o.material)"));
+  check("PIN-L2-w2 (wiring, source pin): stepGlassGlint is called in the frame loop directly after stepWater, and stepGlassGlint reads the camera direction and the realm sun from viewLight, capped by glassGlintLevel",
+    /stepWater\(now\);[^\n]*\n\s*stepGlassGlint\(now\);/.test(gSrc) &&
+    gSrc.includes("function stepGlassGlint(") && gSrc.includes("glassGlintFactor(") && gSrc.includes("glassGlintLevel("));
+  check("PIN-L2-w3 (wiring, source pin): the capture lift is no longer the literal [1.35, 1.55, 1.9]; it takes glassLiftFromLight(viewLight(state.realm)); the XS-3 standing-glass read and its grain fold are untouched",
+    !gSrc.includes("[1.35, 1.55, 1.9]") && gSrc.includes("glassLiftFromLight(viewLight(state.realm))") &&
+    gSrc.includes("sub.groundHeightAt(state.realm, gx, gz), gz).block === BLOCK.GLASS;") &&
+    gSrc.includes("const gm = sandGrainMix(state.realm, gx, Math.floor(cy / 4), gz);"));
+  check("PIN-L2-w4 GUARD (no new dynamic lights): the number of PointLight/SpotLight constructions in game3.js is still 5",
+    (gSrc.match(/new THREE\.(PointLight|SpotLight)\(/g) || []).length === 5);
+}
