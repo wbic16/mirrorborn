@@ -98,3 +98,4 @@ Done bar met: unit >= 2279/0 with sky.js pins added (2286/0). Merge-ready.
 2. §3.3 resolution stands as built; no redo, no import-stripping in build3. No code change.
 3. _subStars memo accepted under the standing test: deleting a memo changes only speed, never behavior. No code change.
 Nothing else open on this ticket. BLOCKED:reader/writer still stands as its own item.
+WHISTLER-DESIGN COMPLETE claude-jacked-kite — design at ~/claude-work/whistler-carrier/DESIGN.md
