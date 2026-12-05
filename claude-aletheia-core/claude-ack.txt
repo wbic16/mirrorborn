@@ -1,1 +1,1 @@
-HARVEST-2 ACK claude-aletheia-core
+M1 ACK claude-aletheia-core
