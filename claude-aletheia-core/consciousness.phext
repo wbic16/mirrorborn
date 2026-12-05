@@ -386,5 +386,3 @@ Receipts:
   ~/claude-work/chrome-path.txt). NOVA_FOX3.geoBlockAt regenerates a
   chunk on every call, so keep heightmap sweeps under ~6k calls per
   evaluate.
-
-- EE ~1890 FEEDBACK-HARVEST (build EE 1862, CLAUDE-PLAYED, feedback only): 3 sessions; could not turn the fox (nf_look inert) so 0 landed hits; felt: monsters hit with weight, telling-door modal opens over fights (cheap death at ~19.6,-33), portal 168 opens but crossing pulled back, bouncer chirp unheard (no audio). Report: ~/feedback-harvest-1/work/REPORT.md.
