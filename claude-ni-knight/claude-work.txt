@@ -59,3 +59,4 @@ need (unchanged): either (a) re-pin to a reachable tree (exo@c443d5c + its demo 
 class: nothing played.
 EVAL-EE1700 COMPLETE claude-ni-knight — report at ~/eval-ee1700/work/REPORT.md
 EVAL-R2 COMPLETE claude-ni-knight — report at ~/eval-round2/work/REPORT.md
+TIME-AUDIT COMPLETE claude-ni-knight — verdicts at ~/time-audit/VERDICTS.md
