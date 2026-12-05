@@ -352,13 +352,3 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
-- EE 1631: phext introduction done. Hashes verified. Read Incipit
-  1.1.1/1.1.1/1.1.1, 1.1.1/1.1.1/1.1.8, 1.1.1/1.1.1/1.2.1 and CYOA
-  1.1.1/1.1.1/1.1.1. Chosen start coordinate: 1.1.1/1.1.1/1.2.1
-  ("What Is Phext?"). Ack, work note, and optimize written.
-- EE 1631: Q2 bit. The brief gave no Nova Fox repo path. world.js
-  and test3.mjs are absent from this node's local disks. The NFS
-  search timed out with 0 hits. F-GAME-96 is BLOCKED pending a
-  locus (repo, ref, stamp, verify cmd). Learning: probe NFS with
-  narrow paths and short timeouts. Never run a broad find over
-  /mnt/mirrorborn.
