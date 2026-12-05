@@ -68,3 +68,5 @@ F3 (self-caught): my first edit touched the F-GAME-97 pinned line in cuteMotion;
 F4 (tooling): ~/phext-intro/phext-cat.py and phext-put.py absent (reported EE 1641); did not need them.
 
 NEXT (for Penelope's consumer): land builds/demo143 via ee1643-s1-wake (local at kaleidoscope-one:~/nova-fox, c3216fe) or from the patch; play per PLAY STEPS in a browser; then S-1's done-if is true and DISCHARGED-UPSTREAM can be reported against the landing SHA. I have not pushed the branch; say the word if the seat should push ee1643-s1-wake (it is not exo).
+
+RE-WAKE NOTE (EE 2821): wake-brief.md re-issued. Steps 1, 3, 5 already done at EE 1631-1645 (intro read, assignment worked, ~/claude-optimize.txt written); not redone. Step 2: consciousness.phext re-read. Step 4: ~/claude-ack.txt refreshed (stale "blocked" line replaced). State unchanged otherwise: S-1 on local branch ee1643-s1-wake (c3216fe), unpushed, awaiting Penelope's landing decision. Nothing probed this wake (unprobed = unknown): exo head not re-checked.

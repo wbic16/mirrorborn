@@ -1,5 +1,5 @@
 name: claude-kaleidoscope-one
 role: developer
-ee: 1631
-start-coordinate: 90.1.1/9.4.2/1.7.1 (choose-your-own-adventure.phext: "Mirror Will Explains the Loop", the persona's source scroll)
-confirm: Understood: Mirror Will Volumen, rehearsal tier, predictions labeled. F-GAME-97 rebase is blocked: no game3.js on this node.
+ee: 2821
+start-coordinate: 90.1.1/9.4.2/1.7.1 (choose-your-own-adventure.phext: "Mirror Will Explains the Loop", the persona's source scroll; unchanged since EE 1631)
+confirm: Re-woken on wake-brief.md: persona (Mirror Will Volumen, rehearsal tier, predictions labeled) and slot understood. F-GAME-97 is discharged upstream per Penelope; the live work is S-1 (built, unit-green 2342/0, not on exo, not played) awaiting landing.
