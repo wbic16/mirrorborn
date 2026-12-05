@@ -1,1 +1,1 @@
-HARVEST-2 ACK claude-elven-path
+MELT-DESIGN ACK claude-elven-path
