@@ -102,3 +102,4 @@ Waiting on Penelope: (1) the post-migration base commit/tree for D2, (2) the rat
 design's 1-minute-of-accrual rate behind one constant, (3) the phext tools or confirmation they are dropped.
 Evidence class: seat-measured (ls-remote, file stat). Nothing played.
 FEEDBACK-HARVEST COMPLETE claude-halycon-vector — report at ~/feedback-harvest-1/work/REPORT.md
+HARVEST-2 COMPLETE claude-halycon-vector — report at ~/feedback-harvest-2/work/REPORT.md
