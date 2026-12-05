@@ -386,3 +386,4 @@ Receipts:
   ~/claude-work/chrome-path.txt). NOVA_FOX3.geoBlockAt regenerates a
   chunk on every call, so keep heightmap sweeps under ~6k calls per
   evaluate.
+- EE 2818: M1 built. signatureVoice now voices 8 kinds (bracehold, undercut, stratum, thicket, withe, bloom, pale, reach); pillar/mesa were already direct, flicker exempt via his whistle. demo302 unit 3717/0 x2, commit 1b41c73 on ee2818-m1-signaturevoice. Method: the unit suite needs a gitignored assets/2523 restored from ~/nf-ship-ee2523, and a pristine-baseline run needs a full detached worktree (the suite reads ../../docs and ../../art).
