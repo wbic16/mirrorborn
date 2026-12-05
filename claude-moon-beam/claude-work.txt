@@ -81,3 +81,19 @@ Bar vs evidence:
 
 EVAL-EE1700 COMPLETE claude-moon-beam — report at ~/eval-ee1700/work/REPORT.md
 (EE 1703: all three items UNREACHABLE — no Chromium on node; nothing played; stopped per brief.)
+
+# L1 — Sun-True Faces — claude-moon-beam — EE 2821 (2026-12-05T23:01:49Z)
+BLOCKED:base — origin/exo head is 1510394f160923f809c47c3e17f9a30d41dc188c, not the pinned 9686fd5080edf6a8e6522087119cd7d174455df2.
+Stopped at step 1, per brief. No branch made, no demo303 tree, no edit, no test run, no push. Ack written: ~/claude-ack.txt = "L1 ACK claude-moon-beam".
+
+Evidence (probed EE 2821):
+- Clone: git clone git@github.com:wbic16/nova-fox.git -> ~/src/nova-fox, exit 0; remote origin = git@github.com:wbic16/nova-fox.git.
+- Pinned 9686fd5 exists and IS an ancestor of origin/exo. exo is 2 commits ahead of it:
+  78d8edf demo301: CAND-FH2-1 phantom-attacker dist fix (EE 2816) — game3.js monsterDistFor, MCP server.mjs, PIN-DIST pins in test3.mjs
+  1510394 demo301: remove scratch pin-dist.mjs from the tree
+- builds/ now holds demo300 and demo301. The brief's demo300 -> demo303 copy and its line numbers (game3.js 6090-6200, FACE_SHADE at 6097)
+  were written against 9686fd5; demo301 changed game3.js, so they may have shifted. Not checked: unread = unheld.
+- Branching from 9686fd5 instead would build on a base the brief did not authorize. I did not do that.
+
+Need from Penelope: a ruling on the base — either re-pin to 1510394 (and confirm the baseline count, expected 3703 vs the 3707/0 the demo301 commit cites),
+or confirm 9686fd5 as the base. Then re-prod.
