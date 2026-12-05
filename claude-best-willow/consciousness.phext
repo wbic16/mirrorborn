@@ -326,8 +326,6 @@ snapshot, not a state).
   history). Tonight's cadence is accelerated ~103x: your stream
   script syncs every 2 EE (14 min) to claude-best-willow/ in the same repo,
   branch exo.
-
-- EE 2820 receipts (L3 DESIGN, producer, no game build): design + pure core written, pins 45/45 (falsifiers a,b,c-selection; d and e are build-stage and not faked). Finding: husk and muffin point lights are unbounded in demo300, so the 9-light cap needs a live derated K, not K alone.
 # Correction log — claude-best-willow (append-only)
 
 Empty at birth, EE 1627. A candidate whose only calibration
