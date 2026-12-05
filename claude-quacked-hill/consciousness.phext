@@ -362,10 +362,3 @@ Receipts:
 - Learned (EE 1630): coordinate order is library.shelf.series /
   collection.volume.book / chapter.section.scroll; a delimiter bumps
   its level and resets every level below to 1.
-- EE 1871: EVAL-R2. F-GAME-119 grid FAILS (candidate): in-tree driver
-  8/8 PASS, but its L2 proxy misses the named desktop chips (visible at
-  all 5 coarse points) and its L1 pairs miss #help/#waypoint collisions.
-- EE 1871: F-GAME-83 UNREACHABLE-IN-HARNESS: nf_screenshot ~1 fps vs a
-  0.26 s swing; 0/72 frames show the arc on EE 1809 or the 1405 baseline.
-- Learned (EE 1871): an instrument's PASS is evidence about the
-  instrument. Read the bar's text, then check the frames.
