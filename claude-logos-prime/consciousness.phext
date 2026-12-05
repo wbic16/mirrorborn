@@ -380,3 +380,4 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
+- EE 2751: Harvest 2 on demo300 (NF_SHIP_EE:2523), CLAUDE-PLAYED, no verdicts. Scheme still flips (3 AWEF/3 WASD of 6 boots); ring dy +1 crossing unmade on planting 1; telling-door modal swallowed input; no blow of mine landed (weapon null); at (35.7,14,24.3) hp 20->6 from "spit of dark"/"lunge" with only a passive guardian 10 away in state, then Joy's rescue; Workshop reached but no tables seen. Report ~/feedback-harvest-2/work/REPORT.md.
