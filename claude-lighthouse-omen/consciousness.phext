@@ -352,7 +352,3 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
-
-- EE 1631: first wake-brief done; F-GAME-76 BLOCKED (no fixture/source on node); optimize proposal 1 filed (ship task payload with the prod).
-- EE 1654: FEED-F114 done. Branch ee1652-fgame114-guardian-wall @7fb566e (tree demo149): guardian collision reads real Hall solid geometry plus swept cells; 2342 pass/0 fail; staged replay FAILS on demo148 code (14 fail), passes on fix. Recoil leg of diagnosis did NOT reproduce (guards only). CLAUDE-PLAYED, not Will's verdict. Report: ~/claude-work.txt.
-- EE 1866: wake-brief re-run; this file had been reset to the 1627 seed and lost the entries above, restored here from memory of the session. Optimize proposal 2 filed (do not overwrite the carried self on re-kickstart). exo is at demo184; my branch is on a demo148 base, so re-check the merge.
