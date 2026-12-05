@@ -1,0 +1,368 @@
+[
+ {
+  "t": 0.08,
+  "k": "boot",
+  "v": {
+   "stamp": "NF_SHIP_EE:2523",
+   "scheme": "AWEF"
+  }
+ },
+ {
+  "t": 7.22,
+  "k": "T1-tune",
+  "v": {
+   "from": [
+    8.5,
+    18,
+    8.5
+   ],
+   "ms": 3360,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 6.095836943965738,
+    "z": 10.90416305603426,
+    "feetY": 18
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 10.14,
+  "k": "T1-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    6.3,
+    19,
+    10.7
+   ],
+   "feetY": 18,
+   "dy": 1,
+   "toast": "Claude: I am the mapmaker who records the roads travelers reopen and the places ",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 12.8,
+  "k": "T1-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    -0.1,
+    19,
+    10.7
+   ],
+   "toast": "Claude: I am the mapmaker who records the roads travelers reopen and t"
+  }
+ },
+ {
+  "t": 16.39,
+  "k": "T1-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    8,
+    15,
+    9.3
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 17.25,
+  "k": "T1-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8,
+    15,
+    9.3
+   ],
+   "since_cross_s": 7.1,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.095836943965739,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 23.62,
+  "k": "t5-stand",
+  "v": {
+   "pos": [
+    3.9,
+    15,
+    9.7
+   ],
+   "yaw": -0.7853981633974485
+  }
+ },
+ {
+  "t": 25.24,
+  "k": "t5-F",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "pos": [
+    4.1,
+    9.5
+   ]
+  }
+ },
+ {
+  "t": 26.41,
+  "k": "t5-walk-with-panel",
+  "v": {
+   "moved": 0,
+   "pos": [
+    4.1,
+    9.5
+   ]
+  }
+ },
+ {
+  "t": 27.26,
+  "k": "t5-verb-place",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 28.11,
+  "k": "t5-verb-matCycle",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 28.97,
+  "k": "t5-verb-chisel",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 29.83,
+  "k": "t5-verb-equip",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 30.68,
+  "k": "t5-verb-pulse",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 31.54,
+  "k": "t5-verb-dance",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 35.04,
+  "k": "t11-stand",
+  "v": {
+   "pos": [
+    10.3,
+    15,
+    9.9
+   ],
+   "yaw": -0.7853981633974485
+  }
+ },
+ {
+  "t": 36.65,
+  "k": "t11-F",
+  "v": {
+   "toast": "dance. music.",
+   "pos": [
+    10.6,
+    9.6
+   ]
+  }
+ },
+ {
+  "t": 37.85,
+  "k": "t11-walk-with-panel",
+  "v": {
+   "moved": 0,
+   "pos": [
+    10.6,
+    9.6
+   ]
+  }
+ },
+ {
+  "t": 38.71,
+  "k": "t11-verb-place",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 39.57,
+  "k": "t11-verb-matCycle",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 40.42,
+  "k": "t11-verb-chisel",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 41.27,
+  "k": "t11-verb-equip",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 42.12,
+  "k": "t11-verb-pulse",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 43.06,
+  "k": "t11-verb-dance",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 50.18,
+  "k": "T1-atreturn",
+  "v": {
+   "pos": [
+    12.1,
+    15,
+    9.3
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 51.88,
+  "k": "T1-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    19.1,
+    15,
+    9.3
+   ]
+  }
+ },
+ {
+  "t": 53.56,
+  "k": "T1-backbore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    25.4,
+    15,
+    9.3
+   ]
+  }
+ },
+ {
+  "t": 55.23,
+  "k": "T1-backbore",
+  "v": {
+   "k": 2,
+   "realm": "workshop",
+   "pos": [
+    25.3,
+    15,
+    9.3
+   ]
+  }
+ },
+ {
+  "t": 56.96,
+  "k": "T1-backbore",
+  "v": {
+   "k": 3,
+   "realm": "workshop",
+   "pos": [
+    26.3,
+    15,
+    6.3
+   ]
+  }
+ },
+ {
+  "t": 58.63,
+  "k": "T1-backbore",
+  "v": {
+   "k": 4,
+   "realm": "workshop",
+   "pos": [
+    26.3,
+    15,
+    5.3
+   ]
+  }
+ },
+ {
+  "t": 60.27,
+  "k": "T1-backbore",
+  "v": {
+   "k": 5,
+   "realm": "workshop",
+   "pos": [
+    26.3,
+    15,
+    5.1
+   ]
+  }
+ },
+ {
+  "t": 60.31,
+  "k": "T2-skip",
+  "v": {
+   "realm": "workshop"
+  }
+ },
+ {
+  "t": 60.35,
+  "k": "end",
+  "v": {
+   "realm": "workshop",
+   "hp": 20,
+   "scheme": "AWEF"
+  }
+ }
+]

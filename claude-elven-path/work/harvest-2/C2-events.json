@@ -1,0 +1,470 @@
+[
+ {
+  "t": 0.1,
+  "k": "boot",
+  "v": {
+   "stamp": "NF_SHIP_EE:2523",
+   "scheme": "AWEF"
+  }
+ },
+ {
+  "t": 3.9,
+  "k": "guide-after-click",
+  "v": {
+   "guide": "wake"
+  }
+ },
+ {
+  "t": 7.7,
+  "k": "walk1",
+  "v": {
+   "pos": [
+    16.9,
+    17,
+    11.9
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 10.6,
+  "k": "walk1",
+  "v": {
+   "pos": [
+    24.5,
+    16,
+    18.9
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 12.7,
+  "k": "walk1",
+  "v": {
+   "pos": [
+    29.7,
+    16,
+    24.5
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 14.4,
+  "k": "band-A",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 14.5,
+  "k": "at-bandA",
+  "v": {
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.6999,
+    "realm": "nova"
+   },
+   "y": 14.0001
+  }
+ },
+ {
+  "t": 23.3,
+  "k": "bandA-dwell",
+  "v": {
+   "ms": 8000,
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": []
+  }
+ },
+ {
+  "t": 26,
+  "k": "band-Bpre",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 28.7,
+  "k": "band-Bpre",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 31.3,
+  "k": "band-Bpre",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 34.1,
+  "k": "band-Bpre",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 36.9,
+  "k": "band-Bpre",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 39.6,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 42.3,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 45,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 47.7,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.4
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 50.3,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 18,
+   "near": [
+    [
+     "bouncer",
+     2,
+     7.2,
+     10,
+     1
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 50.4,
+  "k": "at-bandB",
+  "v": {
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.3001,
+    "realm": "nova"
+   }
+  }
+ },
+ {
+  "t": 58.9,
+  "k": "bandB-dwell",
+  "v": {
+   "ms": 8000,
+   "pos": [
+    35.1,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "near": []
+  }
+ },
+ {
+  "t": 65,
+  "k": "shaft",
+  "v": {
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.6999,
+    "realm": "nova"
+   },
+   "realm": "nova",
+   "hp": 18,
+   "arrived": false
+  }
+ },
+ {
+  "t": 66.1,
+  "k": "after-shaft",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 66.8,
+  "k": "after-shaft",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 67.6,
+  "k": "after-shaft",
+  "v": {
+   "k": 2,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 68.3,
+  "k": "after-shaft",
+  "v": {
+   "k": 3,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 69.1,
+  "k": "after-shaft",
+  "v": {
+   "k": 4,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 69.8,
+  "k": "after-shaft",
+  "v": {
+   "k": 5,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 70.6,
+  "k": "after-shaft",
+  "v": {
+   "k": 6,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 71.3,
+  "k": "after-shaft",
+  "v": {
+   "k": 7,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 72.1,
+  "k": "after-shaft",
+  "v": {
+   "k": 8,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 72.9,
+  "k": "after-shaft",
+  "v": {
+   "k": 9,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 18,
+   "toast": "It is done.",
+   "dead": false
+  }
+ },
+ {
+  "t": 72.9,
+  "k": "end",
+  "v": {
+   "realm": "nova",
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.6999,
+    "realm": "nova"
+   },
+   "hp": 18,
+   "dead": false,
+   "sc": "score 140 · best 140",
+   "kinds": [
+    "guardian",
+    "bouncer",
+    "surface"
+   ]
+  }
+ }
+]

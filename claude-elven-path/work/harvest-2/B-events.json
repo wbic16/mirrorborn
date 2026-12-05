@@ -1,0 +1,604 @@
+[
+ {
+  "t": 0.06,
+  "k": "boot",
+  "v": {
+   "stamp": "NF_SHIP_EE:2523",
+   "scheme": "AWEF"
+  }
+ },
+ {
+  "t": 7.25,
+  "k": "T1-tune",
+  "v": {
+   "from": [
+    8.5,
+    18,
+    8.5
+   ],
+   "ms": 3370,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 6.095836943965738,
+    "z": 10.90416305603426,
+    "feetY": 18
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 10.38,
+  "k": "T1-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    5.8,
+    19,
+    11.2
+   ],
+   "feetY": 18,
+   "dy": 1,
+   "toast": "Emi: I am the keeper of the crossing, who introduces newcomers and helps old fri",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 12.85,
+  "k": "T1-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    -0.6,
+    19,
+    11.2
+   ],
+   "toast": "Emi: I am the keeper of the crossing, who introduces newcomers and hel"
+  }
+ },
+ {
+  "t": 16.42,
+  "k": "T1-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    8.2,
+    15,
+    8.6
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 17.29,
+  "k": "T1-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.2,
+    15,
+    8.6
+   ],
+   "since_cross_s": 6.9,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.095836943965739,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 23.2,
+  "k": "t5-stand",
+  "v": {
+   "pos": [
+    6.9,
+    15,
+    6.6
+   ],
+   "yaw": -0.7853981633974485
+  }
+ },
+ {
+  "t": 24.82,
+  "k": "t5-F",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "pos": [
+    7.2,
+    6.4
+   ]
+  }
+ },
+ {
+  "t": 25.94,
+  "k": "t5-walk-with-panel",
+  "v": {
+   "moved": 0,
+   "pos": [
+    7.2,
+    6.4
+   ]
+  }
+ },
+ {
+  "t": 26.8,
+  "k": "t5-verb-place",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 27.68,
+  "k": "t5-verb-matCycle",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 28.54,
+  "k": "t5-verb-chisel",
+  "v": {
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home stands before you.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 29.43,
+  "k": "t5-verb-equip",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 30.28,
+  "k": "t5-verb-pulse",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 31.14,
+  "k": "t5-verb-dance",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 34.47,
+  "k": "t11-stand",
+  "v": {
+   "pos": [
+    13.1,
+    15,
+    6.6
+   ],
+   "yaw": -0.7853981633974485
+  }
+ },
+ {
+  "t": 36.16,
+  "k": "t11-F",
+  "v": {
+   "toast": "dance. music.",
+   "pos": [
+    13.4,
+    6.3
+   ]
+  }
+ },
+ {
+  "t": 37.27,
+  "k": "t11-walk-with-panel",
+  "v": {
+   "moved": 0,
+   "pos": [
+    13.4,
+    6.3
+   ]
+  }
+ },
+ {
+  "t": 38.12,
+  "k": "t11-verb-place",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 38.99,
+  "k": "t11-verb-matCycle",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 39.86,
+  "k": "t11-verb-chisel",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 40.73,
+  "k": "t11-verb-equip",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 41.62,
+  "k": "t11-verb-pulse",
+  "v": {
+   "toast": "Nothing to equip yet — your strike is your own.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 42.48,
+  "k": "t11-verb-dance",
+  "v": {
+   "toast": "dance. music.",
+   "boardOpen": false
+  }
+ },
+ {
+  "t": 45.13,
+  "k": "T1-atreturn",
+  "v": {
+   "pos": [
+    10.9,
+    15,
+    6.3
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 46.78,
+  "k": "T1-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    17.6,
+    15,
+    6.3
+   ]
+  }
+ },
+ {
+  "t": 49.96,
+  "k": "T1-backbore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    9.5,
+    18,
+    8.2
+   ]
+  }
+ },
+ {
+  "t": 49.96,
+  "k": "T1-back",
+  "v": {
+   "realm": "nova",
+   "s": 4.8,
+   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. T"
+  }
+ },
+ {
+  "t": 54.24,
+  "k": "T2-tune",
+  "v": {
+   "from": [
+    9.5,
+    18,
+    8.2
+   ],
+   "ms": 3400,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 7.098852095867388,
+    "z": 10.60717820793591,
+    "feetY": 18
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 57.35,
+  "k": "T2-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    7.4,
+    19,
+    10.3
+   ],
+   "feetY": 18,
+   "dy": 1,
+   "toast": "You step back out of the tunnel — the crossing unmade.",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 59.09,
+  "k": "T2-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    0.5,
+    19,
+    10.3
+   ],
+   "toast": "You step back out of the tunnel — the crossing unmade."
+  }
+ },
+ {
+  "t": 60.83,
+  "k": "T2-bore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    -5.6,
+    19,
+    10.3
+   ],
+   "toast": "You step back out of the tunnel — the crossing unmade."
+  }
+ },
+ {
+  "t": 62.46,
+  "k": "T2-bore",
+  "v": {
+   "k": 2,
+   "realm": "nova",
+   "pos": [
+    -7.7,
+    19,
+    10.3
+   ],
+   "toast": "You're safe here — nothing can hurt you at Arrival."
+  }
+ },
+ {
+  "t": 64.16,
+  "k": "T2-bore",
+  "v": {
+   "k": 3,
+   "realm": "nova",
+   "pos": [
+    -7.7,
+    19,
+    10.3
+   ],
+   "toast": "You're safe here — nothing can hurt you at Arrival."
+  }
+ },
+ {
+  "t": 65.87,
+  "k": "T2-bore",
+  "v": {
+   "k": 4,
+   "realm": "nova",
+   "pos": [
+    -7.7,
+    19,
+    10.3
+   ],
+   "toast": "You're safe here — nothing can hurt you at Arrival."
+  }
+ },
+ {
+  "t": 67.56,
+  "k": "T2-bore",
+  "v": {
+   "k": 5,
+   "realm": "nova",
+   "pos": [
+    -7.7,
+    19.1,
+    10.3
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 68.41,
+  "k": "T2-arrived",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    -7.7,
+    19,
+    10.3
+   ],
+   "since_cross_s": 11.1,
+   "rift": {
+    "x": 7.098852095867388,
+    "z": 10.60717820793591,
+    "feetY": 18
+   },
+   "toast": "It lunges — and connects.",
+   "mon": 12
+  }
+ },
+ {
+  "t": 76.22,
+  "k": "T3-tune",
+  "v": {
+   "from": [
+    3.6,
+    19,
+    11.7
+   ],
+   "ms": 3500,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 1.2122879032968172,
+    "z": 14.10406305603426,
+    "feetY": 17
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 79.02,
+  "k": "T3-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    0.9,
+    18,
+    14.4
+   ],
+   "feetY": 17,
+   "dy": 1,
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the sand wher",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 80.82,
+  "k": "T3-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    -6.3,
+    18,
+    14.2
+   ],
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the"
+  }
+ },
+ {
+  "t": 81.46,
+  "k": "T3-bore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    -8.3,
+    18,
+    14.2
+   ],
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the"
+  }
+ },
+ {
+  "t": 81.59,
+  "k": "T3-bore",
+  "v": {
+   "k": 2,
+   "realm": "nova",
+   "pos": [
+    -8.3,
+    18,
+    14.2
+   ],
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the"
+  }
+ },
+ {
+  "t": 81.71,
+  "k": "T3-bore",
+  "v": {
+   "k": 3,
+   "realm": "nova",
+   "pos": [
+    -8.3,
+    18,
+    14.2
+   ],
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the"
+  }
+ },
+ {
+  "t": 81.85,
+  "k": "T3-bore",
+  "v": {
+   "k": 4,
+   "realm": "nova",
+   "pos": [
+    -8.3,
+    18,
+    14.2
+   ],
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the"
+  }
+ },
+ {
+  "t": 81.95,
+  "k": "T3-bore",
+  "v": {
+   "k": 5,
+   "realm": "nova",
+   "pos": [
+    -8.3,
+    18,
+    14.2
+   ],
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the"
+  }
+ },
+ {
+  "t": 82.8,
+  "k": "T3-arrived",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    -8.3,
+    18,
+    14.2
+   ],
+   "since_cross_s": 3.8,
+   "rift": {
+    "x": 1.2122879032968172,
+    "z": 14.10406305603426,
+    "feetY": 17
+   },
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the sand wher",
+   "mon": 12
+  }
+ },
+ {
+  "t": 82.85,
+  "k": "end",
+  "v": {
+   "realm": "nova",
+   "hp": 17,
+   "scheme": "AWEF"
+  }
+ }
+]

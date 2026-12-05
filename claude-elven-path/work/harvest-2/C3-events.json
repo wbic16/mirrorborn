@@ -1,0 +1,1966 @@
+[
+ {
+  "t": 0.1,
+  "k": "boot",
+  "v": {
+   "stamp": "NF_SHIP_EE:2523",
+   "scheme": "WASD"
+  }
+ },
+ {
+  "t": 6.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    18.4,
+    17,
+    8.5
+   ],
+   "hp": 20,
+   "near": [
+    [
+     "wisp",
+     2,
+     5.1,
+     0,
+     0
+    ]
+   ],
+   "toast": "The telling door. Leave an idea for the "
+  }
+ },
+ {
+  "t": 9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    26.9,
+    15,
+    12.9
+   ],
+   "hp": 20,
+   "near": [
+    [
+     "wisp",
+     2,
+     7.4,
+     0,
+     0
+    ]
+   ],
+   "toast": "The telling door. Leave an idea for the "
+  }
+ },
+ {
+  "t": 11.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    32.7,
+    14.3,
+    18.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "a starstuff muffin is yours — a small pi"
+  }
+ },
+ {
+  "t": 14.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.2,
+    14,
+    22.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 17,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 19.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15.5,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 22.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 25,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 27.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 30.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15.6,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 32.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 35.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 38,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 40.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 43.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 45.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15.7,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 48.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.4,
+    15,
+    23.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "dance. music."
+  }
+ },
+ {
+  "t": 51.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    40.2,
+    15,
+    23.7
+   ],
+   "hp": 18,
+   "near": [
+    [
+     "bouncer",
+     2,
+     6.4,
+     11,
+     1
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 51.2,
+  "k": "HIT",
+  "v": {
+   "hp": [
+    20,
+    18
+   ],
+   "pos": {
+    "x": 40.1963285569649,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "toast": "A spit of dark catches you.",
+   "near": [
+    [
+     "bouncer",
+     5,
+     6.4,
+     11,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "t": 53.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.9,
+    15,
+    23.7
+   ],
+   "hp": 18,
+   "near": [
+    [
+     "bouncer",
+     2,
+     1.5,
+     16,
+     1
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 55.5,
+  "k": "strike",
+  "v": {
+   "k": "bouncer",
+   "d": 1.5
+  }
+ },
+ {
+  "t": 58.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    48.8,
+    14.3,
+    23.7
+   ],
+   "hp": 11,
+   "near": [
+    [
+     "bouncer",
+     2,
+     3.3,
+     23,
+     2
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 58.5,
+  "k": "HIT",
+  "v": {
+   "hp": [
+    18,
+    11
+   ],
+   "pos": {
+    "x": 48.797555550121814,
+    "y": 14.310099999999998,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "toast": "A spit of dark catches you.",
+   "near": [
+    [
+     "bouncer",
+     5,
+     3.3,
+     23,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "t": 60.1,
+  "k": "strike",
+  "v": {
+   "k": "bouncer",
+   "d": 3.3
+  }
+ },
+ {
+  "t": 62.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.8,
+    14,
+    23.7
+   ],
+   "hp": 8,
+   "near": [
+    [
+     "bouncer",
+     2,
+     0.4,
+     29,
+     2
+    ]
+   ],
+   "toast": "It lunges — and connects."
+  }
+ },
+ {
+  "t": 62.7,
+  "k": "HIT",
+  "v": {
+   "hp": [
+    11,
+    8
+   ],
+   "pos": {
+    "x": 49.79377257043976,
+    "y": 14.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "toast": "It lunges — and connects.",
+   "near": [
+    [
+     "bouncer",
+     5,
+     0.4,
+     29,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "t": 64.4,
+  "k": "strike",
+  "v": {
+   "k": "bouncer",
+   "d": 0.4
+  }
+ },
+ {
+  "t": 67.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.9,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 67.1,
+  "k": "HIT",
+  "v": {
+   "hp": [
+    8,
+    5
+   ],
+   "pos": {
+    "x": 49.92946936828866,
+    "y": 14.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "toast": "The fight's flux is yours now, Fox — that is your Sand Power. Melt the sand where you stand: it will flow, and pool, and hold you. [\\]",
+   "near": []
+  }
+ },
+ {
+  "t": 69.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.1,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 72.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 75.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 77.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14.5,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 80.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 82.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 85.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 88.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 90.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 93.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 96,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.6,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 98.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.3,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 101.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.1,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 103.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.1,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 106.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.1,
+    14.1,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — tha"
+  }
+ },
+ {
+  "t": 109.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47.3,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 111.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47.3,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 114.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    44.4,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 117,
+  "k": "tick",
+  "v": {
+   "pos": [
+    44.4,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 119.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 122.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 125,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 127.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 130.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 132.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 135.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 138.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    39.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 140.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.3,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 143.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 146.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 148.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 151.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 154.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 156.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15.6,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 159.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 162,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 164.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 167.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 169.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 172.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 175.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 177.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    40.5,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 180.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    40.3,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 183.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    40.4,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 185.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.1,
+    16.5,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 188.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 191.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.9,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 193.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.9,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 196.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    41.9,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 199.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 201.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    42.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 204.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    44.6,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 207,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.9,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 209.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47.6,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 212.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47.6,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 214.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47.6,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 217.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47.9,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 220.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    47,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 222.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 225.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    49.9,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 228.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.1,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 230.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 233.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 236.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 238.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 241.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 244.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 246.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 249.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 252.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 254.8,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 257.5,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 260.2,
+  "k": "tick",
+  "v": {
+   "pos": [
+    50.2,
+    14,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 262.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    51.9,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 265.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 268.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 270.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 273.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 276,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 278.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 281.4,
+  "k": "tick",
+  "v": {
+   "pos": [
+    43.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 284,
+  "k": "tick",
+  "v": {
+   "pos": [
+    45.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 286.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    45.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 289.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    45.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 292.1,
+  "k": "tick",
+  "v": {
+   "pos": [
+    45.1,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 294.7,
+  "k": "tick",
+  "v": {
+   "pos": [
+    45.2,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 297.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 299.9,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 302.6,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 305.3,
+  "k": "tick",
+  "v": {
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "near": [],
+   "toast": "Joy — the dial speaks Morse. S is ... — "
+  }
+ },
+ {
+  "t": 306,
+  "k": "after",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 306.7,
+  "k": "after",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 307.3,
+  "k": "after",
+  "v": {
+   "k": 2,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 308,
+  "k": "after",
+  "v": {
+   "k": 3,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 308.7,
+  "k": "after",
+  "v": {
+   "k": 4,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 309.4,
+  "k": "after",
+  "v": {
+   "k": 5,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 310,
+  "k": "after",
+  "v": {
+   "k": 6,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 310.7,
+  "k": "after",
+  "v": {
+   "k": 7,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 311.4,
+  "k": "after",
+  "v": {
+   "k": 8,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 312,
+  "k": "after",
+  "v": {
+   "k": 9,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 312.7,
+  "k": "after",
+  "v": {
+   "k": 10,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 313.4,
+  "k": "after",
+  "v": {
+   "k": 11,
+   "realm": "nova",
+   "pos": [
+    46.8,
+    15,
+    23.7
+   ],
+   "hp": 5,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you're ready.",
+   "dead": false,
+   "mon": 12
+  }
+ },
+ {
+  "t": 313.5,
+  "k": "end",
+  "v": {
+   "realm": "nova",
+   "pos": {
+    "x": 46.824239833102055,
+    "y": 15.0001,
+    "z": 23.6999,
+    "realm": "nova"
+   },
+   "hp": 5,
+   "dead": false,
+   "sc": "score 90 · best 90"
+  }
+ }
+]

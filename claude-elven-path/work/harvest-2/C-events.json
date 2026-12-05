@@ -1,0 +1,423 @@
+[
+ {
+  "t": 0.1,
+  "k": "boot",
+  "v": {
+   "stamp": "NF_SHIP_EE:2523",
+   "scheme": "AWEF"
+  }
+ },
+ {
+  "t": 7.7,
+  "k": "walk1",
+  "v": {
+   "pos": [
+    16.8,
+    17,
+    11.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 10.4,
+  "k": "walk1",
+  "v": {
+   "pos": [
+    23.3,
+    16,
+    18
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 12.7,
+  "k": "walk1",
+  "v": {
+   "pos": [
+    29.7,
+    16,
+    24.4
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 14.4,
+  "k": "band-A",
+  "v": {
+   "pos": [
+    35.6,
+    14,
+    24.5
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 14.4,
+  "k": "at-bandA",
+  "v": {
+   "pos": {
+    "x": 35.57561169621325,
+    "y": 14.0001,
+    "z": 24.4897925487023,
+    "realm": "nova"
+   },
+   "y": 14.0001
+  }
+ },
+ {
+  "t": 23.2,
+  "k": "bandA-dwell",
+  "v": {
+   "ms": 8000,
+   "pos": [
+    35.6,
+    14,
+    24.5
+   ],
+   "hp": 20,
+   "near": []
+  }
+ },
+ {
+  "t": 25.9,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 28.7,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 31.3,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 33.9,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 36.7,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 39.3,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 42,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 44.8,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 47.4,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14,
+    24.7
+   ],
+   "hp": 20,
+   "near": [],
+   "toast": "The fight's flux is yours now, Fox — that is your "
+  }
+ },
+ {
+  "t": 50.1,
+  "k": "band-B",
+  "v": {
+   "pos": [
+    35.7,
+    14.1,
+    24.3
+   ],
+   "hp": 18,
+   "near": [
+    [
+     "bouncer",
+     2,
+     7.2,
+     10,
+     1
+    ]
+   ],
+   "toast": "A spit of dark catches you."
+  }
+ },
+ {
+  "t": 50.2,
+  "k": "at-bandB",
+  "v": {
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.3001,
+    "realm": "nova"
+   }
+  }
+ },
+ {
+  "t": 55.2,
+  "k": "bandB-HIT",
+  "v": {
+   "hp": [
+    18,
+    15
+   ],
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "toast": "It lunges — and connects.",
+   "near": [
+    [
+     "bouncer",
+     5,
+     3.2,
+     18,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "t": 57.4,
+  "k": "bandB-HIT",
+  "v": {
+   "hp": [
+    15,
+    12
+   ],
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "toast": "A spit of dark catches you.",
+   "near": [
+    [
+     "bouncer",
+     5,
+     3.2,
+     21,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "t": 59.1,
+  "k": "bandB-dwell",
+  "v": {
+   "ms": 8000,
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 12,
+   "near": [
+    [
+     "bouncer",
+     3.2,
+     24
+    ]
+   ]
+  }
+ },
+ {
+  "t": 65.3,
+  "k": "shaft",
+  "v": {
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.3001,
+    "realm": "nova"
+   },
+   "realm": "nova",
+   "hp": 6,
+   "arrived": false
+  }
+ },
+ {
+  "t": 66.5,
+  "k": "after-shaft",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 6,
+   "toast": "A spit of dark catches you.",
+   "dead": false
+  }
+ },
+ {
+  "t": 67.3,
+  "k": "after-shaft",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 3,
+   "toast": "It lunges — and connects.",
+   "dead": false
+  }
+ },
+ {
+  "t": 68,
+  "k": "after-shaft",
+  "v": {
+   "k": 2,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 3,
+   "toast": "It lunges — and connects.",
+   "dead": false
+  }
+ },
+ {
+  "t": 68.8,
+  "k": "after-shaft",
+  "v": {
+   "k": 3,
+   "realm": "nova",
+   "pos": [
+    35.7,
+    14,
+    24.3
+   ],
+   "hp": 0,
+   "toast": "Oh no!! Fox, hold on. I'm getting you out of here. Stay with me...please.",
+   "dead": true
+  }
+ },
+ {
+  "t": 68.9,
+  "k": "end",
+  "v": {
+   "realm": "nova",
+   "pos": {
+    "x": 35.6999,
+    "y": 14.0001,
+    "z": 24.3001,
+    "realm": "nova"
+   },
+   "hp": 0,
+   "dead": true,
+   "sc": "score 90 · best 90",
+   "kinds": [
+    "guardian",
+    "bouncer",
+    "surface"
+   ]
+  }
+ }
+]

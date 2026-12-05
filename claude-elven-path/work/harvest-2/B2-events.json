@@ -1,0 +1,740 @@
+[
+ {
+  "t": 0.06,
+  "k": "boot",
+  "v": {
+   "stamp": "NF_SHIP_EE:2523",
+   "scheme": "AWEF"
+  }
+ },
+ {
+  "t": 7.2,
+  "k": "T1-tune",
+  "v": {
+   "from": [
+    8.5,
+    18,
+    8.5
+   ],
+   "ms": 3370,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 6.095836943965738,
+    "z": 10.90416305603426,
+    "feetY": 18
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 10.32,
+  "k": "T1-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    6.1,
+    19,
+    10.9
+   ],
+   "feetY": 18,
+   "dy": 1,
+   "toast": "Emi: I am the keeper of the crossing, who introduces newcomers and helps old fri",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 12.85,
+  "k": "T1-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    -0.7,
+    19,
+    10.9
+   ],
+   "toast": "Emi: I am the keeper of the crossing, who introduces newcomers and hel"
+  }
+ },
+ {
+  "t": 16.39,
+  "k": "T1-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    7.8,
+    15,
+    8.9
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 17.24,
+  "k": "T1-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    7.8,
+    15,
+    8.9
+   ],
+   "since_cross_s": 6.9,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.095836943965739,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 23.9,
+  "k": "t5-walk-into",
+  "v": {
+   "target": [
+    5.5,
+    8.5
+   ],
+   "pos": [
+    5.3,
+    16,
+    8.6
+   ],
+   "d": 0.2
+  }
+ },
+ {
+  "t": 25.51,
+  "k": "t5-jump",
+  "v": {
+   "y": 16
+  }
+ },
+ {
+  "t": 36.47,
+  "k": "t11-walk-into",
+  "v": {
+   "target": [
+    11.5,
+    8.5
+   ],
+   "pos": [
+    9.7,
+    15,
+    9.1
+   ],
+   "d": 1.9
+  }
+ },
+ {
+  "t": 38.07,
+  "k": "t11-jump",
+  "v": {
+   "y": 15
+  }
+ },
+ {
+  "t": 39.32,
+  "k": "T1-atreturn",
+  "v": {
+   "pos": [
+    10.5,
+    15,
+    6.1
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 41.04,
+  "k": "T1-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    17.6,
+    15,
+    6.1
+   ]
+  }
+ },
+ {
+  "t": 44.38,
+  "k": "T1-backbore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    8.1,
+    19,
+    8.4
+   ]
+  }
+ },
+ {
+  "t": 44.38,
+  "k": "T1-back",
+  "v": {
+   "realm": "nova",
+   "s": 5.1,
+   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. T"
+  }
+ },
+ {
+  "t": 48.71,
+  "k": "T2-tune",
+  "v": {
+   "from": [
+    8.1,
+    19,
+    8.4
+   ],
+   "ms": 3460,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 5.672000267992384,
+    "z": 10.808566396856316,
+    "feetY": 18
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 51.74,
+  "k": "T2-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    5.5,
+    19,
+    10.7
+   ],
+   "feetY": 18,
+   "dy": 1,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 53.53,
+  "k": "T2-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    -0.9,
+    19,
+    10.7
+   ],
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through."
+  }
+ },
+ {
+  "t": 56.62,
+  "k": "T2-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    8.2,
+    15,
+    9.1
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 57.51,
+  "k": "T2-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.2,
+    15,
+    9.1
+   ],
+   "since_cross_s": 5.8,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.09583694396574,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 59.4,
+  "k": "T2-atreturn",
+  "v": {
+   "pos": [
+    10.9,
+    15,
+    6.4
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 61.01,
+  "k": "T2-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    17.4,
+    15,
+    6.5
+   ]
+  }
+ },
+ {
+  "t": 63.66,
+  "k": "T2-backbore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    9,
+    18,
+    7.2
+   ]
+  }
+ },
+ {
+  "t": 63.66,
+  "k": "T2-back",
+  "v": {
+   "realm": "nova",
+   "s": 4.3,
+   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. T"
+  }
+ },
+ {
+  "t": 71.51,
+  "k": "T3-tune",
+  "v": {
+   "from": [
+    16.5,
+    17,
+    13
+   ],
+   "ms": 3690,
+   "toast": "You're safe here — nothing can hurt you at Arrival.",
+   "rift": {
+    "x": 14.07883963733565,
+    "z": 15.357313112966727,
+    "feetY": 16
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 75.01,
+  "k": "T3-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    13.7,
+    17,
+    15.3
+   ],
+   "feetY": 16,
+   "dy": 1,
+   "toast": "Joy — the dial speaks Morse. S is ... — three short taps. Key it back when you'r",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 76.79,
+  "k": "T3-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    6.9,
+    17,
+    15.3
+   ],
+   "toast": "It is done."
+  }
+ },
+ {
+  "t": 80.42,
+  "k": "T3-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    7.4,
+    15,
+    8.9
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 81.27,
+  "k": "T3-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    7.4,
+    15,
+    8.9
+   ],
+   "since_cross_s": 6.3,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.09583694396574,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 83.53,
+  "k": "T3-atreturn",
+  "v": {
+   "pos": [
+    10.8,
+    15,
+    5.9
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 85.26,
+  "k": "T3-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    17.9,
+    15,
+    5.9
+   ]
+  }
+ },
+ {
+  "t": 88.16,
+  "k": "T3-backbore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    16.7,
+    17,
+    12.4
+   ]
+  }
+ },
+ {
+  "t": 88.16,
+  "k": "T3-back",
+  "v": {
+   "realm": "nova",
+   "s": 4.6,
+   "toast": "You're safe here — nothing can hurt you at Arrival."
+  }
+ },
+ {
+  "t": 92.9,
+  "k": "T4-tune",
+  "v": {
+   "from": [
+    16.7,
+    17,
+    12.4
+   ],
+   "ms": 3610,
+   "toast": "It is done.",
+   "rift": {
+    "x": 14.324869941138951,
+    "z": 14.763343416770027,
+    "feetY": 16
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 96.9,
+  "k": "T4-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    14.1,
+    17,
+    15
+   ],
+   "feetY": 16,
+   "dy": 1,
+   "toast": "It is done.",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 98.6,
+  "k": "T4-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    7.9,
+    17,
+    15
+   ],
+   "toast": "It is done."
+  }
+ },
+ {
+  "t": 102.53,
+  "k": "T4-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    7.8,
+    15,
+    9
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 103.38,
+  "k": "T4-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    7.8,
+    15,
+    9
+   ],
+   "since_cross_s": 6.5,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.09583694396574,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 105.57,
+  "k": "T4-atreturn",
+  "v": {
+   "pos": [
+    10.9,
+    15,
+    5.8
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 107.27,
+  "k": "T4-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    18.1,
+    15,
+    5.8
+   ]
+  }
+ },
+ {
+  "t": 110.1,
+  "k": "T4-backbore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    16.6,
+    17,
+    12.7
+   ]
+  }
+ },
+ {
+  "t": 110.1,
+  "k": "T4-back",
+  "v": {
+   "realm": "nova",
+   "s": 4.5,
+   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. T"
+  }
+ },
+ {
+  "t": 117.36,
+  "k": "T5-tune",
+  "v": {
+   "from": [
+    24.2,
+    16,
+    18.3
+   ],
+   "ms": 3440,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "rift": {
+    "x": 21.757550520923637,
+    "z": 20.691435344260768,
+    "feetY": 15
+   },
+   "dest": "workshop",
+   "viewOk": true
+  }
+ },
+ {
+  "t": 120.32,
+  "k": "T5-cross1",
+  "v": {
+   "realm": "nova",
+   "pos": [
+    21.9,
+    16,
+    20.5
+   ],
+   "feetY": 15,
+   "dy": 1,
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through.",
+   "portal": {
+    "crosses": 0,
+    "dest": "workshop"
+   }
+  }
+ },
+ {
+  "t": 122.25,
+  "k": "T5-bore",
+  "v": {
+   "k": 0,
+   "realm": "nova",
+   "pos": [
+    15.5,
+    16,
+    20.5
+   ],
+   "toast": "A rift opens — The Workshop waits beyond it. Walk through."
+  }
+ },
+ {
+  "t": 125.91,
+  "k": "T5-bore",
+  "v": {
+   "k": 1,
+   "realm": "workshop",
+   "pos": [
+    8.1,
+    15,
+    8.8
+   ],
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The r"
+  }
+ },
+ {
+  "t": 126.84,
+  "k": "T5-arrived",
+  "v": {
+   "realm": "workshop",
+   "pos": [
+    8.1,
+    15,
+    8.8
+   ],
+   "since_cross_s": 6.5,
+   "rift": {
+    "x": 10.904163056034262,
+    "z": 6.09583694396574,
+    "feetY": 14
+   },
+   "toast": "The Workshop — two crafting tables, and the work as you left it. The ring home s",
+   "mon": 0
+  }
+ },
+ {
+  "t": 128.93,
+  "k": "T5-atreturn",
+  "v": {
+   "pos": [
+    10.8,
+    15,
+    6.1
+   ],
+   "feetY": 14,
+   "dy": 1
+  }
+ },
+ {
+  "t": 130.59,
+  "k": "T5-backbore",
+  "v": {
+   "k": 0,
+   "realm": "workshop",
+   "pos": [
+    17.7,
+    15,
+    6.1
+   ]
+  }
+ },
+ {
+  "t": 133.37,
+  "k": "T5-backbore",
+  "v": {
+   "k": 1,
+   "realm": "nova",
+   "pos": [
+    23.7,
+    16,
+    17.6
+   ]
+  }
+ },
+ {
+  "t": 133.37,
+  "k": "T5-back",
+  "v": {
+   "realm": "nova",
+   "s": 4.4,
+   "toast": "Nova Prime! Home Base and safety. The monsters cannot find you here. T"
+  }
+ },
+ {
+  "t": 134.26,
+  "k": "end",
+  "v": {
+   "realm": "nova",
+   "hp": 20,
+   "scheme": "AWEF"
+  }
+ }
+]

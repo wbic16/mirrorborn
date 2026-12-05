@@ -1,0 +1,105 @@
+{
+ "item": "boot",
+ "build": "demo300 NF_SHIP_EE:2523",
+ "calls": [
+  {
+   "t": 0,
+   "ms": 51,
+   "method": "initialize",
+   "params": {
+    "protocolVersion": "2024-11-05",
+    "capabilities": {},
+    "clientInfo": {
+     "name": "nf-h2",
+     "version": "0"
+    }
+   },
+   "result": {
+    "protocolVersion": "2024-11-05",
+    "capabilities": {
+     "tools": {}
+    },
+    "serverInfo": {
+     "name": "nova-fox-mcp",
+     "version": "0.2.0"
+    }
+   },
+   "error": null
+  },
+  {
+   "t": 51,
+   "ms": 28123,
+   "method": "tools/call",
+   "params": {
+    "name": "nf_boot",
+    "arguments": {
+     "target": "/home/wbic16/feedback-harvest-2/build",
+     "form": "full"
+    }
+   },
+   "result": {
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"stamp\":\"NF_SHIP_EE:2523\",\"realm\":\"nova\",\"pos\":{\"x\":8.5,\"y\":18.0001,\"z\":8.5,\"realm\":\"nova\"},\"yaw\":2.356194490192345,\"pitch\":-0.05,\"hp\":20,\"dead\":false,\"weapon\":null,\"splash\":true,\"introOpen\":false,\"scheme\":\"WASD\",\"eco\":{\"tokens\":0,\"credits\":0},\"sand\":{\"name\":\"Sand Power\",\"held\":false,\"taught\":false,\"flux\":0},\"scoreline\":\"score 0 · best 0\",\"questline\":\"\",\"objective\":\"Objective: listen to Joy\",\"toast\":\"The sand is warming under your paws, Fox — this ground notices you.\",\"authprompt\":\"block\",\"authNote\":\"the gateway hasn't answered — you can still play free, and a code you enter will be presented when it does.\",\"boardOpen\":false,\"rift\":null,\"portal\":{\"open\":false},\"guide\":{\"id\":\"wake\",\"lines\":[\"Wake up, Fox! The rifts have opened. I'm Joy, your aperture shift. Ten realms have appeared, each one unexpected. Let's go exploring!\"],\"button\":\"And then?\"},\"monsters\":[{\"id\":11,\"kind\":\"wisp\",\"hp\":2,\"gx\":9,\"gy\":6,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":2.5},{\"id\":5,\"kind\":\"bouncer\",\"hp\":2,\"gx\":16,\"gy\":25,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":18.1},{\"id\":6,\"kind\":\"guardian\",\"hp\":30,\"gx\":27,\"gy\":19,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":21.3},{\"id\":4,\"kind\":\"surface\",\"hp\":3,\"gx\":-17,\"gy\":18,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":27.2},{\"id\":2,\"kind\":\"surface\",\"hp\":3,\"gx\":12,\"gy\":-20,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":28.7},{\"id\":1,\"kind\":\"surface\",\"hp\":3,\"gx\":-9,\"gy\":-24,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":36.9},{\"id\":3,\"kind\":\"surface\",\"hp\":3,\"gx\":41,\"gy\":-18,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":41.9},{\"id\":7,\"kind\":\"surface\",\"hp\":3,\"gx\":55,\"gy\":9,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":46.5},{\"id\":9,\"kind\":\"bouncer\",\"hp\":2,\"gx\":20,\"gy\":55,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":47.9},{\"id\":8,\"kind\":\"surface\",\"hp\":3,\"gx\":-19,\"gy\":57,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":55.8},{\"id\":10,\"kind\":\"surface\",\"hp\":3,\"gx\":50,\"gy\":56,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":63.1}],\"mp\":{\"connected\":false,\"id\":null,\"realm\":null,\"remotes\":[],\"house\":0,\"pulsesSent\":0,\"lastHeal\":null},\"diag\":[]}"
+     }
+    ]
+   },
+   "error": null
+  },
+  {
+   "t": 28174,
+   "ms": 37,
+   "method": "tools/call",
+   "params": {
+    "name": "nf_bindings",
+    "arguments": {}
+   },
+   "result": {
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"jump\":\"Space\",\"strike\":\"KeyF\",\"chisel\":\"KeyC\",\"place\":\"KeyK\",\"matCycle\":\"Semicolon\",\"flip\":\"KeyG\",\"lamp\":\"KeyV\",\"workshopLights\":\"Quote\",\"brushDown\":\"Comma\",\"brushUp\":\"Period\",\"board\":\"KeyB\",\"realms\":\"KeyM\",\"log\":\"KeyL\",\"equip\":\"KeyZ\",\"fly\":\"KeyH\",\"dash\":\"KeyJ\",\"feint\":\"Slash\",\"shapeStrike\":\"BracketRight\",\"pulse\":\"Equal\",\"dance\":\"Numpad0\",\"sandMelt\":\"Backslash\",\"sandCool\":\"Numpad1\"}"
+     }
+    ]
+   },
+   "error": null
+  },
+  {
+   "t": 28211,
+   "ms": 31,
+   "method": "tools/call",
+   "params": {
+    "name": "nf_state",
+    "arguments": {}
+   },
+   "result": {
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"stamp\":\"NF_SHIP_EE:2523\",\"realm\":\"nova\",\"pos\":{\"x\":8.5,\"y\":18.0001,\"z\":8.5,\"realm\":\"nova\"},\"yaw\":2.356194490192345,\"pitch\":-0.05,\"hp\":20,\"dead\":false,\"weapon\":null,\"splash\":true,\"introOpen\":false,\"scheme\":\"WASD\",\"eco\":{\"tokens\":0,\"credits\":0},\"sand\":{\"name\":\"Sand Power\",\"held\":false,\"taught\":false,\"flux\":0},\"scoreline\":\"score 0 · best 0\",\"questline\":\"\",\"objective\":\"Objective: listen to Joy\",\"toast\":\"The sand is warming under your paws, Fox — this ground notices you.\",\"authprompt\":\"block\",\"authNote\":\"the gateway hasn't answered — you can still play free, and a code you enter will be presented when it does.\",\"boardOpen\":false,\"rift\":null,\"portal\":{\"open\":false},\"guide\":{\"id\":\"wake\",\"lines\":[\"Wake up, Fox! The rifts have opened. I'm Joy, your aperture shift. Ten realms have appeared, each one unexpected. Let's go exploring!\"],\"button\":\"And then?\"},\"monsters\":[{\"id\":11,\"kind\":\"wisp\",\"hp\":2,\"gx\":9,\"gy\":6,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":2.5},{\"id\":5,\"kind\":\"bouncer\",\"hp\":2,\"gx\":16,\"gy\":25,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":18.1},{\"id\":6,\"kind\":\"guardian\",\"hp\":30,\"gx\":27,\"gy\":19,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":21.3},{\"id\":4,\"kind\":\"surface\",\"hp\":3,\"gx\":-17,\"gy\":18,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":27.2},{\"id\":2,\"kind\":\"surface\",\"hp\":3,\"gx\":12,\"gy\":-20,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":28.7},{\"id\":1,\"kind\":\"surface\",\"hp\":3,\"gx\":-9,\"gy\":-24,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":36.9},{\"id\":3,\"kind\":\"surface\",\"hp\":3,\"gx\":41,\"gy\":-18,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":41.9},{\"id\":7,\"kind\":\"surface\",\"hp\":3,\"gx\":55,\"gy\":9,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":46.5},{\"id\":9,\"kind\":\"bouncer\",\"hp\":2,\"gx\":20,\"gy\":55,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":47.9},{\"id\":8,\"kind\":\"surface\",\"hp\":3,\"gx\":-19,\"gy\":57,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":55.8},{\"id\":10,\"kind\":\"surface\",\"hp\":3,\"gx\":50,\"gy\":56,\"fightTicks\":0,\"fightStage\":0,\"recoilTicks\":0,\"guardTicks\":0,\"hurtSeq\":0,\"dist\":63.1}],\"mp\":{\"connected\":false,\"id\":null,\"realm\":null,\"remotes\":[],\"house\":0,\"pulsesSent\":0,\"lastHeal\":null},\"diag\":[]}"
+     }
+    ]
+   },
+   "error": null
+  },
+  {
+   "t": 28243,
+   "ms": 2,
+   "method": "tools/call",
+   "params": {
+    "name": "nf_close",
+    "arguments": {}
+   },
+   "result": {
+    "content": [
+     {
+      "type": "text",
+      "text": "{\"closed\":true}"
+     }
+    ]
+   },
+   "error": null
+  }
+ ]
+}
