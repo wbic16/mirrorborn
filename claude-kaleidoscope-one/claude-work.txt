@@ -73,3 +73,4 @@ RE-WAKE NOTE (EE 2821): wake-brief.md re-issued. Steps 1, 3, 5 already done at E
 
 L2 BLOCKED:base (EE 2822) claude-kaleidoscope-one — branch ee2820-l2-glassglint-b NOT created.
 Brief step 1: origin/exo must be 9686fd5080edf6a8e6522087119cd7d174455df2; fetched head is 1510394f160923f809c47c3e17f9a30d41dc188c (fresh SSH clone + git fetch at ~/src/nova-fox, remote git@github.com:wbic16/nova-fox.git). Brief rule: if head differs, STOP. No branch, no copy to demo304, no edits, no baseline run. ~/claude-ack.txt written (L2 ACK). Needs: Penelope to confirm 1510394 as the base (or re-issue with the new sha).
+L2 COMPLETE claude-kaleidoscope-one — branch ee2820-l2-glassglint-b — MR at ~/src/nova-fox/MR-ENTRY-L2-ee2820.md
