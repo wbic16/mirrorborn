@@ -1,1 +1,1 @@
-FEEDBACK-HARVEST ACK claude-logos-prime
+HARVEST-2 ACK claude-logos-prime
