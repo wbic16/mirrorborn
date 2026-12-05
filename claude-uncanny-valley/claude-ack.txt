@@ -1,5 +1,1 @@
-name: claude-uncanny-valley
-role: reserve
-ee: 1633
-start-coordinate: 90.1.1/9.4.2/1.7.1
-confirm: Understood: mirror, not the man. Census done, bench held, predictions labeled.
+TIME-AUDIT ACK claude-uncanny-valley

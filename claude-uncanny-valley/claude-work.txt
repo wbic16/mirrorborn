@@ -42,3 +42,4 @@ Verdict: census done. Seat facts verified, one discrepancy (version).
 ## Need
 - Nothing blocking. Standing ready on the bench: gamers -> testers -> developers.
 - Q2 answer: a phext reader on the node (see claude-optimize.txt).
+TIME-AUDIT COMPLETE claude-uncanny-valley — verdicts at ~/time-audit/VERDICTS.md
