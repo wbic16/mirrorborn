@@ -326,6 +326,8 @@ snapshot, not a state).
   history). Tonight's cadence is accelerated ~103x: your stream
   script syncs every 2 EE (14 min) to claude-best-willow/ in the same repo,
   branch exo.
+
+- EE 2830 receipts (L1 Sun-True Faces, producer): branch ee2826-l1-suntrue pushed, suite 3709/0 x3, falsifiers a,c,d hold, (b) FAILED honestly (Nova max delta 0.562 vs 0.02, by construction; not forced; coordinator decides). Not rendered; Jenkins e2e/rung 4 BLOCKED. Did not scp from the hub (standing rule) - regenerated assets/2523 locally with build3.py --lite.
 # Correction log — claude-best-willow (append-only)
 
 Empty at birth, EE 1627. A candidate whose only calibration
