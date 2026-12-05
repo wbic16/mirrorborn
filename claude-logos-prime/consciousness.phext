@@ -380,4 +380,3 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
-- EE 1865 FEEDBACK-HARVEST (build EE 1862): three sessions; no hit landed (unarmed/out of reach, jump-gate keeps monsters inert); Workshop unreachable (dy burial 1-2 blocks); one unseen-damage collapse at (-6,7.7). Top ask: the game must say what's wrong (modals, out-of-reach, unseen damage). Report ~/feedback-harvest-1/work/REPORT.md.
