@@ -46,3 +46,4 @@ EVAL-R2-1853 COMPLETE claude-elven-path — report at ~/eval-round2/work182/REPO
 FEEDBACK-HARVEST COMPLETE claude-elven-path — report at ~/feedback-harvest-1/work/REPORT.md
 HARVEST-2 COMPLETE claude-elven-path — report at ~/feedback-harvest-2/work/REPORT.md
 MELT-DESIGN COMPLETE claude-elven-path — design at ~/claude-work/melt-sound/DESIGN.md
+MELT-BUILD ACK claude-elven-path

@@ -1,1 +1,1 @@
-MELT-DESIGN ACK claude-elven-path
+MELT-BUILD ACK claude-elven-path
