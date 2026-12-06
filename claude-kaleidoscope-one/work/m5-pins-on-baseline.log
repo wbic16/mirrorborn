@@ -2816,8 +2816,8 @@
   ok  GRAIN pin: packing is a class in 0..3
   ok  MICRO pin: the hoisted exclusion set answers identically to the per-cell scan (record entries and the slope's own carve footprint)
   ok  MICRO pin: a threaded melt is the same melt (wouldFlow, the changed set in order, the layer state)
-  ok  PERF pin: thermal tick budget — under 3 ms per 1k active-cell ticks (measured 0.39)
-  ok  PERF pin: a melt press against a 1,500-entry record costs under 12 ms end to end (measured 1.10)
+  ok  PERF pin: thermal tick budget — under 3 ms per 1k active-cell ticks (measured 0.27)
+  ok  PERF pin: a melt press against a 1,500-entry record costs under 12 ms end to end (measured 1.07)
   ok  atmo-112: wind deterministic — same realm, same tick, same wind
   ok  atmo-112: the wind is the realm's own
   ok  atmo-112: strength breathes inside [0.05, 1]
@@ -3863,7 +3863,7 @@ FAIL  PIN-M5-completions-89: the token economy's events each have a named seam -
 FAIL  PIN-M5-completions-117: the EE pill's display leg has a named seam (preview, with the pill's own pulse state setting its brightness); the dismissal (press) leg has NO site in the build and is not claimed (reported in the MR) 
 FAIL  PIN-M5-timing: no M5 uiSound fires on a click - every UI seam sits behind its act's own condition (the dodge outcome, the apply's r.ok, the door's closed-to-open edge, the pointer-lock's locked edge, the identity issue's id, the flight gate's ok, the snapshot write, the Hardcore flip's on state, the crafting panel's edge), and none shares a line with an addEventListener click registration 
 FAIL  PIN-M5-118: the melt hiss's length carries the stored flux - m5MeltDuration is exactly the shipped 1.2 s at zero stored flux, differs from 1.2 for any other flux, rises with flux, and clamps to [0.4, 2.4]; trySandMelt reads the flux BEFORE the spend and passes the scaled duration to the shipped A6 call 
-FAIL  PIN-M5-rows (the rest, source pins): the other landed rows each carry their named seam - 1 door, 9 accept, 18 open/close, 26 accept, 31 (entry leg), 56 press at the aggro flip (once per flip), 63 Joy's complete voice at the dance's close, 82 save, 85/107/110/126 the capture edge, 90 wiki open, 92 press 
+FAIL  PIN-M5-rows (the rest, source pins): the other landed rows each carry their named seam - 1 door, 9 accept, 18 open/close, 26 accept, 31 (entry leg), 56 press at the aggro flip (once per flip), 63 Joy's complete voice at the dance's close, 82 save, 85/107/110/126 the capture edge, 90 wiki open, 92 press, D-2 the off-screen hit's thud on the flash event 
 FAIL  PIN-M5-boundary GUARD: M5 adds no pitch (no pitchHz literal in the Q3 or M5 blocks), no setTimeout in the M5 block, no narration/playBeat call, and the Q3/Q2 players keep their definitions 
 
 3707 passed, 12 failed
