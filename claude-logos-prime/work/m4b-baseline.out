@@ -1,0 +1,211 @@
+  ok  wasm instantiates
+  ok  kernels report wasm
+  ok  hash wasm==js ""
+  ok  hash wasm==js "nova-prime|scrol"
+  ok  hash wasm==js "1,4,9"
+  ok  hash wasm==js "xxxxxxxxxxxxxxxx"
+  ok  life wasm==js
+  ok  foam wasm==js
+  ok  genChunk deterministic (nova 0,0)
+  ok  genChunk deterministic (nova 3,0)
+  ok  genChunk deterministic (nova 4,1)
+  ok  genChunk deterministic (nova -1,2)
+  ok  genChunk deterministic (ashfall 0,0)
+  ok  genChunk deterministic (ashfall 2,-1)
+  ok  nova and ashfall chunks differ
+  ok  deep stone block generated
+  ok  hall floor is brick
+  ok  hall interior is open
+  ok  hall wall is brick
+  ok  shaft is carved at the mouth level
+  ok  isolated scroll step == kernel life step
+  ok  birth on the edge caused by the neighbor scroll
+  ok  no birth without the neighbor's cell
+  ok  fresh world: no crystal has popped into existence
+  ok  growth ramps toward the pressure target, gradually
+  ok  grown crystal appears along your seam only after the ramp
+  ok  far chunk untouched by the neighbor's state
+  ok  growth is deterministic (ticked-alike worlds generate alike)
+  ok  bridge chord crosses nova -> ashfall
+  ok  bridge chord crosses ashfall -> nova
+  ok  other chords open a pocket of the same realm
+  ok  pocket target is deterministic (order-free)
+  ok  replaying the pocket's own tune is a stay
+  ok  portal code table holds the four grounded codes plus 168 (EE ~1395)
+  ok  666 registers as the repeated set {6,6,6} (repeats count)
+  ok  867 resolves order-free from its sorted set {6,7,8}
+  ok  539 resolves from its sorted set {3,5,9}
+  ok  314 resolves from its sorted set {1,3,4}
+  ok  168 resolves as a portal code (EE ~1395 supersedes the EE 1339 UNGROUNDED absence)
+  ok  168 resolves order-free from its sorted set {1,6,8} (permutations register)
+  ok  666 routes to the Blade Guide portal, not the pocket hash-hop
+  ok  F-GAME-52: 666 names the Blade Guide realm at its home scroll (no hash offset)
+  ok  867 routes to the Call portal, not the pocket hash-hop
+  ok  F-GAME-52: 867 names the Jenny Codex realm at its home scroll (no hash offset)
+  ok  539 routes to the Weave portal, not the pocket hash-hop
+  ok  F-GAME-52: 539 names the same Jenny Codex realm (one scroll, one destination)
+  ok  314 routes to the Round Rift portal, not the pocket hash-hop
+  ok  F-GAME-52: the Round Rift names the fox's origin realm as its destination, at its home scroll — the loop, stated in the target (no scroll offset)
+  ok  a portal code routes even when it replays the standing pocket tune
+  ok  168 routes to The Workshop's Arrival, not the pocket hash-hop (F-GAME-47)
+  ok  168 keyed from inside the Workshop targets the Workshop's own Arrival (a stay in effect)
+  ok  168 keyed from any other realm names the same Workshop destination
+  ok  bridge tune still crosses realms, untouched by the portal pre-check
+  ok  a non-code chord still hash-hops exactly as before
+  ok  F-GAME-52: the Blade Guide realm record stands at the 666 coordinate
+  ok  F-GAME-52: the Jenny Codex realm record stands at the Codex coordinate 8.6.7/5.3.9/7.3.6
+  ok  F-GAME-52: both new realms land at the universal Arrival pattern (8, 8)
+  ok  F-GAME-52: the realm count is fourteen — the eleven, the Workshop, and the two tune-named realms
+  ok  F-GAME-52: neither new realm is on the realm map (PORTAL_ORDER never names them)
+  ok  F-GAME-52: neither new realm is on the dial's realm list (the 168 precedent)
+  ok  F-GAME-52: blade-guide generates as a bare terrace; jenny-codex as a terrace under its own seed
+  ok  F-GAME-52: realmGenKey lines for both new realms differ from Nova's (no fallback re-skin)
+  ok  F-GAME-52: each new realm lines its bore in its own distinct block (ember / redrock, used by no other realm)
+  ok  F-GAME-52: the new realms' derived terrain differs from Nova's (their own ground, not a re-skin)
+  ok  F-GAME-52: the Blade Guide holds no muffins and seeds no monsters at scroll-open; the Jenny Codex takes the general law (3 muffins)
+  ok  F-GAME-52: no monster rises on the Blade Guide's ground on the tick (the rise guard, beside the Workshop's)
+  ok  F-GAME-52: portalDestInfo resolves blade-guide to the Blade Guide's Arrival
+  ok  F-GAME-52: portalDestInfo resolves call and weave to the Jenny Codex's Arrival
+  ok  F-GAME-52: portalDestInfo resolves round to its named (origin) realm's Arrival, and workshop unchanged
+  ok  F-GAME-52: portalDestInfo's pocket fallthrough remains for genuine pocket targets only
+  ok  F-GAME-52: doCross converts ANY portal target to a realm crossing of its named realm (code and kind ride along)
+  ok  F-GAME-52: the four kind effects fire in the realm branch, before the pocket branch — no portal target reaches the pocket branch
+  ok  F-GAME-52: a portal tune played inside its destination names that realm's own Arrival (the return guarantee, generalized from the Workshop's)
+  ok  F-GAME-52: a 314 crossing from Nova names Nova at its Arrival with the round kind recorded in the target
+  ok  F-GAME-47: the Workshop realm record stands at the 168 coordinate
+  ok  F-GAME-47: ARRIVAL.workshop is the universal arrival pattern (8, 8)
+  ok  F-GAME-47: workshopPalette(true) is the all-white record (hue 0, grey-rule sat, HOME magnitudes)
+  ok  F-GAME-47: workshopPalette(false) is the all-dark record (HOME magnitudes in both registers)
+  ok  F-GAME-47: the Workshop's colors do NOT come from derivedPaletteFor (the ruled exception)
+  ok  F-GAME-47: the view's palette seam applies workshopPalette(lights) for the Workshop only
+  ok  F-GAME-47: the initial-lights seam — a light OS preference yields ON, dark yields OFF
+  ok  F-GAME-47: the Workshop-lights binding stands in the one store, on a verified-unbound key
+  ok  F-GAME-47: the toggle flips the Workshop's lights and re-applies at once; outside the Workshop it is inert
+  ok  F-GAME-47/F-GAME-52: the view resolves a portal target to its destination realm's Arrival and crosses it as a realm (the workshop seam, generalized)
+  ok  F-GAME-47: the Workshop is not on the realm map (PORTAL_ORDER never names it)
+  ok  F-GAME-47: the portal toast is the one ruled line, exactly once
+  ok  F-GAME-47: the Workshop generates FLAT — one height at every column, barrow country included
+  ok  F-GAME-47: one block material throughout the Workshop's columns (above the universal bedrock pan)
+  ok  F-GAME-47: the arrival chunk generates flat with crafting tables placed — and nothing else placed
+  ok  F-GAME-47: a far Workshop chunk is floor and pan only — no features, no trees, no rocks
+  ok  F-GAME-47: crafting tables stand only in the Workshop (the spot table is empty elsewhere)
+  ok  F-GAME-47: no monsters, no items, no muffins, no gummies in the Workshop — at scroll-open or risen on the tick
+  ok  F-GAME-47: the crafting table answers use while faced in the Workshop — and nowhere else
+  ok  F-GAME-47: the crafting panel shows the materials the fox carries (the dig-carry record)
+  ok  no vault while down is down
+  ok  flip is inscribed
+  ok  vault appears when down is up
+  ok  vault sits at the ceiling
+  ok  found a walkable border row
+  ok  monster stepped west toward the player
+  ok  crossing into the player's scroll is a press-in (logged)
+  ok  F-GROK-9: a surface thing holds through two strikes (hp 3)
+  ok  the third strike edits a surface thing out
+  ok  scar override recorded
+  ok  scar is in the regenerated chunk
+  ok  guardian holds through twenty-nine strikes
+  ok  guardian falls to the thirtieth
+  ok  the Shadow wakes with 30 hp and a shuttered heart (gate 0) (F-GAME-61 re-pin: hp 6 -> 30)
+  ok  a charged blow cracks the shutter for exactly 1
+  ok  phases follow the heart's depth — the thirds of 30 (30/20/10) (F-GAME-61 re-pin)
+  ok  in the exposure the gate pays the damage, +1 charged
+  ok  the gate is the guardian's alone (others take the damage)
+  ok  unwoken, the Shadow keeps its post
+  ok  the Shadow wakes and stalks when the fox closes
+  ok  the telegraph precedes the fall (never a slam from nowhere)
+  ok  the fall leaves the Heart exposed
+  ok  the slam marks the Shadow's own ground, beside the fox it read
+  ok  quest not done from afar
+  ok  reaching the deep stone completes the quest
+  ok  hat granted, once
+  ok  grant is in the inscription log
+  ok  genesis baseline recorded
+  ok  speed 1 at genesis size
+  ok  speed 2 when the living world doubles
+  ok  wisp has 2 hp and is always visible
+  ok  wisp does not hunt (it waits where it was set)
+  ok  wisp holds one strike and falls to the second
+  ok  nova home scroll places sword + lance + bright + ward + 3 starstuff muffins (wg9)
+  ok  ashfall home scroll places the swift charm
+  ok  the Star Lance is a weapon (range + damage beyond bare)
+  ok  a taken thing cannot be taken twice
+  ok  the taking is inscribed
+  ok  target is stone
+  ok  EE 1023: a single stroke carves through
+  ok  EE 1023: no degree is left behind
+  ok  the break is an AIR inscription
+  ok  the broken block is air in the regenerated chunk
+  ok  the bedrock refuses the chisel
+  ok  the break is in the log
+  ok  a fresh world scores 0
+  ok  a pickup scores 40
+  ok  a scar scores 50 (90 total)
+  ok  quest + grant score 750 (840 total)
+  ok  the daily pocket is deterministic
+  ok  the daily chord is 3 distinct notes in 1..11
+  ok  standing in the day's page claims the feat
+  ok  the feat claims exactly once
+  ok  the daily scores 300
+  ok  a resting, unwatched monster sinks back (despawn)
+  ok  a watched monster never despawns
+  ok  the dead are reaped, but the scar stays written
+  ok  a monster rises native to its region
+  ok  carrying moves a surface monster across the rift
+  ok  a carried monster lives where it landed
+  ok  carrying never rewrites where a monster rose
+  ok  the carrying is inscribed
+  ok  a wisp waits where it was set — it cannot be carried
+  ok  the guardian keeps its hall — it cannot be carried
+  ok  the dead cannot be carried
+  ok  a flip in one page is the whole realm's down
+  ok  the vault generates realm-wide after one flip
+  ok  flipping back anywhere restores the realm
+  ok  bedrock refuses as bedrock
+  ok  the Deep Stone refuses as the quest stone
+  ok  open air refuses as air
+  ok  a broken-through block refuses as already gone
+  ok  EE 1023: banter global gap is 20 s (was 45 s)
+  ok  EE 1023: banter group gap is 40 s (was 90 s)
+  ok  EE 1023: banter opening grace is 12 s (was 20 s)
+  ok  the strike lands and the thing holds
+  ok  EE 1023: being struck aggroes it
+  ok  EE 1023: aggro engages it (phase pinned, present)
+  ok  EE 1023: an aggroed thing hunts from beyond its haunt (inside the F-GAME-42 break geometry)
+  ok  EE 1023: the grudge cools
+  ok  EE 1023: the training wisp never aggroes (it waits, for learning on)
+  ok  EE 1023: the walked country's growth rises to bloom level
+  ok  EE 1023: standing still lends nothing (the walker's growth leads)
+  ok  EE 1023: the lend ramps gradually — three ticks in, still only a creep
+  ok  an unstitched far scroll sleeps (missed ticks accrue)
+  ok  EE 1023: the link registers with both ends' scrolls precomputed
+  ok  EE 1023: while the rift stands, its far end steps with the tick
+  ok  EE 1023: a folded rift's far end sleeps again
+  ok  the single brush is the one block aimed at
+  ok  2x2x3 aimed down is 12 cells, all at or below the face
+  ok  3x3x2 aimed north reaches north, 18 cells
+  ok  the tune 2-2-2 answers like any other (a pocket)
+  ok  replaying 2-2-2 on its own page is a stay
+  ok  nova's meadow wears moss and sandstone patches
+  ok  ashfall's strata carry shale bands
+  ok  a far scroll sleeps while the player is elsewhere
+  ok  entering the neighborhood wakes it (catch-up steps land)
+  ok  the palette table has exactly 10 entries
+  ok  the 10 entries are the 10 ranch-named realms
+  ok  wg7: the retained tables carry ONLY non-color constants (color fields deleted)
+  ok  every derived palette carries every field
+  ok  all 11 derived fog colors are distinct
+  ok  all 11 derived accents are distinct
+  ok  every realm stays OLED-dark (void is pure black)
+  ok  wg7: home derives neutral grey (worked example §2.3, no home exception)
+  ok  paletteFor resolves home and every ranch realm to its derived scheme
+  ok  paletteFor falls back to Nova's coordinate for an unknown realm
+  ok  wg7: atlas hue/sat are the HSL hue/sat of the derived accent
+  ok  wg7-derived-palette-recomputes-from-coordinate
+  ok  wg7-scheme-differs-for-all-realm-pairs
+  ok  wg7-scheme-stable-pure-on-recompute
+  ok  wg7-noncolor-fields-preserved
+  ok  wg7-viewpoint-and-sky-projection-unchanged
+  ok  wg7-ni-knight-logos-one-step-difference
+  ok  wg8-deltaH-bounded-by-2
+  ok  wg8-nova-ashfall-heights-unchanged
+  ok  wg8-arrival-dungeon-item-exclusions-zero
