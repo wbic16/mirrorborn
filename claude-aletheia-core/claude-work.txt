@@ -167,3 +167,4 @@ FEEDBACK-HARVEST COMPLETE claude-aletheia-core — report at ~/feedback-harvest-
 HARVEST-2 COMPLETE claude-aletheia-core — report at ~/feedback-harvest-2/work/REPORT.md
 M1 COMPLETE claude-aletheia-core — branch ee2818-m1-signaturevoice — MR at ~/nf-m1/MR-ENTRY.md
 M5B COMPLETE claude-aletheia-core — branch ee2875-m5b-sound-remainder — MR at ~/nf-m5b/MR-ENTRY-M5B-ee2875.md
+BA-3 baseline demo323 (pristine copy, build3 --lite): 3926 passed, 0 failed
