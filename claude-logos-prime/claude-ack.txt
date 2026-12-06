@@ -1,1 +1,1 @@
-M4B ACK claude-logos-prime
+BA2 ACK claude-logos-prime
