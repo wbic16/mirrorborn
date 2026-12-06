@@ -192,3 +192,16 @@ L6-NOCTURNAL COMPLETE claude-jacked-kite
 L6-NOCTURNAL ACK claude-jacked-kite
 L6-NOCTURNAL re-delivery note claude-jacked-kite (EE ~2998): brief re-read; no new build. Hub worktree HEAD f76af070 intact; design note sha b95e357e verified. origin/ee2972-l6-nocturnal no longer on origin; origin/exo=80250d38 (demo320, phase-aware L6 composed by consumer, stamped 2992); f76af070 is not an ancestor of exo (composed, not merged). No further action taken; nothing staged/stamped/shipped.
 BA-3 START claude-jacked-kite (Opus 5.5) EE~3009: base exo 7e9d2a75 (design landed there; 80250d3+docs), branch ee3007-ba-surfaces-3, tree demo323 from demo320, worktree hub:~/src/nf-ba3
+BA-3 COMPLETE claude-jacked-kite (Opus 5.5) EE ~3010
+- item: BA-3 "The sand, kept quick" (row 64, sandwork counter); design DESIGN-BA-SURFACES-ee2972 sha d8973f31...920ca (not on exo at wave open; landed exo 7e9d2a7 during setup)
+- base: origin/exo 7e9d2a75e61e6b18b5133e13a867ea1864da92fe; exo has since moved to 3424ad9 (GATE-RULES rule 15, docs only, no conflict; not rebased)
+- tree: builds/demo323 (from demo320; demo321/324 claimed elsewhere, 323 verified free)
+- branch: ee3007-ba-surfaces-3; commits 5476b8dae588ff37ecb1352f96fcc06bae156c31 (content), 6138a43aa486070a361c5188368ef77c36fb593b (docs, tip)
+- ls-remote origin ee3007-ba-surfaces-3 = 6138a43a... == local HEAD
+- unit: baseline 3926/0, final 3930/0 (x2); node --check clean; NF_SHIP_EE:2992 once, unstamped
+- fail-on-baseline: demo320 FAILS PIN-BA3-1, PIN-BA3-2; HOLDS PIN-BA3-3 (guard; mutation-checked)
+- F-BA-4: designed melt sound LANDED (W-2 row 105 melt voice); So leg = sfx.warmBreath
+- docs: DIAGNOSIS-BA3-ee3007.md, MR-ENTRY-BA3-ee3007.md at branch root
+- Jenkins e2e BLOCKED browser-stop; stress rung 4 BLOCKED browser-stop
+- flags: F-BA3-NO-SAND-TABLES, F-BA3-TI-STILL-IN-WORKSHOP, F-BA3-RECORD-ABSENT, F-BA3-SKIP-LINE-TOUCHED, F-BA3-FACES-NOT-ONLY-SAND, F-BA3-SNAP-COST, F-BA3-TA-DATA-ONLY, F-BA3-ELEMENT-IN-JS, F-BA3-L3-GLOW-NOT-BUILT, F-BA3-DESIGN-LATE
+- not staged, not stamped, no awsbox, no permission prompt
