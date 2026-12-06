@@ -100,3 +100,57 @@ Done bar met: unit >= 2279/0 with sky.js pins added (2286/0). Merge-ready.
 Nothing else open on this ticket. BLOCKED:reader/writer still stands as its own item.
 WHISTLER-DESIGN COMPLETE claude-jacked-kite — design at ~/claude-work/whistler-carrier/DESIGN.md
 WHISTLER-BUILD ACK claude-jacked-kite
+
+WHISTLER-BUILD BLOCKED claude-jacked-kite — merge-ready bar not met: unit suite is 3713 passed / 2 failed, because two EXISTING whole-file world.js sha256 pins fail by construction the moment world.js is edited, and the brief forbids both editing existing pins and a red suite. All 12 new pins PASS; the build is otherwise complete and pushed. EE 2873.
+Class: CLAUDE-PLAYED / seat-measured (unit + source pins only; no browser).
+
+## The exact blocker
+- test3.mjs "P10 F-GAME-143: world.js is byte-identical to demo280's except ..." and "P9 EE2448 worldgen: ... world.js sha is the standing re-pinned value" each compare sha256(world.js) to e6bfff71adeb876a9c33a87dffc47be3120e1617f3b0f93e5e269f8dc3462865. The brief puts the carrier's pure functions in world.js (beside WHISTLE_*) and says "edit NO existing pin" and "fully green". Those cannot all hold.
+- I did NOT edit either pin. Their own text says earlier re-pins "ride" the value, so re-pinning is the standing convention, but that is the coordinator's call, not mine.
+- Measured: with ONLY those two constants replaced by the new world.js sha (8d7f55cae87a36c1530c53e745cbaaedbe920945d1d58a05794c9e86e3b97651) in a throwaway copy, the suite is 3715 passed / 0 failed (rc=0). That copy was not committed.
+- Options for the coordinator: (a) re-pin the two constants to 8d7f55ca... (a 2-line change, then the branch is 3715/0); (b) say so and I redo the pure block as a new flat-scope module (like music.js and sky.js) so world.js stays byte-identical; that costs a redo and moves the functions out of world.js against the brief.
+
+## Build record
+Tree: builds/demo311 (copy of builds/demo300 via copy-tree.sh; demo300 untouched). NOTE for the coordinator: origin/exo already carries demo301..demo306; the brief named demo300 as the base lineage and I followed it. Expect a rebase onto the newer lineage before landing.
+Branch: ee2870-whistler-carrier (EE was 2870 at branch time; worktree ~/src/nf-whistler).
+Base SHA: fdfb8fb85a850a428456d6f9c01b3f07049d9d7d (origin/exo at fetch).
+Commit: 2530af8265e6a4bf577d3df4d33607207a100d75 (one commit).
+ls-remote: git ls-remote origin ee2870-whistler-carrier -> 2530af8265e6a4bf577d3df4d33607207a100d75. MATCH with local HEAD. Branch only; never exo, nothing staged or shipped or stamped (NF_SHIP_EE untouched, 2523). No assets/<EE>/ dir staged (0).
+Files touched vs base: builds/demo311/ (a new tree, 117 files). Against demo300 the source delta is: world.js +92 -2, game3.js +47 -4, test3.mjs +195 -0; plus the regenerated outputs index.html, lite.html, _built_module3.mjs (the consumer regenerates its own). Patch of record: git diff --no-index builds/demo300 builds/demo311 for those three sources.
+node --check: world.js, game3.js, test3.mjs and the rebuilt _built_module3.mjs all clean. build3.py --lite succeeds and, unmodified, reproduced the copied demo300 outputs byte-for-byte before my change (no degradation).
+
+## Unit counts (node test3.mjs in builds/demo311)
+- Pristine demo311 copy (after build3.py --lite, which regenerates assets/2523): 3703 passed, 0 failed.
+- Pins added, run on the unchanged base: 3704 passed, 11 failed (evidence: ~/claude-work/whistler-carrier/baseline-pins-run.txt).
+- After the build: 3713 passed, 2 failed (the two sha pins above). 3703 base + 12 new = 3715; 3713 + 2 = 3715.
+
+## The 12 pins: baseline vs after (baseline re-run with the FINAL pin text on a pristine demo300 copy)
+PIN-WHISTLER-STAGE0-IDENTITY: baseline FAIL (accessors absent) / after PASS
+PIN-WHISTLER-THRESHOLDS: baseline FAIL / after PASS
+PIN-WHISTLER-MONOTONE: baseline FAIL / after PASS
+PIN-WHISTLER-UNOBSERVED-ONLY: baseline FAIL / after PASS
+PIN-WHISTLER-WHISTLE-RUNS-DOWN: baseline FAIL / after PASS
+PIN-WHISTLER-NO-POSE-DELTA: baseline FAIL (carrier regions absent) / after PASS; includes syncWhistler byte-identical to shipped outside the one rime-show block (fnv 507302964, 2650 chars)
+PIN-WHISTLER-NO-PERIODIC: baseline FAIL / after PASS
+PIN-WHISTLER-FIGHT-CLOCK-UNTOUCHED: baseline PASS BY CONSTRUCTION, stated per the brief: it is an identity pin (stop/burst/cycle ticks, flicker action base, and a seeded 120-tick flicker replay digest 4016383129 captured from the unchanged base; the carrier names no fight-clock symbol, vacuously true when the carrier is absent) / after PASS
+PIN-WHISTLER-RIME-SILHOUETTE: baseline FAIL / after PASS
+PIN-WHISTLER-ONE-CLOCK-EACH: baseline FAIL / after PASS
+PIN-WHISTLER-ORDER: baseline FAIL / after PASS (my first version used a wrong stage for 40 s of age; fixed in the pin before the final runs)
+PIN-WHISTLER-ONCE-DECLARED: baseline FAIL / after PASS
+
+## What was built (design sections 1 and 4)
+world.js (beside WHISTLE_*, between WHISTLER-KEEPING-WORLD-BEGIN/END markers): whistlerStageForAge, whistlerStageCommit, whistleNoteMsAt, whistleFlatCentsAt, whistleTrailingSilenceMsAt, whistlerHaloAt, WHISTLER_RIME_COUNT; whistleNoteHz gained the optional stage arg (default 0). Stage 0 equals shipped: 240 ms, -50 c, 480 ms, 0.55, 0 flecks.
+game3.js: whistlerStageCommitted + whistlerKeepingState Maps and whistlerKeepingTick (beside whistlerWhistleAt); the tick runs first in the per-monster loop of syncMonsterMeshes, so the commit precedes the whistle (PIN-WHISTLER-ORDER); whistlerWhistle reads the committed stage; the scent halo sk for flicker is whistlerHaloAt(stage); a 24-fleck rime group built from WHISTLER_RIME_PLAN, hidden at stage 0, shown by stage in syncWhistler.
+Untouched: silhouette, pose, skeleton, FLICKER_STOP_TICKS, FLICKER_BURST_TICKS, flickerCycleTicks, the fight-action table, m._flickerClock, the monster record, the split blink.
+
+## Deviations and flags (read these)
+1. Extra symbols beyond the brief's list: whistlerKeepingStep (the pure state step, so the keeping logic is unit-testable), WHISTLER_STAGE_AGE_SEC, WHISTLER_RIME_PLAN, WHISTLER_RIME_MATERIAL, and unexported helper consts. All declared once (PIN-ONCE-DECLARED).
+2. The stage reaches the whistle through a field, sfx.whistleStage, set just before the unchanged call sfx.whistlerWhistle(). An existing pin requires the literal text "sfx.whistlerWhistle();" and the method name "whistlerWhistle()" with no argument, so passing the stage as an argument would have broken it.
+3. Rime visibility is UNVERIFIED. The flecks are matte with emissive 0, as the brief and design require. In a dark hall they may barely read; I could not play it (no browser). If they do not read, the fix is a small emissive intensity (<= 0.15), which would loosen the matte clause of PIN-WHISTLER-RIME-SILHOUETTE. Coordinator's call after a played look.
+4. W1 FLAG PRESENT: the rime flecks add surface that is not on the Whistler's model sheet. Built as instructed; the coordinator flags W1 for Will in the MR. Fallback if rejected: hide the rime group; the whistle and halo carry TIME alone.
+5. The age lives in the glue (game3.js Maps), session-only, as designed; nothing persists.
+
+## Not run (per the brief)
+e2e BLOCKED browser-stop
+stress rung 4 BLOCKED browser-stop
+(no cdp_test, no Chromium, no browser automation was run)
