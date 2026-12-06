@@ -1,0 +1,134 @@
+  // (a) pool size never exceeds K under a synthetic 200-cluster field — many cameras, many K, stateful sequences.
+  {
+    const field = synth(200, 7);
+    const r = rng(11);
+    for (const K of [0, 1, 2, 4, 6]) {
+      let prev = [], worst = 0, dup = false;
+      for (let i = 0; i < 300; i++) {
+        const cam = camAt(r);
+        const res = selectPool(field, cam, K, prev, { range: 1e9 });
+        worst = Math.max(worst, res.ids.length);
+        if (new Set(res.ids).size !== res.ids.length) dup = true;
+        prev = res.ids;
+      }
+      pin(`(a) 200 clusters, K=${K}: pool <= K over 300 pools`, worst <= K, `worst=${worst}`);
+      pin(`(a) 200 clusters, K=${K}: no duplicate holders`, !dup);
+    }
+    const full = selectPool(field, { x: 200, y: 15, z: 200 }, 4, [], { range: 1e9 });
+    pin("(a) 200 clusters in range: pool is FULL at K=4 (cap respected and used)", full.ids.length === 4);
+    const empty = selectPool([], { x: 0, y: 0, z: 0 }, 4, ["gone:1"]);
+    pin("(a) empty field -> empty pool; stale incumbent is removed", empty.ids.length === 0 && empty.removed.join() === "gone:1");
+  }
+
+  // (b) the nearest cluster to a synthetic camera ALWAYS holds a light — stateful, with hysteresis active.
+  {
+    const field = synth(200, 3);
+    const r = rng(5);
+    let prev = [], miss = 0, checked = 0;
+    for (let i = 0; i < 1000; i++) {
+      // a walking camera: small steps, so incumbents are sticky and hysteresis is genuinely exercised
+      const cam = i === 0 ? camAt(r) : { x: prev.cam.x + (r() - 0.5) * 3, y: 15, z: prev.cam.z + (r() - 0.5) * 3 };
+      const res = selectPool(field, cam, 4, prev.ids || [], { range: 1e9 });
+      let best = null, bd = Infinity;
+      for (const c of field) { const dd = d2(c.pos, cam); if (dd < bd || (dd === bd && c.id < best.id)) { bd = dd; best = c; } }
+      checked++;
+      if (!res.ids.includes(best.id)) miss++;
+      prev = { ids: res.ids, cam };
+    }
+    pin(`(b) nearest cluster holds a light on all ${checked} walking-camera pools`, miss === 0, `misses=${miss}`);
+    // exact-tie: two clusters equidistant — lowest id must be admitted when K=1
+    const tie = selectPool([{ id: "b", pos: { x: 1, y: 0, z: 0 }, block: "EMBER" }, { id: "a", pos: { x: -1, y: 0, z: 0 }, block: "EMBER" }], { x: 0, y: 0, z: 0 }, 1, []);
+    pin("(b) exact distance tie -> lowest id wins (deterministic)", tie.ids.join() === "a");
+    // nearest outside range is not pooled (range is part of the contract)
+    const far = selectPool([{ id: "far", pos: { x: 100, y: 0, z: 0 }, block: "EMBER" }], { x: 0, y: 0, z: 0 }, 4, [], { range: 40 });
+    pin("(b) a cluster beyond RANGE is not pooled (nearest-holds applies to in-range clusters)", far.ids.length === 0);
+    // forced admission: nearest displaces a full pool even when hysteresis would hold it out
+    const cl = [0, 1, 2, 3, 4].map((i) => ({ id: `c${i}`, pos: { x: 10 + i * 0.1, y: 0, z: 0 }, block: "CRYSTAL" }));
+    const cam = { x: 0, y: 0, z: 0 };
+    const held = selectPool(cl.slice(1), cam, 4, [], {}).ids;      // c1..c4 hold
+    const nxt = selectPool(cl, cam, 4, held, { hyst: 5 });          // c0 is nearest by only 0.1 (< hyst)
+    pin("(b) nearest is force-admitted even when nearer by less than the hysteresis margin", nxt.ids.includes("c0") && nxt.ids.length === 4);
+  }
+
+  // hysteresis: a camera dithering across the equidistance of two clusters must not swap the light (K=1, forced rule aside)
+  {
+    // 3 clusters, K=2: A and B hold; C hovers at ~equal distance to B. Dithering must not cause swaps.
+    const A = { id: "A", pos: { x: 0, y: 0, z: 0 }, block: "EMBER" };
+    const B = { id: "B", pos: { x: 10, y: 0, z: 0 }, block: "EMBER" };
+    const C = { id: "C", pos: { x: 10, y: 0, z: 0.4 }, block: "EMBER" };
+    let prev = selectPool([A, B, C], { x: -2, y: 0, z: 0 }, 2, []).ids, swaps = 0;
+    for (let i = 0; i < 200; i++) {
+      const cam = { x: 5 + Math.sin(i) * 0.3, y: 0, z: 0.2 * Math.cos(i * 1.7) };
+      const res = selectPool([A, B, C], cam, 2, prev);
+      swaps += res.added.length;
+      prev = res.ids;
+    }
+    pin("(hyst) 200 dithering pools at a near-tie boundary -> 0 light swaps", swaps === 0, `swaps=${swaps}`);
+    // and a challenger clearly nearer (> hyst) DOES displace
+    const R = { id: "R", pos: { x: 100, y: 0, z: 0 }, block: "EMBER" };
+    const S = { id: "S", pos: { x: 101, y: 0, z: 0 }, block: "EMBER" };
+    const T = { id: "T", pos: { x: 1, y: 0, z: 0 }, block: "EMBER" };
+    const p1 = selectPool([R, S], { x: 99, y: 0, z: 0 }, 2, [], { range: 1e9 }).ids;
+    const p2 = selectPool([R, S, T], { x: 0, y: 0, z: 0 }, 2, p1, { range: 1e9 }).ids;
+    pin("(hyst) a clearly-nearer challenger displaces the farthest incumbent", p2.includes("T") && p2.length === 2);
+  }
+
+  // (c) selection-half of the flicker: ember intensity non-constant over one cycle, crystal constant.
+  {
+    const cyc = flickerCycleTicks(false);
+    const samples = (fn) => Array.from({ length: cyc * 20 }, (_, i) => fn(i / 20));
+    const e = samples((t) => glowIntensity("EMBER", t, 2.3, 1));
+    const c = samples((t) => glowIntensity("CRYSTAL", t, 2.3, 1));
+    const dpt = samples((t) => glowIntensity("DEEPSTONE", t, 5.1, 1));
+    pin("(c) ember intensity is NON-constant over one flicker cycle", Math.max(...e) - Math.min(...e) > 0.3, `span=${(Math.max(...e) - Math.min(...e)).toFixed(3)}`);
+    pin("(c) crystal intensity is CONSTANT over one flicker cycle", Math.max(...c) === Math.min(...c));
+    pin("(c) deepstone intensity is CONSTANT over one flicker cycle", Math.max(...dpt) === Math.min(...dpt));
+    pin("(c) ember never goes dark (min >= CALM*base) and never exceeds CALM+SWELL", Math.min(...e) >= EMBER_CALM - 1e-9 && Math.max(...e) <= EMBER_CALM + EMBER_SWELL + 1e-9);
+    pin("(c) ember is periodic at flickerCycleTicks (value repeats after one cycle)", Math.abs(emberIntensity(0.7, 1.1) - emberIntensity(0.7 + cyc, 1.1)) < 1e-12);
+    pin("(c) ember beat shape: swell during the BURST ticks, calm hold through the STOP ticks",
+      emberIntensity(1.5, 0) > emberIntensity(4, 0) && emberIntensity(4, 0) === EMBER_CALM && emberIntensity(8.9, 0) === EMBER_CALM);
+    // per-cluster phase: a field of embers is not in unison
+    const ph = new Set(Array.from({ length: 50 }, (_, i) => phaseTicks(`EMBER:${i},0,0`).toFixed(2)));
+    pin("(c) per-cluster phases differ across a field (not in unison)", ph.size > 25, `distinct=${ph.size}/50`);
+    pin("(c) phase is stable for an id and lies in [0, cycle)", phaseTicks("EMBER:1,2,3") === phaseTicks("EMBER:1,2,3") && phaseTicks("EMBER:1,2,3") >= 0 && phaseTicks("EMBER:1,2,3") < cyc);
+  }
+
+  // cluster definition
+  {
+    const line = (n, block = "EMBER", x0 = 0) => Array.from({ length: n }, (_, i) => ({ x: x0 + i, y: 5, z: 5, block }));
+    pin("(cluster) a lone block is not a cluster", findClusters(line(1)).length === 0);
+    pin("(cluster) a face-adjacent PAIR is not a cluster (no member has 2 glow neighbours)", findClusters(line(2)).length === 0);
+    pin("(cluster) three in a row is a cluster (the middle has 2 glow neighbours)", findClusters(line(3)).length === 1);
+    pin("(cluster) diagonal neighbours do not join (face adjacency only)", findClusters([{ x: 0, y: 0, z: 0, block: "EMBER" }, { x: 1, y: 1, z: 0, block: "EMBER" }, { x: 2, y: 2, z: 0, block: "EMBER" }]).length === 0);
+    pin("(cluster) mixed types do not join: 2 ember + 2 crystal adjacent -> none", findClusters([...line(2, "EMBER"), ...line(2, "CRYSTAL", 2)]).length === 0);
+    const k = findClusters(line(4));
+    pin("(cluster) centroid is the mean of block CENTRES", Math.abs(k[0].pos.x - 2) < 1e-12 && k[0].pos.y === 5.5 && k[0].pos.z === 5.5, JSON.stringify(k[0] && k[0].pos));
+    // connectivity needs every direction: U-shapes whose far arm is only reachable by walking in a NEGATIVE axis direction
+    const U = (map) => [[0,0],[1,0],[2,0],[2,1],[2,2],[1,2],[0,2]].map(([a, b]) => map(a, b));
+    for (const [nm, map] of [["-x", (a, b) => ({ x: a, y: b, z: 0, block: "EMBER" })], ["-y", (a, b) => ({ x: 0, y: a, z: b, block: "EMBER" })], ["-z", (a, b) => ({ x: b, y: 0, z: a, block: "EMBER" })]]) {
+      const cu = findClusters(U(map));
+      pin(`(cluster) a U-shape needing ${nm} traversal is ONE cluster of 7`, cu.length === 1 && cu[0].n === 7, `clusters=${cu.length}`);
+    }
+    // chunk-boundary: a cluster straddling x=15|16 is ONE cluster from a world-coordinate registry
+    const straddle = line(4, "CRYSTAL", 14); // x = 14,15,16,17 across a CHUNK=16 boundary
+    const c2 = findClusters(straddle);
+    pin("(cluster) a cluster straddling a chunk edge is one cluster (world-coordinate registry)", c2.length === 1 && c2[0].n === 4);
+    pin("(cluster) per-chunk halves alone would NOT be clusters (why the registry is cross-chunk)", findClusters(straddle.filter((b) => b.x < 16)).length === 0 && findClusters(straddle.filter((b) => b.x >= 16)).length === 0);
+    // id stability under remesh (input order must not matter) and under an unrelated far block
+    const shuffled = [...straddle].reverse();
+    pin("(cluster) id is independent of input order", findClusters(shuffled)[0].id === c2[0].id);
+    pin("(cluster) id survives adding a block at the NON-minimal end", findClusters([...straddle, { x: 18, y: 5, z: 5, block: "CRYSTAL" }])[0].id === c2[0].id);
+    // split of a huge field
+    const slab = []; for (let x = 0; x < 8; x++) for (let y = 0; y < 8; y++) for (let z = 0; z < 2; z++) slab.push({ x, y, z, block: "EMBER" });
+    const sp = findClusters(slab);
+    pin("(cluster) a 128-block slab splits into 4x4x4-cell clusters (each centroid sits inside the glow)", sp.length === 4 && sp.every((c) => c.n === 32), `n=${sp.length}`);
+    pin("(cluster) output is sorted and deterministic", JSON.stringify(findClusters(slab)) === JSON.stringify(findClusters([...slab].reverse())));
+  }
+
+  // total-light accounting
+  {
+    pin("(acct) derateK: nothing else standing -> K unchanged", derateK(4, 0) === 4);
+    pin("(acct) derateK: pool + standing never exceeds 9 for any standing count", [...Array(15).keys()].every((s) => derateK(4, s) + s <= 9 || derateK(4, s) === 0));
+    pin("(acct) derateK: 6 others -> pool 3; 9+ others -> pool 0 (never negative)", derateK(4, 6) === 3 && derateK(4, 9) === 0 && derateK(4, 20) === 0);
+  }
+

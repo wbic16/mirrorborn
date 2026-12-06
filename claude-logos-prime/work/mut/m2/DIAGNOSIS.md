@@ -1,0 +1,1 @@
+/home/wbic16/nova-fox/DIAGNOSIS.md

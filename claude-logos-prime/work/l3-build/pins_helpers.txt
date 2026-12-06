@@ -1,0 +1,8 @@
+function rng(seed) { let s = seed >>> 0; return () => { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; }; }
+function synth(n, seed, extent = 400) {
+  const r = rng(seed);
+  const kinds = [BLOCKS.EMBER, BLOCKS.CRYSTAL, BLOCKS.DEEPSTONE];
+  return Array.from({ length: n }, (_, i) => ({ id: `${kinds[i % 3]}:${i}`, block: kinds[i % 3], n: 3, pos: { x: r() * extent, y: r() * 30, z: r() * extent } }));
+}
+const camAt = (r, extent = 400) => ({ x: r() * extent, y: 10 + r() * 20, z: r() * extent });
+
