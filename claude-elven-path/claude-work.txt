@@ -48,3 +48,4 @@ HARVEST-2 COMPLETE claude-elven-path — report at ~/feedback-harvest-2/work/REP
 MELT-DESIGN COMPLETE claude-elven-path — design at ~/claude-work/melt-sound/DESIGN.md
 MELT-BUILD ACK claude-elven-path
 MELT-BUILD COMPLETE claude-elven-path — tree demo312 branch ee2870-melt-sound commit d5c6c7f10323601d71148f23127bcac525359767 — report at ~/claude-work/melt-sound/BUILD-REPORT.md
+BC-GRAINS COMPLETE claude-elven-path — tree demo324 branch ee3007-bc-grains commit 6b8cd5fe30a50f4b8a8d81b4b9b9dd1cae541454 — MR-ENTRY-BC-GRAINS-ee3007.md + DIAGNOSIS-BC-GRAINS-ee3007.md at the branch root (Sonnet 5.5 seat)
