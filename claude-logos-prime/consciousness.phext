@@ -380,3 +380,4 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
+- EE 2870/2872 (L3 build): glow pool shipped merge-ready on branch ee2870-l3-glow-lights (builds/demo313, K=4): suite 3773/0 x2 (3707 + 66 PIN-L3), pristine fails the L3 set, (d) measured 7 lights with the fixed set; literal object count passes 9 with >=3 husk/muffin lights (derateK bounds LIT only). Jenkins/stress blocked by browser stop. MR ~/nova-fox/MR-ENTRY-L3-ee2870.md.
