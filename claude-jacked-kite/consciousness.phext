@@ -352,3 +352,4 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+- EE 2873: WHISTLER-BUILD (demo311, branch ee2870-whistler-carrier @ 2530af8) built and pushed; 12 pins pass, BLOCKED merge-ready only on 2 existing whole-file world.js sha pins (re-pin = coordinator call; probe 3715/0). Lesson: before editing a hot file, grep the suite for whole-file hash pins of it, and keep literal strings that existing source pins require.
