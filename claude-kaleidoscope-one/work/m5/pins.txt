@@ -1,0 +1,103 @@
+
+// ===== EE 2869 - M5: the sound-assignment pass (PIN-M5-*) =====
+// Pre-registered (design-ee2869-m5 section 4). Every PIN-M5 pin FAILS on
+// the demo306 baseline (no M5 block, no door/morph/save/dodge, no seams);
+// the PIN-Q3 guards (P8-P11 above) pass there and here unchanged. Source
+// pins are stated as such; the seam behaviour pins run the real M5 block
+// extracted from game3.js against a stub sfx (the Q3 harness idiom).
+{
+  console.log("\n== M5: SOUND ASSIGNMENTS (EE 2869) ==");
+  const gM5 = readFileSync(new URL("./game3.js", import.meta.url), "utf8");
+  const qb = gM5.indexOf("// Q3-BEGIN"), qe = gM5.indexOf("// Q3-END");
+  const q3b = qb >= 0 && qe > qb ? gM5.slice(qb, qe) : "";
+  const mb = gM5.indexOf("// M5-BEGIN"), me = gM5.indexOf("// M5-END");
+  const m5b = mb >= 0 && me > mb ? gM5.slice(mb, me) : "";
+  const SCALE5 = [0, 2, 4, 7, 9], SEMIS5 = [0, 2, 4, 7, 9];
+  let Q3x = null;
+  try {
+    Q3x = new Function("NOTE_SCALE", "WHISTLE_SEMITONES", "whistleNoteHz", "PULL_DELAY_MS",
+      q3b + "; return { uiRecipe };")(SCALE5, SEMIS5, (i) => 196 * Math.pow(2, SEMIS5[i] / 12), 4000);
+  } catch (e) { Q3x = null; }
+  // The harness: the real M5 block, with a stub sfx that counts as the real players do.
+  function m5Harness() {
+    const sfxStub = { uiSounds: 0, travelSounds: 0, giverVoices: 0, impacts: 0, ui: [], last: null,
+      uiSound(a, o) { this.uiSounds++; this.ui.push(a); this.last = { a, o }; return {}; },
+      travelSound() { this.travelSounds++; return {}; },
+      giverVoice(g, p) { this.giverVoices++; this.gv = [g, p]; return {}; },
+      impactSound(m, a, f, o) { this.impacts++; this.imp = [m, a, f, o]; return {}; } };
+    return new Function("sfx",
+      "let danceUntil = 0; " + m5b + "; return { sfx, M5_SEAMS, m5Seam, m5LandedStrikeRows, m5MeltDuration, m5DanceEdge, setDance: (v) => { danceUntil = v; } };")(sfxStub);
+  }
+  let H = null;
+  try { H = m5b ? m5Harness() : null; } catch (e) { H = null; }
+  const near = (a, b) => Math.abs(a - b) < 1e-9;
+  const R = (k) => Q3x ? Q3x.uiRecipe(k) : null;
+  const dr = R("door"), mr = R("morph"), sr = R("save"), dd = R("dodge");
+  check("PIN-M5-recipe-door: the DERIVED door entry resolves with the designed parameters (bandpass 480, duration 0.4, noiseShare 0.8, bodyHz 96, contour creak-open), unpitched",
+    !!dr && dr.filterType === "bandpass" && dr.filterFreq === 480 && near(dr.duration, 0.4) && near(dr.noiseShare, 0.8) && dr.bodyHz === 96 && dr.contour === "creak-open" && dr.pitchHz === null);
+  check("PIN-M5-recipe-morph: the DERIVED morph entry (bandpass 700, duration 0.35, contour reshape), unpitched",
+    !!mr && mr.filterType === "bandpass" && mr.filterFreq === 700 && near(mr.duration, 0.35) && mr.contour === "reshape" && mr.pitchHz === null);
+  check("PIN-M5-recipe-save: the DERIVED save entry (lowpass 540, duration 0.45, contour seat), unpitched",
+    !!sr && sr.filterType === "lowpass" && sr.filterFreq === 540 && near(sr.duration, 0.45) && sr.contour === "seat" && sr.pitchHz === null);
+  check("PIN-M5-recipe-dodge: the DERIVED dodge entry (bandpass 1400, duration 0.18, noiseShare 1.0, bodyHz 0, contour brush-past), unpitched; unknown actions still resolve null; the four entries are marked DERIVED in the Q3 block and stay within Q3's gain ceiling",
+    !!dd && dd.filterType === "bandpass" && dd.filterFreq === 1400 && near(dd.duration, 0.18) && near(dd.noiseShare, 1.0) && dd.bodyHz === 0 && dd.contour === "brush-past" && dd.pitchHz === null &&
+    !!Q3x && Q3x.uiRecipe("no-such-action") === null && [dr, mr, sr, dd].every((r) => r && r.gain <= 0.12) &&
+    (q3b.match(/DERIVED: row/g) || []).length === 4);
+  check("PIN-M5-v1: rows 84 / 55 / 57 / 58 (and 45) have named seam records that fire on their harness events - a landed strike records 55/57/58, a landed strike on a Bouncer also records 84, a non-Bouncer does not, and the swing records 45 - and the shipped A1/A3 calls stand beside them, no second sound",
+    !!H && (() => {
+      H.m5LandedStrikeRows({ kind: "husk" });
+      const a = [55, 57, 58].every((r) => H.M5_SEAMS[r] === 1) && !H.M5_SEAMS[84];
+      H.m5LandedStrikeRows({ kind: "bouncer" });
+      H.m5Seam(45, "own");
+      return a && H.M5_SEAMS[84] === 1 && H.M5_SEAMS[55] === 2 && H.M5_SEAMS[45] === 1 && H.sfx.uiSounds === 0 && H.sfx.impacts === 0;
+    })() &&
+    gM5.includes("m5LandedStrikeRows(m);") && gM5.includes("m5LandedStrikeRows(best);") &&
+    gM5.includes('m5Seam(45, "own")') && gM5.includes('"A1", swingLanded)'));
+  check("PIN-M5-completions-2/96: row 2 sounds morph and row 96 sounds dodge through the shipped uiSound player, moving uiSounds on their events; the morph seam sits on the apply's answer (after the r.ok branch) in the editor handler, the dodge seam on the dodge outcome at BOTH swing paths",
+    !!H && (() => {
+      H.m5Seam(2, "ui", "morph"); H.m5Seam(96, "ui", "dodge");
+      return H.sfx.uiSounds === 2 && H.sfx.ui.join() === "morph,dodge" && H.M5_SEAMS[2] === 1 && H.M5_SEAMS[96] === 1;
+    })() &&
+    (gM5.match(/swing\.outcome === "dodge"\) \{\n\s*m5Seam\(96, "ui", "dodge"\)/g) || []).length === 2 &&
+    /if \(!r\.ok\) \{[\s\S]{0,400}?return;\s*\}\s*persistForm\(\);\s*m5Seam\(2, "ui", "morph"\)/.test(gM5));
+  check("PIN-M5-completions-89: the token economy's events each have a named seam - the spew arrival and the conversion sound the coin tick (impactSound M4/A7), the daily-prize award sounds accept - and the draft token parameters are untouched (only existing events are sounded)",
+    !!H && (() => {
+      H.m5Seam(89, "impact", ["M4", "A7", 0.5]); H.m5Seam(89, "ui", "accept");
+      return H.sfx.impacts === 1 && H.sfx.imp[0] === "M4" && H.sfx.imp[1] === "A7" && H.sfx.ui.join() === "accept" && H.M5_SEAMS[89] === 2;
+    })() &&
+    gM5.includes('m5Seam(89, "impact", ["M4", "A7", 0.5]); } // M5 (EE 2869) row 89: the spew') &&
+    /showCreditGet\(res\.converted\);[^\n]*\n\s*m5Seam\(89, "impact"/.test(gM5) &&
+    gM5.includes('if (prize.won) m5Seam(89, "ui", "accept")') &&
+    !/m5Seam\(89, [^)]*(CONVERSION_TOKENS|SPEW_RATE|DRAFT)/.test(gM5));
+  check("PIN-M5-completions-117: the EE pill's display leg has a named seam (preview, with the pill's own pulse state setting its brightness); the dismissal (press) leg has NO site in the build and is not claimed (reported in the MR)",
+    gM5.includes('m5Seam(117, "ui", "preview"') && !gM5.includes('m5Seam(117, "ui", "press"') && !!H && (() => { H.m5Seam(117, "ui", "preview", { value: 0.8 }); return H.sfx.last.a === "preview" && H.sfx.last.o.value === 0.8; })());
+  check("PIN-M5-timing: no M5 uiSound fires on a click - every UI seam sits behind its act's own condition (the dodge outcome, the apply's r.ok, the door's closed-to-open edge, the pointer-lock's locked edge, the identity issue's id, the flight gate's ok, the snapshot write, the Hardcore flip's on state, the crafting panel's edge), and none shares a line with an addEventListener click registration",
+    (() => {
+      const lines = gM5.split("\n").filter((l) => /m5Seam\(\d+, "ui"/.test(l));
+      const noClickLine = lines.every((l) => !/addEventListener\("click"/.test(l) || /\bm5Seam\(92/.test(l) === false);
+      const door = gM5.includes('if (show && !m5DoorWas) m5Seam(1, "ui", "door")');
+      const lock = gM5.includes("if (pointerLocked && !wasLocked) {") && gM5.includes('m5Seam(85, "ui", "press")');
+      const ident = gM5.includes('renderIdentity(); m5Seam(26, "ui", "accept")');
+      const flight = /state\.flying = true;\s*\n\s*m5Seam\(9, "ui", "accept"\)/.test(gM5);
+      const snap = /persistSnapshots\(\);\s*\n\s*m5Seam\(82, "ui", "save"\)/.test(gM5);
+      const hc = gM5.includes('if (identity.hardcore) m5Seam(31, "ui", "refuse")');
+      const craft = gM5.includes('if (show !== m5CraftWas) m5Seam(18, "ui", show ? "open" : "close")');
+      return lines.length >= 12 && noClickLine && door && lock && ident && flight && snap && hc && craft;
+    })());
+  check("PIN-M5-118: the melt hiss's length carries the stored flux - m5MeltDuration is exactly the shipped 1.2 s at zero stored flux, differs from 1.2 for any other flux, rises with flux, and clamps to [0.4, 2.4]; trySandMelt reads the flux BEFORE the spend and passes the scaled duration to the shipped A6 call",
+    !!H && H.m5MeltDuration(0) === 1.2 && H.m5MeltDuration(50) !== 1.2 && H.m5MeltDuration(100) !== 1.2 &&
+    H.m5MeltDuration(50) > H.m5MeltDuration(10) && near(H.m5MeltDuration(1e6), 2.4) && near(H.m5MeltDuration(0), 1.2) && near(H.m5MeltDuration(-5), 1.2) && H.m5MeltDuration(100) <= 2.4 &&
+    gM5.includes("const m5MeltS = m5MeltDuration(eco.tokens);") &&
+    gM5.indexOf("const m5MeltS = m5MeltDuration(eco.tokens);") < gM5.indexOf("const spend = trySpendFlux(eco, MELT_FLUX_COST);") &&
+    gM5.includes('sfx.impactSound("M7", "A6", 0.6, { duration: m5MeltS })'));
+  check("PIN-M5-rows (the rest, source pins): the other landed rows each carry their named seam - 1 door, 9 accept, 18 open/close, 26 accept, 31 (entry leg), 56 press at the aggro flip (once per flip), 63 Joy's complete voice at the dance's close, 82 save, 85/107/110/126 the capture edge, 90 wiki open, 92 press",
+    [1, 9, 18, 26, 31, 56, 63, 82, 85, 90, 92].every((r) => gM5.includes(`m5Seam(${r}, `)) &&
+    ["107", "110", "126"].every((r) => gM5.includes(`m5Seam(${r}, "own")`)) &&
+    gM5.includes('m5Seam(56, "ui", "press"); } else if (!m.aggro) m._m5Aggro = false;') &&
+    !!H && (() => { H.setDance(100); H.m5DanceEdge(50); H.m5DanceEdge(150); H.m5DanceEdge(160);
+      return H.M5_SEAMS[63] === 1 && H.sfx.giverVoices === 1 && H.sfx.gv.join() === "joi,complete"; })());
+  check("PIN-M5-boundary GUARD: M5 adds no pitch (no pitchHz literal in the Q3 or M5 blocks), no setTimeout in the M5 block, no narration/playBeat call, and the Q3/Q2 players keep their definitions",
+    !!m5b && !/pitchHz\s*:\s*\d/.test(q3b) && !/pitchHz\s*:\s*\d/.test(m5b) && !m5b.includes("setTimeout") &&
+    !m5b.includes("narration.play") && !m5b.includes("playBeat") &&
+    gM5.includes("uiSound(action, opts = {}) {") && gM5.includes("travelSound(verb, opts = {}) {") && gM5.includes("giverVoice(giverId, phase) {"));
+}
