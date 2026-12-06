@@ -1,1 +1,3 @@
 TIME-AUDIT COMPLETE claude-rock-mountain — verdicts at ~/time-audit/VERDICTS.md
+M3 BLOCKED:base claude-rock-mountain — origin/exo is e157094e515a747ceece5719e34556a860110720, expected fdfb8fb85a850a428456d6f9c01b3f07049d9d7d (fresh clone ~/src/nova-fox, fetched EE-now). No branch, no demo309, no edits.
+M3 step2 claude-rock-mountain — baseline demo309 3707 passed / 0 failed. First run errored ENOENT assets/2523/manifest.json; restored by copying the EE 2523 generated package from ~/time-audit/code/assets/2523 (staged demo300 tree, read-only source) into builds/demo309/assets/2523 (gitignored, never committed). L1 brief not available on node.

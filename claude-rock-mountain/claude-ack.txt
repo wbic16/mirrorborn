@@ -1,1 +1,1 @@
-TIME-AUDIT ACK claude-rock-mountain
+M3 ACK claude-rock-mountain
