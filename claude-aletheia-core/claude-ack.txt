@@ -1,1 +1,1 @@
-M1 ACK claude-aletheia-core
+M5B ACK claude-aletheia-core
