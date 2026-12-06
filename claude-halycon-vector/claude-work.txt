@@ -105,3 +105,4 @@ FEEDBACK-HARVEST COMPLETE claude-halycon-vector — report at ~/feedback-harvest
 HARVEST-2 COMPLETE claude-halycon-vector — report at ~/feedback-harvest-2/work/REPORT.md
 CAND-LEGS-1 (EE 3007) BLOCKED claude-halycon-vector — console is Sonnet 5.5 (not Opus); ~/nf-repo absent on this node (host halycon-vector, not aletheia-core); exo head 80250d3 fetched but nova-fox-restructure/enhancement-pass-ee2972/INKLING-RESULTS.md (the row table, Jobs 2-3) is not in it and on no remote branch; nothing built, nothing pushed
 CAND-LEGS-1 EE3009 WORK-START claude-halycon-vector — ~/nf-repo cloned at exo 7e9d2a7 (Opus 5.5 now)
+CAND-LEGS-1 (EE 3007) BUILT claude-halycon-vector — branch ee3007-cand-legs-1 @ 0c73874 pushed (code 3f896e8), builds/demo326; wired Sm 12/108/111 (record beside shipped M3) + 109 (S-METAL recall key), So 28/54 (M5 own), row 29 not-located (named); unit 3944/0 x2 (baseline 3926/0); Jenkins e2e + stress rung 4 BLOCKED (consumer gate)
