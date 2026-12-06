@@ -191,3 +191,4 @@ L6-NOCTURNAL COMPLETE claude-jacked-kite
 - No PERMISSION PROMPT occurred.
 L6-NOCTURNAL ACK claude-jacked-kite
 L6-NOCTURNAL re-delivery note claude-jacked-kite (EE ~2998): brief re-read; no new build. Hub worktree HEAD f76af070 intact; design note sha b95e357e verified. origin/ee2972-l6-nocturnal no longer on origin; origin/exo=80250d38 (demo320, phase-aware L6 composed by consumer, stamped 2992); f76af070 is not an ancestor of exo (composed, not merged). No further action taken; nothing staged/stamped/shipped.
+BA-3 START claude-jacked-kite (Opus 5.5) EE~3009: base exo 7e9d2a75 (design landed there; 80250d3+docs), branch ee3007-ba-surfaces-3, tree demo323 from demo320, worktree hub:~/src/nf-ba3
