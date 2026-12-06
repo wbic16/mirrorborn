@@ -2816,7 +2816,7 @@
   ok  GRAIN pin: packing is a class in 0..3
   ok  MICRO pin: the hoisted exclusion set answers identically to the per-cell scan (record entries and the slope's own carve footprint)
   ok  MICRO pin: a threaded melt is the same melt (wouldFlow, the changed set in order, the layer state)
-  ok  PERF pin: thermal tick budget — under 3 ms per 1k active-cell ticks (measured 0.26)
+  ok  PERF pin: thermal tick budget — under 3 ms per 1k active-cell ticks (measured 0.25)
   ok  PERF pin: a melt press against a 1,500-entry record costs under 12 ms end to end (measured 1.16)
   ok  atmo-112: wind deterministic — same realm, same tick, same wind
   ok  atmo-112: the wind is the realm's own
@@ -3851,73 +3851,31 @@
   ok  PIN-DIST-2: the fight layer and the state surface agree (surface blocks/2 within 0.75 of the fight layer's cell distance; a lunge-range monster, Chebyshev <= 2 cells, never reports > 6 blocks)
   ok  PIN-DIST-2b: a second staged pair reports its true distance (cell (7,9), fox (10,20): 5.5 blocks +/-0.05)
   ok  PIN-DIST-3: monstersNear carries dist computed via monsterDistFor (source, stated as such)
-  ok  PIN-L3-0: game3.js carries the L3 pool core between its markers
-  ok  PIN-L3 (a) 200 clusters, K=0: pool <= K over 300 pools
-  ok  PIN-L3 (a) 200 clusters, K=0: no duplicate holders
-  ok  PIN-L3 (a) 200 clusters, K=1: pool <= K over 300 pools
-  ok  PIN-L3 (a) 200 clusters, K=1: no duplicate holders
-  ok  PIN-L3 (a) 200 clusters, K=2: pool <= K over 300 pools
-  ok  PIN-L3 (a) 200 clusters, K=2: no duplicate holders
-  ok  PIN-L3 (a) 200 clusters, K=4: pool <= K over 300 pools
-  ok  PIN-L3 (a) 200 clusters, K=4: no duplicate holders
-  ok  PIN-L3 (a) 200 clusters, K=6: pool <= K over 300 pools
-  ok  PIN-L3 (a) 200 clusters, K=6: no duplicate holders
-  ok  PIN-L3 (a) 200 clusters in range: pool is FULL at K=4 (cap respected and used)
-  ok  PIN-L3 (a) empty field -> empty pool; stale incumbent is removed
-  ok  PIN-L3 (b) nearest cluster holds a light on all 1000 walking-camera pools
-  ok  PIN-L3 (b) exact distance tie -> lowest id wins (deterministic)
-  ok  PIN-L3 (b) a cluster beyond RANGE is not pooled (nearest-holds applies to in-range clusters)
-  ok  PIN-L3 (b) nearest is force-admitted even when nearer by less than the hysteresis margin
-  ok  PIN-L3 (hyst) 200 dithering pools at a near-tie boundary -> 0 light swaps
-  ok  PIN-L3 (hyst) a clearly-nearer challenger displaces the farthest incumbent
-FAIL  PIN-L3 (c) ember intensity is NON-constant over one flicker cycle span=0.000
-  ok  PIN-L3 (c) crystal intensity is CONSTANT over one flicker cycle
-  ok  PIN-L3 (c) deepstone intensity is CONSTANT over one flicker cycle
-  ok  PIN-L3 (c) ember never goes dark (min >= CALM*base) and never exceeds CALM+SWELL
-  ok  PIN-L3 (c) ember is periodic at flickerCycleTicks (value repeats after one cycle)
-  ok  PIN-L3 (c) ember beat shape: swell during the BURST ticks, calm hold through the STOP ticks
-  ok  PIN-L3 (c) per-cluster phases differ across a field (not in unison)
-  ok  PIN-L3 (c) phase is stable for an id and lies in [0, cycle)
-  ok  PIN-L3 (cluster) a lone block is not a cluster
-  ok  PIN-L3 (cluster) a face-adjacent PAIR is not a cluster (no member has 2 glow neighbours)
-  ok  PIN-L3 (cluster) three in a row is a cluster (the middle has 2 glow neighbours)
-  ok  PIN-L3 (cluster) diagonal neighbours do not join (face adjacency only)
-  ok  PIN-L3 (cluster) mixed types do not join: 2 ember + 2 crystal adjacent -> none
-  ok  PIN-L3 (cluster) centroid is the mean of block CENTRES
-  ok  PIN-L3 (cluster) a U-shape needing -x traversal is ONE cluster of 7
-  ok  PIN-L3 (cluster) a U-shape needing -y traversal is ONE cluster of 7
-  ok  PIN-L3 (cluster) a U-shape needing -z traversal is ONE cluster of 7
-  ok  PIN-L3 (cluster) a cluster straddling a chunk edge is one cluster (world-coordinate registry)
-  ok  PIN-L3 (cluster) per-chunk halves alone would NOT be clusters (why the registry is cross-chunk)
-  ok  PIN-L3 (cluster) id is independent of input order
-  ok  PIN-L3 (cluster) id survives adding a block at the NON-minimal end
-  ok  PIN-L3 (cluster) a 128-block slab splits into 4x4x4-cell clusters (each centroid sits inside the glow)
-  ok  PIN-L3 (cluster) output is sorted and deterministic
-  ok  PIN-L3 (acct) derateK: nothing else standing -> K unchanged
-  ok  PIN-L3 (acct) derateK: pool + standing never exceeds 9 for any standing count
-  ok  PIN-L3 (acct) derateK: 6 others -> pool 3; 9+ others -> pool 0 (never negative)
-  ok  PIN-L3 (core) the lifted core defines no flickerCycleTicks mirror and no FLICKER_* constants (it uses world.js's)
-  ok  PIN-L3 (core) K is POOL_K = 4 (the K=4 fallback governs this build)
-  ok  PIN-L3 (d) pool creation: exactly POOL_K=4 PointLights, intensity 0 at creation, all permanent in the scene
-  ok  PIN-L3 (d) MEASURED: main-scene dynamic lights (Point+Spot, intensity-0 counted) with the pool full and the worst FIXED standing set (lamp + door + bore) = 7 (pool 4 + standing 3); <= 9
-  [PIN-L3 (d) measured] pool=4 standing=3 total=7 (cap 9)
-  ok  PIN-L3 (d) derateK in the RUNTIME: lit pool slots <= K_eff = derateK(4, standing) and lit + standing <= 9 (standing 3..15; standing:lit = 3:4 4:4 5:4 6:3 7:2 8:1 9:0 10:0 11:0 15:0)
-  ok  PIN-L3 (b) runtime: both in-range clusters hold a light after the fade (the nearest included)
-FAIL  PIN-L3 (c) runtime: the EMBER light's intensity is NON-constant over one flicker cycle (span 0.000) 
-  ok  PIN-L3 (c) runtime: the CRYSTAL light's intensity is CONSTANT over one flicker cycle
-  ok  PIN-L3 (c) runtime: EMBER colour 0xff7a2a, CRYSTAL = the realm accent2
-  ok  PIN-L3 (d) runtime: the number of lights in the scene never changes while pooling (4 before, 4 after; no add/remove)
-  ok  PIN-L3 (d) runtime: no pool light is ever .visible-toggled (shader-recompile rule)
-  ok  PIN-L3 (handover) a slot's light moves only while dark: 0 position jumps while lit across a full re-pool
-  ok  PIN-L3 (realm) a realm change fades the pool out: nova's cluster lights nothing in delta
-  ok  PIN-L3 (struct) GLOW_BLOCKS unchanged: still exactly EMBER, DEEPSTONE, CRYSTAL
-  ok  PIN-L3 (struct) the mesher registers only main-scene current-realm meshes with an exposed face (never portal views)
-  ok  PIN-L3 (struct) the registry entry is deleted with the chunk (drop path) and marks the registry dirty
-  ok  PIN-L3 (struct) the pool is created once at scene setup beside the sun, and stepped beside stepWater
-  ok  PIN-L3 (struct) clustering is never done in the mesher (findClusters is called only from stepGlowPool)
-  ok  PIN-L3 (struct) DEEPSTONE colour DERIVED 0xc28b52 from the Heart braid on its tile; EMBER 0xff7a2a; distance 16, decay 1.6
-  ok  PIN-L3 (d) light creation sites in game3.js = 8 (lamp, telling door, husk, muffin halo, bore, 2 portal-view lights are separate scenes... counted: 5)
-  ok  PIN-L3 (e) the pristine baseline (demo306) has NO pool: no glowRegistry, no createGlowPool, no stepGlowPool, no L3 markers
+  ok  PIN-M4B -0: game3.js carries the M4B block between its markers
+  ok  PIN-M4B -recipe: all 21 target rows are accounted for — 13 landed (2, 9, 27, 28, 30, 54, 67/70/72, 89, 106, 109, 121) + 8 confirmed-unseamed (7, 11, 13, 46, 68, 75, 120, 122)
+  ok  PIN-M4B -recipe: every landed row resolves to a real recipe from the SHIPPED vocabulary (materials M1-M8, actions A1-A7 only)
+  ok  PIN-M4B -recipe: no M4 vocabulary is redefined — the M4B block names no A8/A9/A10 action and no M9 material (composition rule)
+  ok  PIN-M4B -recipe: the designed material/action/force per row (2 A4 fox-flesh; 9 A7 metal; 27/28/54 A2 guardian; 67/70/72 A4 ground; 89 A7 coin metal; 106/121 A4 ground)
+  ok  PIN-M4B -recipe: row 30 resolves the admitted monster's material through materialForKind (bouncer M4, stratum M3, a bloom M1) as A7 at force 0.4 — no literal
+  ok  PIN-M4B -recipe: row 109 — metal (M4) for the recall key, the ground default (M6) for every other action button, both A4
+  ok  PIN-M4B -recipe: rows 70 and 72 alias row 67's one site — one record, three rows named
+  ok  PIN-M4B -unseamed: each confirmed-unseamed row carries searched evidence (a non-empty why) and resolves to nothing — never forced
+  ok  PIN-M4B -recipe: an unknown row resolves to nothing
+  ok  PIN-M4B -force0: force-0 calls stay silent at every landed seam (the whiff rule survives the pass)
+  ok  PIN-M4B -seam-30: the bubble-admission seam plays A7 in the admitted kind's material (bouncer M4, stratum M3)
+  ok  PIN-M4B -seam-67/70/72: one press plays ONE sound and counts all three rows together
+  ok  PIN-M4B -seam-family-counts: every other landed row's seam call increments impactSound and its own row counter once
+  ok  PIN-M4B -seam-guard: with no sfx (the unit harness) a seam call is a typeof-guarded no-op, never a throw
+  ok  PIN-M4B -site-30: syncMonsterMeshes fires row 30 on the engaged/aggro edge, once per admission (m4bAdmitted)
+  ok  PIN-M4B -site-2: the form-apply success and the form-clear handlers each fire row 2 (the refused apply does not)
+  ok  PIN-M4B -site-9: the flight gate edge fires row 9 only when the gate turns true after a read that found it false (the first read records the standing state)
+  ok  PIN-M4B -site-54/27: the post-boss pull's grip (beginSlidersPull) fires row 54 and the Hall letting go (slidersPullCross, after the crossing starts) fires row 27
+FAIL  PIN-M4B -site-28: the guardian's own landed-hit branch fires row 28 once per encounter and the encounter's end re-arms it 
+  ok  PIN-M4B -site-67/70/72: the variants press fires the contact leg from the SAME listener as Q3's uiSound press
+  ok  PIN-M4B -site-89: a spew arrival and the daily prize's win each fire row 89 beside the shipped credit seams
+  ok  PIN-M4B -site-106: the touch row's own handlers fire row 106 — tBtn (dock ids), the run stone, the recall stone
+  ok  PIN-M4B -site-109: fireBarEntry (the single action-button site) and #btn-recall's click fire row 109
+  ok  PIN-M4B -site-121: useViewport fires row 121 once the pane is resolved
+  ok  PIN-M4B -seam-no-literal: no seam names a material literal a resolver could have produced (only the coin's and the license's metal are fixed)
 
-3771 passed, 2 failed
-m1 rc=1
+3732 passed, 1 failed

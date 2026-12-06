@@ -980,18 +980,19 @@ try {
       return near.distance === 1 && far.distance > 89 &&
         near.radius < bridge.radius && bridge.radius < far.radius;
     })()`) === true);
-  const carryIds = await evalJs(`(() => {
-    const r = NOVA_FOX3.state.rift;
-    const near = NOVA_FOX3.sub.spawnMonster("nova",
-      Math.floor((r.x + 1.5) / 2), Math.floor(r.z / 2), "surface");
-    const far = NOVA_FOX3.sub.spawnMonster("nova", 55, 55, "surface");
-    return { near: near && near.id, far: far && far.id };
-  })()`);
+  let carryIds = { near: null, far: null };
   // EE 2872 (e2e triage, near-monster carry): snapshot the carry
   // pair at the crossing moment. The carry contract judges
   // proximity WHEN THE RING IS CROSSED (computeCarried, game3.js),
   // so the state that decides the check below is the state after
   // the fold wait — alive? hp? where? — the fox's state rides too.
+  // The pair itself is ALSO staged after the fold wait (below):
+  // Jenkins #235's snapshot caught the near monster already dead
+  // at the crossing moment (hp 0, in range, fox unhurt) — the
+  // fox's ruled proximity auto-attack (EE 1955, default ON per
+  // EE 1857) killed the hostile parked beside it during the 26 s
+  // wait. Staging the pair at the crossing judges the carry on
+  // the state the contract names; every assertion is unchanged.
   const carrySnapNow = async () => evalJs(`(() => {
     const S = NOVA_FOX3, st = S.state;
     const snap = (id) => { const m = S.sub.monsters.find((mm) => mm.id === id);
@@ -1008,6 +1009,23 @@ try {
   check("the door outlives the old 25-second fold — it stands in range",
     await evalJs("NOVA_FOX3.portalState().open") === true &&
     await evalJs("NOVA_FOX3.portalState().linkId") === linkId);
+  // EE 2872 (run #236): with the pair staged at the crossing the
+  // near monster was alive and in range at the crossing moment —
+  // and dead, uncarried, after the walk: it closed on the fox
+  // during the approach and the proximity auto-attack killed it
+  // before the transit snapshot (the far monster, out of reach,
+  // stood untouched at hp 3 in both snapshots — the control).
+  // The carry contract is judged with the fight preference off,
+  // through the game's own menu row (the same staging verb the
+  // menu section plays), and restored ON right after the leg.
+  await evalJs("document.getElementById('menu-autoattack').click()");
+  carryIds = await evalJs(`(() => {
+    const r = NOVA_FOX3.state.rift;
+    const near = NOVA_FOX3.sub.spawnMonster("nova",
+      Math.floor((r.x + 1.5) / 2), Math.floor(r.z / 2), "surface");
+    const far = NOVA_FOX3.sub.spawnMonster("nova", 55, 55, "surface");
+    return { near: near && near.id, far: far && far.id };
+  })()`);
   console.log(`  .. carry pair at the crossing moment: ${JSON.stringify(await carrySnapNow())}`);
   await walkThroughRift("ashfall");
   check("crossing through the standing door reaches Ashfall",
@@ -1024,6 +1042,7 @@ try {
   check("the far monster stayed home",
     await evalJs(`(() => { const m = NOVA_FOX3.sub.monsters.find(m => m.id === ${carryIds.far});
       return !!m && m.realmId === "nova"; })()`) === true);
+  await evalJs("document.getElementById('menu-autoattack').click()"); // restore the shipped default ON
   // EE 1642 (door diagnosis EE 1641): this leg carried no state
   // logging at all — snap the return leg's state so any future
   // failure here carries evidence, not just a timeout label.

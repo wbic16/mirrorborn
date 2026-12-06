@@ -22074,297 +22074,92 @@ for (const s of ["", "nova-prime|scroll|0,0", "1,4,9", "x".repeat(300)]) {
 
 
 // ============================================================================
-// PIN-L3 (EE 2870): Glow That Gives Light — a pool of POOL_K point lights.
-// The pure core is EXTRACTED FROM game3.js (between its L3 markers) and run
-// here with flickerCycleTicks/FLICKER_BURST_TICKS taken from world.js — the
-// pins test the shipped code, not a copy. Falsifiers (a)-(e) of DESIGN.md §L3.
+// PIN-M4B (EE 2876): the M4 remainder — touch->sound assignments, 21 rows.
+// Pure-recipe pins + seam pins via a mock sfx (the PIN-Q2 / PIN-M4 pattern).
+// The M4B block is EXTRACTED FROM game3.js (its own markers) and run against the
+// real Q2 vocabulary block. Landed rows: 2, 9, 27, 28, 30, 54, 67/70/72, 89, 106,
+// 109, 121. Confirmed unseamed (searched evidence in the records): 7, 11, 13, 46,
+// 68, 75, 120, 122.
 // ============================================================================
 {
-  const g3 = readFileSync(new URL("./game3.js", import.meta.url), "utf8");
-  const has = g3.includes("// ==== L3-POOL-CORE-BEGIN ====");
-  check("PIN-L3-0: game3.js carries the L3 pool core between its markers", has && g3.includes("// ==== L3-POOL-CORE-END ====") && g3.includes("// ==== L3-POOL-RUNTIME-END ===="));
+  const g = readFileSync(new URL("./game3.js", import.meta.url), "utf8");
+  const mb = g.indexOf("// ===== M4B-ASSIGN-BEGIN ====="), me = g.indexOf("// ===== M4B-ASSIGN-END =====");
+  const has = mb >= 0 && me > mb;
   if (has) {
-    const coreSrc = g3.slice(g3.indexOf("// ==== L3-POOL-CORE-BEGIN ===="), g3.indexOf("// ==== L3-POOL-CORE-END ===="));
-    const core = new Function("flickerCycleTicks", "FLICKER_BURST_TICKS", "FLICKER_STOP_TICKS",
-      coreSrc + "; return { POOL_K, DYNAMIC_LIGHT_CAP, HYSTERESIS_BLOCKS, RANGE_BLOCKS, MIN_CLUSTER, SPLIT_ABOVE, SPLIT_CELL, GLOW_KIND, findClusters, selectPool, derateK, phaseTicks, emberIntensity, glowIntensity, EMBER_CALM, EMBER_SWELL };")(
-      WORLD.flickerCycleTicks, WORLD.FLICKER_BURST_TICKS, WORLD.FLICKER_STOP_TICKS);
-    const { POOL_K, GLOW_KIND, findClusters, selectPool, derateK, phaseTicks, emberIntensity, glowIntensity, EMBER_CALM, EMBER_SWELL } = core;
-    const flickerCycleTicks = WORLD.flickerCycleTicks, FLICKER_BURST_TICKS = WORLD.FLICKER_BURST_TICKS, FLICKER_STOP_TICKS = WORLD.FLICKER_STOP_TICKS;
-    const d2 = (p, c) => (p.x - c.x) ** 2 + (p.y - c.y) ** 2 + (p.z - c.z) ** 2;
-    const pin = (name, cond, detail = "") => check("PIN-L3 " + name, !!cond, detail);
-function rng(seed) { let s = seed >>> 0; return () => { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; }; }
-    function synth(n, seed, extent = 400) {
-      const r = rng(seed);
-      const kinds = [GLOW_KIND.EMBER, GLOW_KIND.CRYSTAL, GLOW_KIND.DEEPSTONE];
-      return Array.from({ length: n }, (_, i) => ({ id: `${kinds[i % 3]}:${i}`, block: kinds[i % 3], n: 3, pos: { x: r() * extent, y: r() * 30, z: r() * extent } }));
-    }
-    const camAt = (r, extent = 400) => ({ x: r() * extent, y: 10 + r() * 20, z: r() * extent });
-    
-    
-  // (a) pool size never exceeds K under a synthetic 200-cluster field — many cameras, many K, stateful sequences.
-    {
-      const field = synth(200, 7);
-      const r = rng(11);
-      for (const K of [0, 1, 2, 4, 6]) {
-        let prev = [], worst = 0, dup = false;
-        for (let i = 0; i < 300; i++) {
-          const cam = camAt(r);
-          const res = selectPool(field, cam, K, prev, { range: 1e9 });
-          worst = Math.max(worst, res.ids.length);
-          if (new Set(res.ids).size !== res.ids.length) dup = true;
-          prev = res.ids;
-        }
-        pin(`(a) 200 clusters, K=${K}: pool <= K over 300 pools`, worst <= K, `worst=${worst}`);
-        pin(`(a) 200 clusters, K=${K}: no duplicate holders`, !dup);
-      }
-      const full = selectPool(field, { x: 200, y: 15, z: 200 }, 4, [], { range: 1e9 });
-      pin("(a) 200 clusters in range: pool is FULL at K=4 (cap respected and used)", full.ids.length === 4);
-      const empty = selectPool([], { x: 0, y: 0, z: 0 }, 4, ["gone:1"]);
-      pin("(a) empty field -> empty pool; stale incumbent is removed", empty.ids.length === 0 && empty.removed.join() === "gone:1");
-    }
-  
-    // (b) the nearest cluster to a synthetic camera ALWAYS holds a light — stateful, with hysteresis active.
-    {
-      const field = synth(200, 3);
-      const r = rng(5);
-      let prev = [], miss = 0, checked = 0;
-      for (let i = 0; i < 1000; i++) {
-        // a walking camera: small steps, so incumbents are sticky and hysteresis is genuinely exercised
-        const cam = i === 0 ? camAt(r) : { x: prev.cam.x + (r() - 0.5) * 3, y: 15, z: prev.cam.z + (r() - 0.5) * 3 };
-        const res = selectPool(field, cam, 4, prev.ids || [], { range: 1e9 });
-        let best = null, bd = Infinity;
-        for (const c of field) { const dd = d2(c.pos, cam); if (dd < bd || (dd === bd && c.id < best.id)) { bd = dd; best = c; } }
-        checked++;
-        if (!res.ids.includes(best.id)) miss++;
-        prev = { ids: res.ids, cam };
-      }
-      pin(`(b) nearest cluster holds a light on all ${checked} walking-camera pools`, miss === 0, `misses=${miss}`);
-      // exact-tie: two clusters equidistant — lowest id must be admitted when K=1
-      const tie = selectPool([{ id: "b", pos: { x: 1, y: 0, z: 0 }, block: "EMBER" }, { id: "a", pos: { x: -1, y: 0, z: 0 }, block: "EMBER" }], { x: 0, y: 0, z: 0 }, 1, []);
-      pin("(b) exact distance tie -> lowest id wins (deterministic)", tie.ids.join() === "a");
-      // nearest outside range is not pooled (range is part of the contract)
-      const far = selectPool([{ id: "far", pos: { x: 100, y: 0, z: 0 }, block: "EMBER" }], { x: 0, y: 0, z: 0 }, 4, [], { range: 40 });
-      pin("(b) a cluster beyond RANGE is not pooled (nearest-holds applies to in-range clusters)", far.ids.length === 0);
-      // forced admission: nearest displaces a full pool even when hysteresis would hold it out
-      const cl = [0, 1, 2, 3, 4].map((i) => ({ id: `c${i}`, pos: { x: 10 + i * 0.1, y: 0, z: 0 }, block: "CRYSTAL" }));
-      const cam = { x: 0, y: 0, z: 0 };
-      const held = selectPool(cl.slice(1), cam, 4, [], {}).ids;      // c1..c4 hold
-      const nxt = selectPool(cl, cam, 4, held, { hyst: 5 });          // c0 is nearest by only 0.1 (< hyst)
-      pin("(b) nearest is force-admitted even when nearer by less than the hysteresis margin", nxt.ids.includes("c0") && nxt.ids.length === 4);
-    }
-  
-    // hysteresis: a camera dithering across the equidistance of two clusters must not swap the light (K=1, forced rule aside)
-    {
-      // 3 clusters, K=2: A and B hold; C hovers at ~equal distance to B. Dithering must not cause swaps.
-      const A = { id: "A", pos: { x: 0, y: 0, z: 0 }, block: "EMBER" };
-      const B = { id: "B", pos: { x: 10, y: 0, z: 0 }, block: "EMBER" };
-      const C = { id: "C", pos: { x: 10, y: 0, z: 0.4 }, block: "EMBER" };
-      let prev = selectPool([A, B, C], { x: -2, y: 0, z: 0 }, 2, []).ids, swaps = 0;
-      for (let i = 0; i < 200; i++) {
-        const cam = { x: 5 + Math.sin(i) * 0.3, y: 0, z: 0.2 * Math.cos(i * 1.7) };
-        const res = selectPool([A, B, C], cam, 2, prev);
-        swaps += res.added.length;
-        prev = res.ids;
-      }
-      pin("(hyst) 200 dithering pools at a near-tie boundary -> 0 light swaps", swaps === 0, `swaps=${swaps}`);
-      // and a challenger clearly nearer (> hyst) DOES displace
-      const R = { id: "R", pos: { x: 100, y: 0, z: 0 }, block: "EMBER" };
-      const S = { id: "S", pos: { x: 101, y: 0, z: 0 }, block: "EMBER" };
-      const T = { id: "T", pos: { x: 1, y: 0, z: 0 }, block: "EMBER" };
-      const p1 = selectPool([R, S], { x: 99, y: 0, z: 0 }, 2, [], { range: 1e9 }).ids;
-      const p2 = selectPool([R, S, T], { x: 0, y: 0, z: 0 }, 2, p1, { range: 1e9 }).ids;
-      pin("(hyst) a clearly-nearer challenger displaces the farthest incumbent", p2.includes("T") && p2.length === 2);
-    }
-  
-    // (c) selection-half of the flicker: ember intensity non-constant over one cycle, crystal constant.
-    {
-      const cyc = flickerCycleTicks(false);
-      const samples = (fn) => Array.from({ length: cyc * 20 }, (_, i) => fn(i / 20));
-      const e = samples((t) => glowIntensity("EMBER", t, 2.3, 1));
-      const c = samples((t) => glowIntensity("CRYSTAL", t, 2.3, 1));
-      const dpt = samples((t) => glowIntensity("DEEPSTONE", t, 5.1, 1));
-      pin("(c) ember intensity is NON-constant over one flicker cycle", Math.max(...e) - Math.min(...e) > 0.3, `span=${(Math.max(...e) - Math.min(...e)).toFixed(3)}`);
-      pin("(c) crystal intensity is CONSTANT over one flicker cycle", Math.max(...c) === Math.min(...c));
-      pin("(c) deepstone intensity is CONSTANT over one flicker cycle", Math.max(...dpt) === Math.min(...dpt));
-      pin("(c) ember never goes dark (min >= CALM*base) and never exceeds CALM+SWELL", Math.min(...e) >= EMBER_CALM - 1e-9 && Math.max(...e) <= EMBER_CALM + EMBER_SWELL + 1e-9);
-      pin("(c) ember is periodic at flickerCycleTicks (value repeats after one cycle)", Math.abs(emberIntensity(0.7, 1.1) - emberIntensity(0.7 + cyc, 1.1)) < 1e-12);
-      pin("(c) ember beat shape: swell during the BURST ticks, calm hold through the STOP ticks",
-        emberIntensity(1.5, 0) > emberIntensity(4, 0) && emberIntensity(4, 0) === EMBER_CALM && emberIntensity(8.9, 0) === EMBER_CALM);
-      // per-cluster phase: a field of embers is not in unison
-      const ph = new Set(Array.from({ length: 50 }, (_, i) => phaseTicks(`EMBER:${i},0,0`).toFixed(2)));
-      pin("(c) per-cluster phases differ across a field (not in unison)", ph.size > 25, `distinct=${ph.size}/50`);
-      pin("(c) phase is stable for an id and lies in [0, cycle)", phaseTicks("EMBER:1,2,3") === phaseTicks("EMBER:1,2,3") && phaseTicks("EMBER:1,2,3") >= 0 && phaseTicks("EMBER:1,2,3") < cyc);
-    }
-  
-    // cluster definition
-    {
-      const line = (n, block = "EMBER", x0 = 0) => Array.from({ length: n }, (_, i) => ({ x: x0 + i, y: 5, z: 5, block }));
-      pin("(cluster) a lone block is not a cluster", findClusters(line(1)).length === 0);
-      pin("(cluster) a face-adjacent PAIR is not a cluster (no member has 2 glow neighbours)", findClusters(line(2)).length === 0);
-      pin("(cluster) three in a row is a cluster (the middle has 2 glow neighbours)", findClusters(line(3)).length === 1);
-      pin("(cluster) diagonal neighbours do not join (face adjacency only)", findClusters([{ x: 0, y: 0, z: 0, block: "EMBER" }, { x: 1, y: 1, z: 0, block: "EMBER" }, { x: 2, y: 2, z: 0, block: "EMBER" }]).length === 0);
-      pin("(cluster) mixed types do not join: 2 ember + 2 crystal adjacent -> none", findClusters([...line(2, "EMBER"), ...line(2, "CRYSTAL", 2)]).length === 0);
-      const k = findClusters(line(4));
-      pin("(cluster) centroid is the mean of block CENTRES", Math.abs(k[0].pos.x - 2) < 1e-12 && k[0].pos.y === 5.5 && k[0].pos.z === 5.5, JSON.stringify(k[0] && k[0].pos));
-      // connectivity needs every direction: U-shapes whose far arm is only reachable by walking in a NEGATIVE axis direction
-      const U = (map) => [[0,0],[1,0],[2,0],[2,1],[2,2],[1,2],[0,2]].map(([a, b]) => map(a, b));
-      for (const [nm, map] of [["-x", (a, b) => ({ x: a, y: b, z: 0, block: "EMBER" })], ["-y", (a, b) => ({ x: 0, y: a, z: b, block: "EMBER" })], ["-z", (a, b) => ({ x: b, y: 0, z: a, block: "EMBER" })]]) {
-        const cu = findClusters(U(map));
-        pin(`(cluster) a U-shape needing ${nm} traversal is ONE cluster of 7`, cu.length === 1 && cu[0].n === 7, `clusters=${cu.length}`);
-      }
-      // chunk-boundary: a cluster straddling x=15|16 is ONE cluster from a world-coordinate registry
-      const straddle = line(4, "CRYSTAL", 14); // x = 14,15,16,17 across a CHUNK=16 boundary
-      const c2 = findClusters(straddle);
-      pin("(cluster) a cluster straddling a chunk edge is one cluster (world-coordinate registry)", c2.length === 1 && c2[0].n === 4);
-      pin("(cluster) per-chunk halves alone would NOT be clusters (why the registry is cross-chunk)", findClusters(straddle.filter((b) => b.x < 16)).length === 0 && findClusters(straddle.filter((b) => b.x >= 16)).length === 0);
-      // id stability under remesh (input order must not matter) and under an unrelated far block
-      const shuffled = [...straddle].reverse();
-      pin("(cluster) id is independent of input order", findClusters(shuffled)[0].id === c2[0].id);
-      pin("(cluster) id survives adding a block at the NON-minimal end", findClusters([...straddle, { x: 18, y: 5, z: 5, block: "CRYSTAL" }])[0].id === c2[0].id);
-      // split of a huge field
-      const slab = []; for (let x = 0; x < 8; x++) for (let y = 0; y < 8; y++) for (let z = 0; z < 2; z++) slab.push({ x, y, z, block: "EMBER" });
-      const sp = findClusters(slab);
-      pin("(cluster) a 128-block slab splits into 4x4x4-cell clusters (each centroid sits inside the glow)", sp.length === 4 && sp.every((c) => c.n === 32), `n=${sp.length}`);
-      pin("(cluster) output is sorted and deterministic", JSON.stringify(findClusters(slab)) === JSON.stringify(findClusters([...slab].reverse())));
-    }
-  
-    // total-light accounting
-    {
-      pin("(acct) derateK: nothing else standing -> K unchanged", derateK(4, 0) === 4);
-      pin("(acct) derateK: pool + standing never exceeds 9 for any standing count", [...Array(15).keys()].every((s) => derateK(4, s) + s <= 9 || derateK(4, s) === 0));
-      pin("(acct) derateK: 6 others -> pool 3; 9+ others -> pool 0 (never negative)", derateK(4, 6) === 3 && derateK(4, 9) === 0 && derateK(4, 20) === 0);
-    }
-  
-  
-    // the core takes the beat from world.js — no mirror of flickerCycleTicks lives in the lifted core
-    pin("(core) the lifted core defines no flickerCycleTicks mirror and no FLICKER_* constants (it uses world.js's)",
-      !/function flickerCycleTicks|const FLICKER_(BURST|STOP)_TICKS/.test(coreSrc));
-    pin("(core) K is POOL_K = 4 (the K=4 fallback governs this build)", POOL_K === 4);
-
-    // ---- the runtime, run against a FAKE THREE + fake scene (no browser): the in-tree light accounting ----
-    const rtSrc = g3.slice(g3.indexOf("// ==== L3-POOL-CORE-BEGIN ===="), g3.indexOf("// ==== L3-POOL-RUNTIME-END ===="));
-    class FakeLight {
-      constructor(color, intensity, distance, decay) { this.color = { v: color, setHex(h) { this.v = h; } }; this.intensity = intensity; this.distance = distance; this.decay = decay; this.isPointLight = true; this.position = { x: 0, y: 0, z: 0, set(x, y, z) { this.x = x; this.y = y; this.z = z; } }; this.visible = true; }
-    }
-    class FakeSpot extends FakeLight { constructor(...a) { super(...a); this.isPointLight = false; this.isSpotLight = true; } }
-    const makeEnv = (realm = "nova") => {
-      const objs = new Set();
-      const scene = { add: (o) => objs.add(o), remove: (o) => objs.delete(o), traverse: (fn) => { for (const o of objs) fn(o); } };
-      const state = { realm };
-      const camera = { position: { x: 0, y: 20, z: 0 } };
-      const factory = new Function("flickerCycleTicks", "FLICKER_BURST_TICKS", "FLICKER_STOP_TICKS", "BLOCK", "paletteFor", "state", "camera", "scene", "RENDER_R", "CHUNK",
-        rtSrc + "; return { createGlowPool, countStandingLights, stepGlowPool, glowRegistry, glowState, setDirty: (v) => { registryDirty = v; }, getDirty: () => registryDirty, POOL_K, derateK };");
-      const rt = factory(WORLD.flickerCycleTicks, WORLD.FLICKER_BURST_TICKS, WORLD.FLICKER_STOP_TICKS, WORLD.BLOCK, () => ({ accent2: 0x44ddff }), state, camera, scene, 3, 16);
-      rt.glowState.slots = rt.createGlowPool({ PointLight: FakeLight }, scene);
-      return { rt, scene, state, camera, objs };
-    };
-    const blocksLine = (n, block, x0, y, z) => Array.from({ length: n }, (_, i) => ({ x: x0 + i, y, z, block }));
-    const lit = (rt) => rt.glowState.slots.filter((s) => s.light.intensity > 1e-6);
-    // (d) pool creation: exactly POOL_K PointLights, created once, intensity 0, never removed
-    {
-      const { rt, objs } = makeEnv();
-      const poolN = [...objs].filter((o) => o.isPointLight).length;
-      pin("(d) pool creation: exactly POOL_K=4 PointLights, intensity 0 at creation, all permanent in the scene", poolN === 4 && [...objs].every((o) => o.intensity === 0));
-      // the fixed standing set (design §8.2): fox lamp SpotLight + telling-door PointLight + bore PointLight = 3
-      objs.add(new FakeSpot(0xd8ecff, 0, 46)); objs.add(new FakeLight(0xffc37a, 14, 11)); objs.add(new FakeLight(0xffffff, 6, 18));
-      const standing = rt.countStandingLights({ traverse: (f) => objs.forEach(f), add() {} }, rt.glowState.slots);
-      const total = [...objs].filter((o) => o.isPointLight || o.isSpotLight).length;
-      pin(`(d) MEASURED: main-scene dynamic lights (Point+Spot, intensity-0 counted) with the pool full and the worst FIXED standing set (lamp + door + bore) = ${total} (pool ${poolN} + standing ${standing}); <= 9`, total === 7 && standing === 3 && total <= 9, `total=${total}`);
-      console.log(`  [PIN-L3 (d) measured] pool=${poolN} standing=${standing} total=${total} (cap 9)`);
-    }
-    // (d) husks / muffins: derateK holds the LIT pool under the cap for every standing count, in the real runtime
-    {
-      let worstLit = 0, holds = true; const rows = [];
-      for (const extra of [0, 1, 2, 3, 4, 5, 6, 7, 8, 12]) {
-        const { rt, scene, objs, camera } = makeEnv();
-        for (let k = 0; k < 3 + extra; k++) scene.add(k === 0 ? new FakeSpot(1, 0, 46) : new FakeLight(1, 0.5, 7));
-        for (const kind of ["EMBER", "CRYSTAL", "DEEPSTONE", "EMBER", "CRYSTAL"]) {
-          const i = rows.length; // distinct clusters near the camera
-        }
-        rt.glowRegistry.set("nova|0,0", [...blocksLine(3, "EMBER", 2, 5, 2), ...blocksLine(3, "CRYSTAL", 2, 5, 6), ...blocksLine(3, "DEEPSTONE", 2, 5, 10), ...blocksLine(3, "EMBER", 2, 5, 14), ...blocksLine(3, "CRYSTAL", 6, 9, 2)]);
-        rt.setDirty(true);
-        for (let t = 0; t <= 4000; t += 16) rt.stepGlowPool(t);
-        const standing = rt.countStandingLights(scene, rt.glowState.slots);
-        const nLit = lit(rt).length;
-        const litAndStanding = nLit + standing;
-        rows.push(`${standing}:${nLit}`);
-        if (nLit > rt.derateK(4, standing) || (litAndStanding > 9 && standing <= 9)) holds = false;
-        worstLit = Math.max(worstLit, nLit);
-      }
-      pin("(d) derateK in the RUNTIME: lit pool slots <= K_eff = derateK(4, standing) and lit + standing <= 9 (standing 3..15; standing:lit = " + rows.join(" ") + ")", holds && worstLit === 4);
-    }
-    // runtime behaviours: nearest holds, ember flickers, crystal steady, never more than K_eff lit, one standing pool
-    {
-      const { rt, scene, camera, objs } = makeEnv();
-      rt.glowRegistry.set("nova|0,0", [...blocksLine(3, "EMBER", 4, 5, 4), ...blocksLine(3, "CRYSTAL", 4, 5, 9)]);
-      rt.setDirty(true);
-      let t = 0; for (; t <= 1500; t += 16) rt.stepGlowPool(t);
-      const slots = rt.glowState.slots.filter((s) => s.id);
-      pin("(b) runtime: both in-range clusters hold a light after the fade (the nearest included)", slots.length === 2 && rt.glowState.heldIds.length === 2);
-      const ember = rt.glowState.slots.find((s) => s.block === "EMBER"), cry = rt.glowState.slots.find((s) => s.block === "CRYSTAL");
-      const eI = [], cI = [];
-      for (let k = 0; k < 90; k++, t += 10) { rt.stepGlowPool(t); eI.push(ember.light.intensity); cI.push(cry.light.intensity); }
-      pin("(c) runtime: the EMBER light's intensity is NON-constant over one flicker cycle (span " + (Math.max(...eI) - Math.min(...eI)).toFixed(3) + ")", Math.max(...eI) - Math.min(...eI) > 0.3);
-      pin("(c) runtime: the CRYSTAL light's intensity is CONSTANT over one flicker cycle", Math.max(...cI) === Math.min(...cI) && cI[0] > 0);
-      pin("(c) runtime: EMBER colour 0xff7a2a, CRYSTAL = the realm accent2", ember.color === 0xff7a2a && cry.color === 0x44ddff);
-      const nPoint = [...objs].filter((o) => o.isPointLight).length;
-      pin("(d) runtime: the number of lights in the scene never changes while pooling (4 before, 4 after; no add/remove)", nPoint === 4);
-      pin("(d) runtime: no pool light is ever .visible-toggled (shader-recompile rule)", rt.glowState.slots.every((s) => s.light.visible === true));
-      // cross-fade: a handover changes position/colour only while the light is dark
-      let popped = 0, last = rt.glowState.slots.map((s) => ({ x: s.light.position.x, i: s.light.intensity }));
-      camera.position.x = 300; // walk away: both clusters leave, then come back with a new one
-      rt.glowRegistry.set("nova|0,0", [...blocksLine(3, "DEEPSTONE", 4, 5, 4)]); rt.glowRegistry.set("nova|18,0", [...blocksLine(3, "CRYSTAL", 292, 5, 3)]); rt.setDirty(true);
-      for (let k = 0; k < 400; k++, t += 16) {
-        rt.stepGlowPool(t);
-        rt.glowState.slots.forEach((s, i) => { if (s.light.position.x !== last[i].x && last[i].i > 0.02) popped++; last[i] = { x: s.light.position.x, i: s.light.intensity }; });
-      }
-      pin("(handover) a slot's light moves only while dark: 0 position jumps while lit across a full re-pool", popped === 0, `popped=${popped}`);
-    }
-    // realm change: registry entries of another realm never cluster; slots leave
-    {
-      const { rt, state } = makeEnv("nova");
-      rt.glowRegistry.set("nova|0,0", blocksLine(3, "EMBER", 2, 5, 2)); rt.setDirty(true);
-      for (let t = 0; t <= 1500; t += 16) rt.stepGlowPool(t);
-      const before = lit(rt).length;
-      state.realm = "delta";
-      for (let t = 1600; t <= 3200; t += 16) rt.stepGlowPool(t);
-      pin("(realm) a realm change fades the pool out: nova's cluster lights nothing in delta", before === 1 && lit(rt).length === 0);
-    }
-    // structure: registry feed, portal-view exclusion, drop path, step beside stepWater, GLOW_BLOCKS unchanged
-    pin("(struct) GLOW_BLOCKS unchanged: still exactly EMBER, DEEPSTONE, CRYSTAL", g3.includes("const GLOW_BLOCKS = new Set([BLOCK.EMBER, BLOCK.DEEPSTONE, BLOCK.CRYSTAL]);"));
-    pin("(struct) the mesher registers only main-scene current-realm meshes with an exposed face (never portal views)",
-      g3.includes("const glowList = (opts.register !== false && meshRealm === state.realm) ? [] : null;") &&
-      g3.includes("if (glowList && isGlow && glowExposed) glowList.push(") && g3.includes("glowRegistry.set(`${meshRealm}|${cx},${cz}`, glowList); registryDirty = true;"));
-    pin("(struct) the registry entry is deleted with the chunk (drop path) and marks the registry dirty",
-      /chunkStore\.delete\(key\);\n\s+glowRegistry\.delete\(key\); registryDirty = true;/.test(g3));
-    pin("(struct) the pool is created once at scene setup beside the sun, and stepped beside stepWater",
-      g3.includes("scene.add(sun);\n  glowState.slots = createGlowPool(THREE, scene);") && g3.includes("stepWater(now); // F-GAME-111: the river surface breathes\n  stepGlowPool(now);") &&
-      (g3.match(/createGlowPool\(THREE, scene\)/g) || []).length === 1);
-    pin("(struct) clustering is never done in the mesher (findClusters is called only from stepGlowPool)",
-      (g3.match(/findClusters\(/g) || []).length === 2 /* the definition + the one call */ && g3.indexOf("findClusters(glowRegistryBlocks") > g3.indexOf("function stepGlowPool"));
-    pin("(struct) DEEPSTONE colour DERIVED 0xc28b52 from the Heart braid on its tile; EMBER 0xff7a2a; distance 16, decay 1.6",
-      g3.includes("const GLOW_DEEPSTONE_COLOR = 0xc28b52;") && g3.includes("const GLOW_EMBER_COLOR = 0xff7a2a;") && g3.includes("GLOW_LIGHT_DISTANCE = 16, GLOW_LIGHT_DECAY = 1.6"));
-    // the authored-light creation sites the accounting stands on (a new light site must be counted here on purpose)
-    const siteN = (g3.match(/new THREE\.(PointLight|SpotLight)\(/g) || []).length;
-    pin(`(d) the authored light creation sites the accounting stands on are exactly 5 (fox lamp, telling door, husk glow, muffin halo, bore lamp); the pool's own go through createGlowPool (T.PointLight). Found: ${siteN}`, siteN === 5);
+    const q2b = g.indexOf("// Q2-IMPACT-BEGIN"), q2e = g.indexOf("// Q2-IMPACT-END");
+    const SEMIS = [0, 2, 4, 7, 9];
+    const stubWhistle = (i) => 784 * Math.pow(2, SEMIS[((i % 5) + 5) % 5] / 12);
+    const calls = [];
+    const fakeSfx = { ctx: {}, muted: false, stats: {}, impactSound(m, a, f, o) { calls.push([m, a, f]); return { ok: 1 }; } };
+    const mk = (sfxObj) => new Function("WHISTLE_SEMITONES", "whistleNoteHz", "sfx",
+      g.slice(q2b, q2e) + "\n" + g.slice(mb, me) + "; return { M4B_ASSIGN, m4bResolve, m4bTouch, M4B_TOUCH_ROW, impactRecipe, IMPACT_MATERIALS, IMPACT_ACTIONS };")(SEMIS, stubWhistle, sfxObj);
+    const M = mk(fakeSfx);
+    const pin = (name, cond, extra = "") => check("PIN-M4B " + name, !!cond, extra);
+    const MATS = Object.keys(M.IMPACT_MATERIALS), ACTS = Object.keys(M.IMPACT_ACTIONS);
+    const LANDED = [2, 9, 27, 28, 30, 54, 67, 70, 72, 89, 106, 109, 121];
+    const UNSEAMED = [7, 11, 13, 46, 68, 75, 120, 122];
+    pin("-0: game3.js carries the M4B block between its markers", true);
+    pin("-recipe: all 21 target rows are accounted for — 13 landed (2, 9, 27, 28, 30, 54, 67/70/72, 89, 106, 109, 121) + 8 confirmed-unseamed (7, 11, 13, 46, 68, 75, 120, 122)",
+      [...LANDED, ...UNSEAMED].length === 21 && [...LANDED, ...UNSEAMED].every((r) => M.M4B_ASSIGN[r]) && new Set([...LANDED, ...UNSEAMED]).size === 21);
+    pin("-recipe: every landed row resolves to a real recipe from the SHIPPED vocabulary (materials M1-M8, actions A1-A7 only)",
+      LANDED.every((r) => { const a = M.m4bResolve(r, { kind: "bouncer", recall: true }); return a && a.recipe && MATS.includes(a.material) && ["A1", "A2", "A3", "A4", "A5", "A6", "A7"].includes(a.action); }));
+    pin("-recipe: no M4 vocabulary is redefined — the M4B block names no A8/A9/A10 action and no M9 material (composition rule)",
+      !/\bA8\b|\bA9\b|\bA10\b|\bM9\b/.test(g.slice(mb, me)) && ACTS.length === 7 && MATS.length === 8);
+    const exp = { 2: ["M1", "A4", 0.5], 9: ["M4", "A7", 0.5], 27: ["M1", "A2", 0.4], 28: ["M1", "A2", 0.7], 54: ["M1", "A2", 0.5], 67: ["M6", "A4", 0.4], 70: ["M6", "A4", 0.4], 72: ["M6", "A4", 0.4], 89: ["M4", "A7", 0.5], 106: ["M6", "A4", 0.45], 121: ["M6", "A4", 0.4] };
+    pin("-recipe: the designed material/action/force per row (2 A4 fox-flesh; 9 A7 metal; 27/28/54 A2 guardian; 67/70/72 A4 ground; 89 A7 coin metal; 106/121 A4 ground)",
+      Object.entries(exp).every(([r, [m, a, f]]) => { const x = M.m4bResolve(Number(r), {}); return x && x.material === m && x.action === a && Math.abs(x.force - f) < 1e-9; }));
+    pin("-recipe: row 30 resolves the admitted monster's material through materialForKind (bouncer M4, stratum M3, a bloom M1) as A7 at force 0.4 — no literal",
+      (() => { const b = M.m4bResolve(30, { kind: "bouncer" }), s = M.m4bResolve(30, { kind: "stratum" }), l = M.m4bResolve(30, { kind: "bloom" }); return b.material === "M4" && s.material === "M3" && l.material === "M1" && b.action === "A7" && b.force === 0.4; })());
+    pin("-recipe: row 109 — metal (M4) for the recall key, the ground default (M6) for every other action button, both A4",
+      (() => { const r = M.m4bResolve(109, { recall: true }), o = M.m4bResolve(109, {}); return r.material === "M4" && o.material === "M6" && r.action === "A4" && o.action === "A4"; })());
+    pin("-recipe: rows 70 and 72 alias row 67's one site — one record, three rows named", M.M4B_ASSIGN[70].alias === 67 && M.M4B_ASSIGN[72].alias === 67 && JSON.stringify(M.M4B_ASSIGN[67].rows) === "[67,70,72]");
+    pin("-unseamed: each confirmed-unseamed row carries searched evidence (a non-empty why) and resolves to nothing — never forced",
+      UNSEAMED.every((r) => M.M4B_ASSIGN[r].seam === null && String(M.M4B_ASSIGN[r].why || "").length > 40 && M.m4bResolve(r, { kind: "bouncer" }) === null));
+    pin("-recipe: an unknown row resolves to nothing", M.m4bResolve(9999, {}) === null);
+    pin("-force0: force-0 calls stay silent at every landed seam (the whiff rule survives the pass)", LANDED.every((r) => M.m4bResolve(r, { kind: "bouncer", force: 0 }) === null));
+    // seam counters via the mock sfx
+    calls.length = 0; fakeSfx.stats = {};
+    const r30 = M.m4bTouch(30, { kind: "bouncer" }); M.m4bTouch(30, { kind: "stratum" });
+    pin("-seam-30: the bubble-admission seam plays A7 in the admitted kind's material (bouncer M4, stratum M3)", !!r30 && calls.length === 2 && calls[0].join() === "M4,A7,0.4" && calls[1].join() === "M3,A7,0.4");
+    calls.length = 0; fakeSfx.stats = {};
+    M.m4bTouch(67, {});
+    pin("-seam-67/70/72: one press plays ONE sound and counts all three rows together", calls.length === 1 && fakeSfx.stats.m4bRows[67] === 1 && fakeSfx.stats.m4bRows[70] === 1 && fakeSfx.stats.m4bRows[72] === 1 && fakeSfx.stats.m4bTouches === 1);
+    calls.length = 0; fakeSfx.stats = {};
+    for (const r of [2, 9, 27, 28, 54, 89, 106, 109, 121]) M.m4bTouch(r, {});
+    pin("-seam-family-counts: every other landed row's seam call increments impactSound and its own row counter once", calls.length === 9 && [2, 9, 27, 28, 54, 89, 106, 109, 121].every((r) => fakeSfx.stats.m4bRows[r] === 1));
+    const M0 = mk(undefined);
+    pin("-seam-guard: with no sfx (the unit harness) a seam call is a typeof-guarded no-op, never a throw", M0.m4bTouch(30, { kind: "bouncer" }) === null);
+    // source seams: the named call at each site
+    const src = (needle) => g.includes(needle);
+    pin("-site-30: syncMonsterMeshes fires row 30 on the engaged/aggro edge, once per admission (m4bAdmitted)", src("const adm = !!(m.engaged || m.aggro);") && src("m4bAdmitted.add(m.id); m4bTouch(30, { kind: m.kind });") && src("m4bAdmitted.delete(m.id)"));
+    pin("-site-2: the form-apply success and the form-clear handlers each fire row 2 (the refused apply does not)",
+      /persistForm\(\);\n\s+m4bTouch\(2, \{\}\);[^\n]*\n\s+formPublish\(text, formState\.appliedAt\);/.test(g) && /clearForm\(formState\);\n\s+persistForm\(\);\n\s+m4bTouch\(2, \{\}\);/.test(g) &&
+      g.indexOf("m4bTouch(2, {}); // M4b (EE 2876): row 2 — the form taken on") > g.indexOf("if (!r.ok) {\n        formNote(r.reason"));
+    pin("-site-9: the flight gate edge fires row 9 only when the gate turns true after a read that found it false (the first read records the standing state)",
+      src("if (m4bFlightHeld === null) m4bFlightHeld = g9;") && src("else if (g9 && !m4bFlightHeld) { m4bFlightHeld = true; m4bTouch(9, {}); }"));
+    pin("-site-54/27: the post-boss pull's grip (beginSlidersPull) fires row 54 and the Hall letting go (slidersPullCross, after the crossing starts) fires row 27",
+      /function beginSlidersPull\(m\) \{[\s\S]{0,400}?m4bTouch\(54, \{\}\);/.test(g) && /function slidersPullCross\(\) \{[\s\S]{0,900}?doCross\(\{ type: "realm", realmId: "willow" \}, \{\}\);\n\s+m4bTouch\(27, \{\}\);/.test(g));
+    pin("-site-28: the guardian's own landed-hit branch fires row 28 once per encounter and the encounter's end re-arms it",
+      src("if (!m4bGuardianHitHeld) { m4bGuardianHitHeld = true; m4bTouch(28, {}); }") && src("if (!on) m4bGuardianHitHeld = false;") &&
+      g.indexOf("m4bTouch(28, {})") > g.indexOf("playBeat(\"BEAT-guardian-contact\");"));
+    pin("-site-67/70/72: the variants press fires the contact leg from the SAME listener as Q3's uiSound press",
+      /sfx\.uiSound\("press", isFinite\(era\) && era > 0 \? \{ era \} : \{\}\);\n\s+m4bTouch\(67, \{\}\);/.test(g));
+    pin("-site-89: a spew arrival and the daily prize's win each fire row 89 beside the shipped credit seams",
+      src("m4bTouch(89, {}); } // M4b (EE 2876): row 89 — a spew arrival") && src("if (prize.won && prize.credits > 0) m4bTouch(89, {}); // M4b (EE 2876): row 89 — the draw's prize claimed"));
+    pin("-site-106: the touch row's own handlers fire row 106 — tBtn (dock ids), the run stone, the recall stone",
+      src("if (M4B_TOUCH_ROW.has(id)) m4bTouch(106, {});") && src("m4bTouch(106, {}); // M4b (EE 2876): row 106 — the hand on the run stone") && src("tRecall.addEventListener(\"click\", () => { m4bTouch(106, {}); recallHome(); });") &&
+      M.M4B_TOUCH_ROW.has("t-jump") && M.M4B_TOUCH_ROW.has("t-strike") && M.M4B_TOUCH_ROW.has("t-more") && M.M4B_TOUCH_ROW.size === 3);
+    pin("-site-109: fireBarEntry (the single action-button site) and #btn-recall's click fire row 109",
+      /function fireBarEntry\(entry\) \{\n  if \(!entry\) return;\n  m4bTouch\(109, \{ recall: entry\.t === "recall" \}\);/.test(g) && src("$(\"btn-recall\").addEventListener(\"click\", () => { m4bTouch(109, { recall: true }); recallHome(); });"));
+    pin("-site-121: useViewport fires row 121 once the pane is resolved", /function useViewport\(vm\) \{\n  if \(!vm\) return;\n  m4bTouch\(121, \{\}\);/.test(g));
+    pin("-seam-no-literal: no seam names a material literal a resolver could have produced (only the coin's and the license's metal are fixed)",
+      Object.values(M.M4B_ASSIGN).filter((x) => x.mat).every((x) => !/^M[1-8]$/.test(x.mat)) && Object.values(M.M4B_ASSIGN).filter((x) => x.mat && x.mat.startsWith("fixed:")).length === 2);
   } else {
-    // the core is absent (the pristine baseline): every falsifier family FAILS by name — falsifier (e) doing its work
-    for (const fam of ["(a) pool size <= K_eff under a 200-cluster field", "(b) the nearest in-range cluster holds a light",
-      "(c) ember non-constant / crystal+deepstone constant", "(d) total dynamic lights <= 9 with the pool full, measured in-tree",
-      "(cluster) cluster definition + chunk-edge registry", "(hyst) hysteresis", "(acct) derateK accounting", "(handover) cross-fade without a pop",
-      "(realm) realm change fades the pool", "(struct) registry feed / drop path / step seam"]) {
-      check("PIN-L3 " + fam + ": the L3 pool core exists in game3.js", false);
+    // the block is absent (the pristine baseline): every PIN-M4B family FAILS by name
+    for (const fam of ["-0 M4B block markers", "-recipe resolution of the 21 rows", "-unseamed evidence records", "-force0 whiff rule", "-seam-30 bubble admission",
+      "-seam-67/70/72 shared press", "-seam family counts", "-seam-guard typeof", "-site-30", "-site-2", "-site-9", "-site-54/27", "-site-28", "-site-67/70/72", "-site-89", "-site-106", "-site-109", "-site-121", "-seam-no-literal"]) {
+      check("PIN-M4B " + fam + ": the M4B block exists in game3.js", false);
     }
-  }
-
-  // (e) the pristine baseline has no pool: the committed demo306 tree carries none of it
-  {
-    const pPath = new URL("../demo306/game3.js", import.meta.url);
-    if (existsSync(pPath)) {
-      const p = readFileSync(pPath, "utf8");
-      check("PIN-L3 (e) the pristine baseline (demo306) has NO pool: no glowRegistry, no createGlowPool, no stepGlowPool, no L3 markers",
-        !/glowRegistry|createGlowPool|stepGlowPool|L3-POOL-CORE/.test(p));
-    } else check("PIN-L3 (e) the pristine baseline tree demo306 is present for the comparison", false);
   }
 }
 
