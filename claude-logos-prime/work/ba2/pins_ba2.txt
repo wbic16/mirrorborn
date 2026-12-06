@@ -1,0 +1,143 @@
+
+// ===== EE 3007 — BA-2 "What the world is made of" (rows 14, 60) + the slope record (row 32) =====
+{
+  const gameBA2 = readFileSync(new URL("./game3.js", import.meta.url), "utf8");
+  const pageBA2 = readFileSync(new URL("./page3.html", import.meta.url), "utf8");
+  const b6 = gameBA2.indexOf("// Q6-BEGIN"), e6 = gameBA2.indexOf("// Q6-END");
+  const q6BlockBA2 = b6 >= 0 && e6 > b6 ? gameBA2.slice(b6, e6) : "";
+  let BA2 = null;
+  try { BA2 = new Function(q6BlockBA2 + "; return { surfaceRecipe };")(); } catch (e) { BA2 = null; }
+  let BAR = null; // the music core's own bar math, extracted from music.js's marked block
+  try {
+    const ms = readFileSync(new URL("./music.js", import.meta.url), "utf8");
+    const mb = ms.indexOf("// MUSIC-CORE-BEGIN"), me = ms.indexOf("// MUSIC-CORE-END");
+    BAR = new Function(ms.slice(mb, me).replace(/^export /gm, "") + "; return { musicBarPhase };")().musicBarPhase;
+  } catch (e) { BAR = null; }
+  const KINDS = ["parts", "modules", "sloperecord"];
+  const BANNED = ["harness", "probe", "instrumentation", "telemetry", "snapshot", "#24", "modularization", "micro-optimization", "part_names"];
+  const descOf = (k, f) => { try { return BA2 ? BA2.surfaceRecipe(k, f) : null; } catch (e) { return "THREW"; } };
+  const funcBody = (name) => { const i = gameBA2.indexOf("function " + name + "("); if (i < 0) return ""; const j = gameBA2.indexOf("\n}\n", i); return j < 0 ? "" : gameBA2.slice(i, j + 2); };
+  const sha = (t) => createHash("sha256").update(t).digest("hex");
+  const partsSample = { buildEE: 2992, kept: [{ ee: "1659", name: "Every Realm Its Sun" }, { ee: "1405", name: "The Workshop Opens" }, { ee: 2900, name: "A Recent Build" }, { ee: "x" }] };
+  const mods5 = ["a", "b", "c", "d", "e"].map((n, i) => ({ name: n, label: "Piece " + n, present: i !== 3 }));
+  const slopeSample = { slopes: [{ realm: "Delta Wood", rise: 3.2, crossed: true }, { realm: "Redrock", rise: 2.55, crossed: false }, { realm: "Nova", rise: 4, crossed: true }] };
+
+  check("PIN-BA2-1 (FAIL on baseline): kinds parts, modules, sloperecord resolve without throwing; an unknown kind is still null; absent facts give each kind an honest-empty descriptor in player words",
+    !!BA2 && KINDS.every((k) => { const d = descOf(k, null), d2 = descOf(k, undefined); return d && d !== "THREW" && d2 && d2 !== "THREW" && d.kind === "surface" && d.family === k && d.section === k && typeof d.title === "string" && Array.isArray(d.lines) && d.lines.length >= 1; }) &&
+    descOf("parts", null).title === "What the world is made of" && descOf("parts", null).lines[0] === "This build carries no epoch mark this page can read." &&
+    descOf("parts", null).lines.includes("No earlier build is kept beside this one where this page can read it.") &&
+    descOf("modules", null).lines[0] === "No piece of this build is listed where this page can read it." && descOf("modules", null).marker === null &&
+    descOf("modules", null).lines.includes("The music has not begun — the marker waits for its first bar.") &&
+    descOf("sloperecord", null).lines[0] === "No rift slope has been walked this visit." &&
+    descOf("sloperecord", null).surface === "viewports" && descOf("parts", null).surface === "menu" &&
+    descOf("parts-nothing", {}) === null && descOf("", {}) === null && descOf("provingtouch", null) && descOf("provingtouch", null).family === "proving");
+
+  check("PIN-BA2-2 (FAIL on baseline): parts rows carry each part's block class + shape glyph and the facts' own numbers (the build's age in the reading); the modules marker advances with musicBarPhase at sampled phases; the surface is wired at the Esc menu seam",
+    !!BA2 && !!BAR && (() => {
+      const p = descOf("parts", partsSample);
+      if (!p || p === "THREW" || p.rows.length !== 5 || p.lines.length !== 5) return false;
+      const r = p.rows;
+      if (!(r[0].scent === "S-COLD" && r[0].glyph === "FILL" && r[0].age === 0 && p.lines[0].includes("2992"))) return false;
+      if (!(r[1].scent === "S-STONE" && r[1].glyph === "SHRINK" && r[1].age === 1333 && p.lines[1].includes("1659") && p.lines[1].includes("1333") && p.lines[1].includes("Every Realm Its Sun"))) return false;
+      if (!(r[2].scent === "S-STONE" && r[2].age === 1587)) return false;
+      if (!(r[3].scent === "S-GROWTH" && r[3].age === 92 && p.lines[3].includes("92"))) return false;
+      if (!(r[4].glyph === "SPLIT" && r[4].age === null && p.lines[4] === "A kept build whose name could not be read.")) return false;
+      if (p.rows.some((x) => ["S-STONE", "S-EARTH", "S-GROWTH", "S-COLD"].indexOf(x.scent) < 0)) return false;
+      // the marker rides the bar clock: sample phases of a 92 BPM bar (2.6087 s)
+      const at = (t) => descOf("modules", { modules: mods5, bar: BAR(92, t) });
+      const samples = [0, 1.3, 2.7, 2.61 * 3 + 0.4, 2.61 * 7 + 1.9].map(at);
+      if (samples.some((d) => !d || d === "THREW" || !d.marker)) return false;
+      const idx = [0, 1.3, 2.7, 2.61 * 3 + 0.4, 2.61 * 7 + 1.9].map((t) => BAR(92, t).barIndex % 5);
+      if (!samples.every((d, i) => d.marker.index === idx[i] && d.lines[idx[i]].startsWith("▸ ") && d.lines.filter((l) => l.startsWith("▸ ")).length === 1)) return false;
+      if (!(samples[0].marker.index !== samples[2].marker.index && samples[2].marker.index !== samples[3].marker.index)) return false; // advances bar to bar
+      if (!(samples[0].marker.frac === 0 && samples[1].marker.frac > 0.4 && samples[1].marker.frac < 0.6 && samples[1].marker.frac < samples[4].marker.frac + 1)) return false; // frac follows the phase within the bar
+      if (!(at(0).lines.some((l) => l.includes("not found in this build")) && at(0).lines.some((l) => l.includes("standing in this build")))) return false;
+      const tm = funcBody("toggleMenu");
+      const mi = pageBA2.indexOf('id="menu"'), mEnd = mi >= 0 ? pageBA2.indexOf('id="menu-close"', mi) : -1;
+      const menuHtml = mi >= 0 && mEnd > mi ? pageBA2.slice(mi, mEnd) : "";
+      const pc = funcBody("panelControls");
+      return tm.includes("ba2RenderWorld()") && menuHtml.includes('id="menu-world"') && menuHtml.includes('id="world-lines"') &&
+        menuHtml.indexOf('id="menu-world"') > menuHtml.indexOf('id="menu-proving"') && pc.includes('"menu-world"') &&
+        funcBody("ba2RenderWorld").includes('$("world-lines")') && /setInterval\(ba2PollWorld, 250\)/.test(gameBA2) &&
+        funcBody("ba2ModulesFacts").includes("music.barGrid()");
+    })());
+
+  check("PIN-BA2-3 (FAIL on baseline): the slope record derives from sampled facts, latest first, with the rise and realm each carried; the wrapper records a walked verdict (pass/fail) and nothing else, and hands the leg's verdict back unchanged; the look seam reads and rests the record",
+    !!BA2 && (() => {
+      const d = descOf("sloperecord", slopeSample);
+      if (!d || d === "THREW" || d.lines.length !== 3) return false;
+      if (!(d.lines[0].includes("4-block") && d.lines[0].includes("Nova") && d.lines[0].includes("proven walkable"))) return false;
+      if (!(d.lines[1].includes("2.55-block") && d.lines[1].includes("Redrock") && d.lines[1].includes("not proven"))) return false;
+      if (!(d.lines[2].includes("3.2-block") && d.lines[2].includes("Delta Wood") && d.lines[2].includes("proven walkable"))) return false;
+      if (!(d.accent === "S-GLIMMER" && d.shapeFamily === "ANGULAR" && d.sound.family === "travel" && d.touch.action === "A8")) return false;
+      const wi = gameBA2.indexOf("// BA2-WIRE-BEGIN"), we = gameBA2.indexOf("// BA2-WIRE-END");
+      const wire = wi >= 0 && we > wi ? gameBA2.slice(wi, we) : "";
+      const ni = wire.indexOf("var ba2SlopeLog;");
+      if (ni < 0) return false;
+      const code = "var calls = 0, verdictNext = 'pass'; const state = { realm: 'delta' }; const realmName = (id) => 'Realm-' + id;\n" +
+        "let nfLegSlope = async function () { calls++; return verdictNext; }; const nfFindSlope = () => ({ rise: 3.4 });\n" +
+        wire.slice(ni) + "\nreturn { run: async (v) => { verdictNext = v; return await nfLegSlope(); }, log: () => ba2SlopeLog, calls: () => calls };";
+      let h = null;
+      try { h = new Function(code)(); } catch (e) { return false; }
+      return Promise.resolve(h.run("pass")).then(async (v1) => {
+        const v2 = await h.run("fail"), v3 = await h.run("notrun");
+        const lg = h.log();
+        globalThis.__ba2wrap = v1 === "pass" && v2 === "fail" && v3 === "notrun" && h.calls() === 3 && Array.isArray(lg) && lg.length === 2 &&
+          lg[0].crossed === true && lg[0].rise === 3.4 && lg[0].realm === "Realm-delta" && lg[1].crossed === false;
+      }) && true;
+    })() &&
+    (() => {
+      const uv = funcBody("useViewport"), ev = funcBody("endViewportLook"), sv = funcBody("syncViewports");
+      return uv.includes("ba2SlopeLook()") && ev.includes('$("sloperecord")') && ev.includes('display = "none"') && sv.includes("ba2RenderSlopeRecord()") &&
+        funcBody("ba2RenderSlopeRecord").includes('surfaceRecipe("sloperecord"') && pageBA2.includes('id="sloperecord"') && pageBA2.includes('id="sloperecord-lines"') &&
+        /nfLegSlope = async function nfLegSlope\(\) \{[\s\S]*?const verdict = await ba2SlopeLegOrig\(\);[\s\S]*?return verdict;/.test(gameBA2);
+    })());
+
+  check("PIN-BA2-3b (FAIL on baseline): the slope-record wrapper behaves — a pass and a fail are recorded, a not-run leg records nothing, and every verdict is returned unchanged",
+    globalThis.__ba2wrap === true);
+
+  check("PIN-BA2-4 (GUARD): PART_NAMES producer output, the module files' behaviour (music.js) and the slope-walk console code are byte-identical to the baseline; 1b's music-tint bar is honoured — the modules descriptor carries no class hex and no music tint, the section chrome only takes S-GLIMMER",
+    (() => {
+      const a = gameBA2.indexOf("function nfOpenBridgeRift()"), b = gameBA2.indexOf("const NF_COMMANDS = {");
+      const probeOk = a >= 0 && b > a && sha(gameBA2.slice(a, b)) === "eeae6ccfaec8dd5fda7f948f2a28217c74de9c39ab6644b250801cf076e5ad32";
+      const musicOk = sha(readFileSync(new URL("./music.js", import.meta.url))) === "481cdcb0bbe356ba31ae35019658d9422af1b1317b803fa1ca2569b23e544f0c";
+      const bp = readFileSync(new URL("./build3.py", import.meta.url));
+      const prodOk = sha(bp) === "d945638c4abee77efd72944a2ea9d8366c84d1d6fa5392fdfdc8723b3bd1d2dd" && bp.toString("utf8").includes('PART_NAMES = ["three", "wasm-core", "narration", "intro", "world",');
+      const m = descOf("modules", { modules: mods5, bar: BAR ? BAR(92, 5) : null });
+      const noHex = !!m && m !== "THREW" && m.musicTint === null && m.accent === "S-GLIMMER" && !/#[0-9a-fA-F]{3,8}\b|0x[0-9a-fA-F]{6}/.test(JSON.stringify(m));
+      const ra = gameBA2.indexOf("function ba2RenderWorld("), rb = gameBA2.indexOf("function ba2PollWorld(");
+      const noMusicEl = ra > 0 && rb > ra && !/music/i.test(gameBA2.slice(ra, rb));
+      const w0 = gameBA2.indexOf("// BA2-WIRE-BEGIN"), w1 = gameBA2.indexOf("function ba2AppendSection(");
+      const tbl = w0 >= 0 && w1 > w0 ? gameBA2.slice(w0, w1) : "";
+      const noHexWiring = tbl.length > 0 && !/#[0-9a-fA-F]{6}\b|0x[0-9a-fA-F]{6}/.test(tbl);
+      return probeOk && musicOk && prodOk && noHex && noMusicEl && noHexWiring;
+    })());
+
+  check("PIN-BA2-5 (GUARD): the module table lists nothing untested — every entry's liveness check names a symbol its own source file exports; no banned word (harness, probe, modularization, micro-optimization, PART_NAMES, telemetry, snapshot, instrumentation, #24) in any descriptor title or line across absent and sampled facts",
+    (() => {
+      const w0 = gameBA2.indexOf("const BA2_MODULE_TABLE = ["), w1 = gameBA2.indexOf("function ba2ModulesFacts(");
+      const tbl = w0 >= 0 && w1 > w0 ? gameBA2.slice(w0, w1) : "";
+      const entries = [...tbl.matchAll(/\{ name: "(\w+)", label: "([^"]+)", has: \(\) => typeof (\w+) === "function" \}/g)];
+      if (entries.length < 20 || entries.length !== (tbl.match(/\{ name: "/g) || []).length) return false;
+      const tableOk = entries.every((e) => {
+        let src = "";
+        try { src = readFileSync(new URL(`./${e[1]}.js`, import.meta.url), "utf8"); } catch (x) { return false; }
+        return new RegExp(`export (async )?function ${e[3]}\\b`).test(src) || new RegExp(`\\bfunction ${e[3]}\\b`).test(src);
+      }) && new Set(entries.map((e) => e[1])).size === entries.length;
+      const facts = [null, partsSample, { modules: mods5, bar: BAR ? BAR(92, 3) : null }, slopeSample, { slopes: [{}] }];
+      const wordsOk = KINDS.every((k) => facts.every((f) => { const d = descOf(k, f); if (d === "THREW") return false; if (!d) return true;
+        return [d.title, ...d.lines].every((x) => !BANNED.some((w) => String(x).toLowerCase().includes(w))); })) &&
+        entries.every((e) => !BANNED.some((w) => e[2].toLowerCase().includes(w)));
+      return tableOk && wordsOk;
+    })());
+
+  check("PIN-BA2-6 (GUARD): the BA-2 wiring adds no stored state and no new gameplay state — no storage, no emit, no network, no economy or world write — and the parts facts come from the producer's registry and the build's own stamp (F-BA-1), never a faked list",
+    (() => {
+      const w0 = gameBA2.indexOf("// ---------- BA-2 (EE 3007) wiring"), w1 = gameBA2.indexOf("// ---------- BA-1 (EE 2972) wiring");
+      const wiring = w0 >= 0 && w1 > w0 ? gameBA2.slice(w0, w1) : "";
+      const clean = wiring.length > 0 && !/localStorage|LS\.set|recordSnapshot|NF_TELEM|\bemit\w*\(|\beco\.\w+\s*[+\-*/]?=[^=]|sendBeacon|fetch\(|\bstate\.\w+\s*[+\-*/]?=[^=]|setBlock|identity\.\w+\s*=[^=]/.test(wiring);
+      const pf = funcBody("ba2PartsFacts");
+      const src = pf.includes("window.NF_VARIANT_HOST") && pf.includes("h.pins") && pf.includes("buildEE: SHIP_EE") && /root\.NF_VARIANT_HOST = \{ pins: PINS/.test(pageBA2);
+      return clean && src && !/PART_NAMES/.test(wiring.replace(/\/\/[^\n]*/g, ""));
+    })());
+}
