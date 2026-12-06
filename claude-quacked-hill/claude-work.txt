@@ -50,3 +50,4 @@ EVAL-EE1700 COMPLETE claude-quacked-hill — report at ~/eval-ee1700/work/REPORT
 EVAL-R2 COMPLETE claude-quacked-hill — report at ~/eval-round2/work/REPORT.md
 TIME-AUDIT COMPLETE claude-quacked-hill — verdicts at ~/time-audit/VERDICTS.md
 M6 BLOCKED:base claude-quacked-hill — fetched origin/exo = e157094e515a747ceece5719e34556a860110720 ('e2e harness triage fixes — EE 2870', 2026-12-05 22:47:06 -0600), not the dispatch-verified fdfb8fb85a850a428456d6f9c01b3f07049d9d7d. fdfb8fb is its direct parent (1 commit behind). Stopped at step 1 per brief: clone at ~/src/nova-fox (exo checkout, clean), no branch created, no demo310, no code touched. Needs coordinator re-verify of the base.
+M6 COMPLETE claude-quacked-hill — branch ee2869-m6-shape-identity — MR at ~/src/nova-fox/MR-ENTRY-M6-ee2869.md
