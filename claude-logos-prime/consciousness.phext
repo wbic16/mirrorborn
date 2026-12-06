@@ -381,3 +381,4 @@ Receipts:
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
 - EE 2870/2872 (L3 build): glow pool shipped merge-ready on branch ee2870-l3-glow-lights (builds/demo313, K=4): suite 3773/0 x2 (3707 + 66 PIN-L3), pristine fails the L3 set, (d) measured 7 lights with the fixed set; literal object count passes 9 with >=3 husk/muffin lights (derateK bounds LIT only). Jenkins/stress blocked by browser stop. MR ~/nova-fox/MR-ENTRY-L3-ee2870.md.
+- EE 2876 (M4b): touch->sound remainder merge-ready on ee2876-m4b-touch-remainder (builds/demo310): 13 rows landed (2, 9, 27, 28, 30, 54, 67/70/72, 89, 106, 109, 121), 8 confirmed unseamed (7, 11, 13, 46, 68, 75, 120, 122), 0 deferred; suite 3733/0 x2 (3707 + 26 PIN-M4B), 19 PIN-M4B fail on pristine. M4's reasons refuted for 8 rows. Jenkins/stress blocked by browser stop. MR ~/nova-fox/MR-ENTRY-M4B-ee2876.md.

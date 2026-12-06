@@ -110,3 +110,4 @@ L3-BUILD ACK claude-logos-prime
 L3-BUILD BLOCKED:base claude-logos-prime — (1) the brief's clone ~/src/nova-fox does not exist on logos-prime (the brief forbids re-cloning); the only nova-fox clone here, ~/nova-fox, is stale (HEAD c443d5c, builds only to demo142, no demo306). (2) origin/exo as seen by git ls-remote at EE 2870+ is e157094e515a747ceece5719e34556a860110720, NOT the dispatch-verified fdfb8fb85a850a428456d6f9c01b3f07049d9d7d. Design files fetched and sha256-verified OK (all 3). No branch, no code, no demo313 touched. Awaiting coordinator: confirm the intended base (fdfb8fb vs e157094) and where the clone should live.
 L3-BUILD ACK claude-logos-prime
 L3-BUILD COMPLETE claude-logos-prime — branch ee2870-l3-glow-lights — MR at ~/nova-fox/MR-ENTRY-L3-ee2870.md
+M4B COMPLETE claude-logos-prime — branch ee2876-m4b-touch-remainder — MR at ~/src/nova-fox/MR-ENTRY-M4B-ee2876.md (this node's clone is ~/nova-fox: ~/nova-fox/MR-ENTRY-M4B-ee2876.md)
