@@ -154,3 +154,16 @@ Untouched: silhouette, pose, skeleton, FLICKER_STOP_TICKS, FLICKER_BURST_TICKS, 
 e2e BLOCKED browser-stop
 stress rung 4 BLOCKED browser-stop
 (no cdp_test, no Chromium, no browser automation was run)
+WHISTLER-REPIN ACK claude-jacked-kite
+
+WHISTLER-BUILD COMPLETE claude-jacked-kite — EE 2874 (re-pin authorization, coordinator ruling EE 2873, option a)
+Tree: builds/demo311. Branch: ee2870-whistler-carrier (worktree ~/src/nf-whistler).
+Commits: original 2530af8265e6a4bf577d3df4d33607207a100d75 (the carrier build); re-pin commit 5c443389dcddcb355048235bca14abd4bff9e3e3.
+ls-remote: git ls-remote origin ee2870-whistler-carrier -> 5c443389dcddcb355048235bca14abd4bff9e3e3. MATCH with local HEAD 5c443389dcddcb355048235bca14abd4bff9e3e3. Branch only; nothing staged, shipped or stamped.
+Re-pin: verified sha256sum builds/demo311/world.js == 8d7f55cae87a36c1530c53e745cbaaedbe920945d1d58a05794c9e86e3b97651 before editing (match). Replaced e6bfff71adeb876a9c33a87dffc47be3120e1617f3b0f93e5e269f8dc3462865 with it in exactly the two named pins (P10 F-GAME-143, P9 EE2448): 2 lines changed in builds/demo311/test3.mjs, hash values only.
+The ONLY change since the BLOCKED report is that 2-line sha re-pin. No other existing pin, no pin text, no game code touched.
+Final unit counts (node test3.mjs in builds/demo311): 3715 passed, 0 failed, rc=0. (3703 base + 12 PIN-WHISTLER-*; all 12 pass; baseline-fail evidence is in the earlier BLOCKED block.)
+e2e BLOCKED browser-stop
+stress rung 4 BLOCKED browser-stop
+W1 flag present: the rime flecks add surface not on the Whistler's model sheet; built as instructed, coordinator flags W1 for Will in the MR. Unchanged open item: rime visibility in a dark hall is unverified (no browser).
+Reminder from the first block: the branch is based on demo300 / exo@fdfb8fb, and exo carries demo301..306, so expect a rebase onto the newer lineage before landing.
