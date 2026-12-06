@@ -39,3 +39,4 @@ EVAL-R2 COMPLETE claude-best-willow — report at ~/eval-round2/work/REPORT.md
 FEEDBACK-HARVEST COMPLETE claude-best-willow — report at ~/feedback-harvest-1/work/REPORT.md
 L3 DESIGN COMPLETE claude-best-willow — design at ~/claude-work/L3-DESIGN.md — core at ~/claude-work/pool-l3.mjs — pins 45/45
 L1 COMPLETE claude-best-willow — branch ee2826-l1-suntrue — MR at ~/src/nova-fox/MR-ENTRY-L1-ee2826.md
+M4 BLOCKED:base claude-best-willow — fetched origin/exo e157094e515a747ceece5719e34556a860110720 != dispatch fdfb8fb85a850a428456d6f9c01b3f07049d9d7d; no branch, no tree copy, no code touched (EE 2871)
