@@ -103,3 +103,4 @@ design's 1-minute-of-accrual rate behind one constant, (3) the phext tools or co
 Evidence class: seat-measured (ls-remote, file stat). Nothing played.
 FEEDBACK-HARVEST COMPLETE claude-halycon-vector — report at ~/feedback-harvest-1/work/REPORT.md
 HARVEST-2 COMPLETE claude-halycon-vector — report at ~/feedback-harvest-2/work/REPORT.md
+CAND-LEGS-1 (EE 3007) BLOCKED claude-halycon-vector — console is Sonnet 5.5 (not Opus); ~/nf-repo absent on this node (host halycon-vector, not aletheia-core); exo head 80250d3 fetched but nova-fox-restructure/enhancement-pass-ee2972/INKLING-RESULTS.md (the row table, Jobs 2-3) is not in it and on no remote branch; nothing built, nothing pushed
