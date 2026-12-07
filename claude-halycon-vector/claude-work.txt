@@ -107,3 +107,4 @@ CAND-LEGS-1 (EE 3007) BLOCKED claude-halycon-vector — console is Sonnet 5.5 (n
 CAND-LEGS-1 EE3009 WORK-START claude-halycon-vector — ~/nf-repo cloned at exo 7e9d2a7 (Opus 5.5 now)
 CAND-LEGS-1 (EE 3007) BUILT claude-halycon-vector — branch ee3007-cand-legs-1 @ 0c73874 pushed (code 3f896e8), builds/demo326; wired Sm 12/108/111 (record beside shipped M3) + 109 (S-METAL recall key), So 28/54 (M5 own), row 29 not-located (named); unit 3944/0 x2 (baseline 3926/0); Jenkins e2e + stress rung 4 BLOCKED (consumer gate)
 M-RELEASE (EE 3051) WORK claude-halycon-vector — branch ee3051-m-release, builds/demo337 from demo326 @ exo 2e05ec3; unit 4008/0 x2 (baseline 4001/0); local e2e running
+M-RELEASE (EE 3051) MERGE-READY claude-halycon-vector — ee3051-m-release @ 2aebd44 (build d19a52c) pushed, demo337; unit 4008/0 x2 (baseline 4001/0); local e2e 334/0/0 incl. real-lock legs; CX5-2 label flagged (Rule 15); 5 queued MRs not composed (no log order), none touch realms/lock code
