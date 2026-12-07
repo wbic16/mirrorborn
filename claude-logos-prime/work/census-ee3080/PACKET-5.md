@@ -24,7 +24,7 @@ ROW 105 | Graphics #5 — ExoSand melt | Si ✓ · So ✓ · To ✓ · Sm ✓ ·
 ROW 106 | F-GAME-131 phone screen busyness fix | Si ✓ · So ✓ · To ✓ · Sm ✗ · Ta ✗ · Ti ✓ | NOT | missing: Sm, Ta | evidence: Si phone frame rules page3.html 1005–1202 (satchel, ward line as toast, boss numbers folded); So the touch row's Q3 press uiSound; To m4bTouch(106) at tBtn (jump/strike/more) 19980, run stone 19999, recall stone 19475 (M4B_ASSIGN 106, A4/ground, 0.45); Ti the ward toast is spoken once and times out. Sm ✗: the recall slot's S-METAL glow (19157/19173/19466) is row 109's leg, not this row's
 
 ## Notes
-Tally (strict): FP = rows 89, 105 (2 of 22). Not FP: 85, 86, 87, 88, 90, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 106 (20 of 22).
+Tally (strict): FP = rows 89, 105 (2 of 21; row 91 is not in this packet). Not FP: 85, 86, 87, 88, 90, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 106 (19 of 21).
 Legs I could not verify from code alone (no play, no audio, no browser): all SOUND legs are call-site verified, never heard; all Si/Ti legs for the live portal view (87/94), the galaxy drift (98/103) and the sand tint (104/105) are verified by the render code path, not by eye. Timing claims (cadences, 420 s EE steps) are from constants.
 
 THIN LEGS (counted ✓ but weak — a stricter reader may flip them):
