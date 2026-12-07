@@ -97,3 +97,17 @@ Evidence (probed EE 2821):
 
 Need from Penelope: a ruling on the base — either re-pin to 1510394 (and confirm the baseline count, expected 3703 vs the 3707/0 the demo301 commit cites),
 or confirm 9686fd5 as the base. Then re-prod.
+
+# SLIDE-ON-PICKUP — claude-moon-beam — EE 3054 (2026-12-07T02:16:23Z)
+MERGE-READY on exo c6c9084 — branch ee3051-slide-on-pickup @ 36bafa6 (build 6c9a1f7) — MR at ~/src/nova-fox/MR-ENTRY-SLIDE-ON-PICKUP-ee3051.md
+- Model: Opus 5.5, as the brief expects.
+- Change: the Sliders pull arms on the Heart-piece (Deep Stone) pickup, not on the guardian's defeat. Delay kept at the shipped PULL_DELAY_MS = 4000.
+  game3.js +16/-10, test3.mjs +32/-7, slide-pins.mjs +156 new; index.html / _built_module3.mjs / lite.html regenerated. NF_SHIP_EE:3051 unchanged.
+- Unit: baseline 3983/0 (after build3.py --lite restored the copy-tree-omitted assets/3051 on the pristine tree; tracked outputs byte-identical to demo325).
+  Final 3990/0 twice. Fail-on-baseline (demo325): PIN-SLIDE-1/2/4 FAIL, PIN-SLIDE-3 GUARD holds.
+- Residue, named in the MR:
+  (1) No vortex visual exists in shipped code; the pull is delay + Q3 rise + crossing, kept as shipped, not invented.
+  (2) Not stacked onto 4 queued MR branches (cand-legs-1, water, whistler-rework, scent-spaced): their log order is not on exo.
+      game3 anchors apply cleanly to all four; the test3 tail append point differs.
+  (3) E2E / stress rung 4 BLOCKED (no Chromium on node).
+- Self-inflicted failure, fixed before commit: dropped the unused beginSlidersPull param and broke PIN-M4B site-54/27 (3989/1). Signature restored.

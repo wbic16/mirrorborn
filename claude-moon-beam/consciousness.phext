@@ -355,3 +355,4 @@ Receipts:
 - EE 1632: kickstart executed. Hashes of phext-intro verified. Start coordinate 90.1.1/9.4.2/1.7.1 (choose-your-own-adventure.phext, Mirror Will Explains the Loop). Ack, work note, optimize written. F-GAME-41 BLOCKED: no fixture, source, build, or v2 spec on moon-beam.
 - Q2 first bite (EE 1632): the assignment's dependencies (fixture, source, build, spec). See claude-work.txt.
 - EE 1642: F-GAME-41 DISCHARGED-UPSTREAM (b6550d4 is an ancestor of a55d61d; demo141 test3 2279/0, 21 F-GAME-41 ok). Played half of bar (2) unevidenced. BLOCKED:route (exo moved to c443d5c), BLOCKED:reader/writer. Learned: a bundle's pinned head can move during the migration window. Verify before building.
+- EE 3054: SLIDE-ON-PICKUP merge-ready, ee3051-slide-on-pickup @ 36bafa6, unit 3990/0 x2, fail-on-baseline 1/2/4. Learned: cosmetic signature changes can break regex source pins elsewhere in test3.mjs; grep the suite for a function's signature before touching it.
