@@ -119,3 +119,8 @@ Now: MERGE-READY on exo 2e05ec3 — branch ee3051-slide-on-pickup @ 66e1b58 — 
 - Unit: baseline 4001/0 (pristine demo326 copy); final 4008/0 x3. Fail-on-baseline (demo326): PIN-SLIDE-1/2/4 FAIL, PIN-SLIDE-3 GUARD.
 - CAND-LEGS-1's m5Seam(54, "own") moves with beginSlidersPull to the pickup. PIN-CL1-54 holds.
 - Queue now: water (demo327), whistler-rework (demo328), scent-spaced (demo329) still unlanded; log order not on exo; not stacked.
+
+EE 3082 — SLIDE-ON-PICKUP brief re-read (same brief, EE 3051). Done-check against origin:
+  exo head 88e0a9a = "stamp demo334 NF_SHIP_EE:3078 (SLIDE-ON-PICKUP ship)", landed by 91833d1 as demo334 (ship 29).
+  Verified: demo334 game3.js carries the delta (onMonsterDefeated pull removed; beginSlidersPull() in the checkQuest branch; signature kept); slide-pins.mjs byte-identical to my demo333; coordinator stacked it over WATER / SCENT-SPACED / DARK-BASE.
+  State: DISCHARGED-UPSTREAM. Nothing rebuilt, nothing pushed. Branch ee3051-slide-on-pickup @ 66e1b58 left as-is (superseded by the landing).
