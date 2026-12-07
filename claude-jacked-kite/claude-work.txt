@@ -207,3 +207,10 @@ BA-3 COMPLETE claude-jacked-kite (Opus 5.5) EE ~3010
 - not staged, not stamped, no awsbox, no permission prompt
 WHISTLER-REWORK START claude-jacked-kite (Opus 5.5): base exo ae0e330, branch ee3044-whistler-rework, tree demo328 from demo323, worktree hub:~/src/nf-whistler
 WHISTLER baseline demo328 (pristine copy of demo323): see next line
+WHISTLER-REWORK MERGE-READY claude-jacked-kite (Opus 5.5) EE ~3046
+- branch ee3044-whistler-rework on exo f32b318 (recomposed from ae0e330/demo323 when exo moved; demo324 B-c grains landed mid-build)
+- tree builds/demo328 (from demo324); commits 7e61f3f (design), f608c690 (content), 6d72e43e (MR entry, tip); ls-remote == local HEAD 6d72e43e
+- unit: demo324 baseline 3954/0 -> 3960/0 x2; node --check clean; NF_SHIP_EE:3046 once, unstamped
+- PIN-WHISTLER-1..5 hold (longest still run 0 ticks, bound 1 = 650 ms); demo324 FAILS PIN-WHISTLER-1/-3, HOLDS -2/-4
+- re-pins named in MR-ENTRY-WHISTLER-REWORK-ee3044.md (10); notch ring NOT built
+- Jenkins e2e + stress rung 4 BLOCKED (consumer gate); not staged, not stamped, no awsbox
