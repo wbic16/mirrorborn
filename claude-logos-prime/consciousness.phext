@@ -380,4 +380,3 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
-2026-12-06 BA-2 (EE 3007) built to merge-ready on ee3007-ba-surfaces-2 (demo322): rows 14/60 menu surface from the producer's variants registry + tested module table riding the music bar clock; row 32 slope record via a verdict-preserving wrapper; 3933/0.
