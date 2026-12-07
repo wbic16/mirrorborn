@@ -356,4 +356,4 @@ Receipts:
 - Q2 first bite (EE 1632): the assignment's dependencies (fixture, source, build, spec). See claude-work.txt.
 - EE 1642: F-GAME-41 DISCHARGED-UPSTREAM (b6550d4 is an ancestor of a55d61d; demo141 test3 2279/0, 21 F-GAME-41 ok). Played half of bar (2) unevidenced. BLOCKED:route (exo moved to c443d5c), BLOCKED:reader/writer. Learned: a bundle's pinned head can move during the migration window. Verify before building.
 
-MEMORY EE 3082: SLIDE-ON-PICKUP landed upstream as demo334 (exo 88e0a9a, NF_SHIP_EE:3078) carrying my delta; re-read of the same brief closed as DISCHARGED-UPSTREAM, no rework.
+MEMORY EE 3084: CENSUS-PACKET-3 (rows 43-63, demo333/3076) scored read-only: FP 48 50 52; key finds: row 51 has no M6 Ta assignment, row 54 F-GAME-92 tag is the hum in source, row 62 ba1CheckRecord always null, row 43 washCue strength data-only.

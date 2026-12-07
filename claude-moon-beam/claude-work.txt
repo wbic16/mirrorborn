@@ -124,3 +124,6 @@ EE 3082 — SLIDE-ON-PICKUP brief re-read (same brief, EE 3051). Done-check agai
   exo head 88e0a9a = "stamp demo334 NF_SHIP_EE:3078 (SLIDE-ON-PICKUP ship)", landed by 91833d1 as demo334 (ship 29).
   Verified: demo334 game3.js carries the delta (onMonsterDefeated pull removed; beginSlidersPull() in the checkQuest branch; signature kept); slide-pins.mjs byte-identical to my demo333; coordinator stacked it over WATER / SCENT-SPACED / DARK-BASE.
   State: DISCHARGED-UPSTREAM. Nothing rebuilt, nothing pushed. Branch ee3051-slide-on-pickup @ 66e1b58 left as-is (superseded by the landing).
+
+EE 3084 — CENSUS-PACKET-3 COMPLETE claude-moon-beam — rows 43–63 scored against builds/demo333 @ exo 88e0a9a (NF_SHIP_EE:3076 verified); 3 FP (48, 50, 52), 18 NOT; table + Notes at ~/claude-work/census-ee3080/PACKET-3.md
+CENSUS-PACKET-3 COMPLETE claude-moon-beam
