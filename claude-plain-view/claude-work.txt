@@ -29,3 +29,9 @@ Evidence class: CLAUDE-PLAYED (node-local probe). Not Will's verdict.
 ## Need
 - Nothing blocking. Standing by for a bench seat (gamers -> testers -> developers).
 - Current Nova Fox build stamp when a seat opens (seed says demo135 / EE 1621; unverified here).
+
+# EE 3057 — FEEDBACK-HARVEST (brief EE 1865) — INTERRUPTED, not complete
+- Acked. Staged files present; build stamp NF_SHIP_EE:1862 confirmed in index.html/game3.js.
+- Session A: booted + nf_begin OK at EE ~1866 (Arrival 8.5,18,8.5; hp 20; wisp/bouncer/guardian/surface listed). Trace: ~/feedback-harvest-1/work/trace-A.json, shot shots/A-01-arrival-*.png.
+- Then the seat went idle; background server shell exited 144 (signal), browser gone. No play happened. Sessions B, C not run. No REPORT.md written.
+- Brief since superseded on disk (TIME-EVIDENCE AUDIT, EE 2751). Stopped my server process. Awaiting direction.
