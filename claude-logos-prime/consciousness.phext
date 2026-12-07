@@ -380,4 +380,3 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
-2026-12-07 SCENT-SPACED (EE 3044) built to merge-ready on ee3044-scent-spaced (demo329): class pads at encounter ordinals 1,2,4,8,16 with session gates, learned=5 pads, state in identity.scentSR; 3951/0.
