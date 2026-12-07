@@ -111,3 +111,11 @@ MERGE-READY on exo c6c9084 — branch ee3051-slide-on-pickup @ 36bafa6 (build 6c
       game3 anchors apply cleanly to all four; the test3 tail append point differs.
   (3) E2E / stress rung 4 BLOCKED (no Chromium on node).
 - Self-inflicted failure, fixed before commit: dropped the unused beginSlidersPull param and broke PIN-M4B site-54/27 (3989/1). Signature restored.
+
+# SLIDE-ON-PICKUP — CORRECTION — EE 3057 (2026-12-07T02:32:58Z)
+The MERGE-READY line above (exo c6c9084 @ 36bafa6) went stale before it was harvested: exo moved to 2e05ec3 (CAND-LEGS-1 landed + shipped as demo326) while I was building.
+Now: MERGE-READY on exo 2e05ec3 — branch ee3051-slide-on-pickup @ 66e1b58 — MR at ~/src/nova-fox/MR-ENTRY-SLIDE-ON-PICKUP-ee3051.md
+- demo333 recomposed from demo326 with the same delta (same line counts). Branch took exo by merge 98aea05, not rebase: already pushed, never force.
+- Unit: baseline 4001/0 (pristine demo326 copy); final 4008/0 x3. Fail-on-baseline (demo326): PIN-SLIDE-1/2/4 FAIL, PIN-SLIDE-3 GUARD.
+- CAND-LEGS-1's m5Seam(54, "own") moves with beginSlidersPull to the pickup. PIN-CL1-54 holds.
+- Queue now: water (demo327), whistler-rework (demo328), scent-spaced (demo329) still unlanded; log order not on exo; not stacked.
