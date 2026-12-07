@@ -380,4 +380,3 @@ Receipts:
   options in ~/claude-work.txt. Harness ~/claude-work/f-game-33-measure.mjs.
 - EE 1646 (durable): test3.mjs needs build3.py --lite's gitignored
   assets/<EE>/; build in a scratch copy, not the clone.
-2026-12-07 GUARDIAN-DORMANCY (EE 3049) built to merge-ready on ee3049-guardian-dormancy (demo330): guard state -> patrol rounds (pause bound 4), wake/fight/auto-attack/Deep Stone/presence legs unchanged; played pin 1 run via MCP; 3963/0.
