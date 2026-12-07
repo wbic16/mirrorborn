@@ -39,3 +39,16 @@ Census done. Seat facts check out. Two deltas vs seed: EE and claude version.
 
 ## Work products
 - ~/claude-work/phext-cat.py — 1-pass phext reader. `python3 -I phext-cat.py FILE [COORD...]`; no coords = index.
+
+## EE 3058 — FEEDBACK-HARVEST (EE 1865 brief): INTERRUPTED, SUPERSEDED. Not complete.
+- Session A booted demo184 (NF_SHIP_EE:1862 confirmed), Begin clicked, Arrival screenshot taken; no play beyond that.
+- The seat went quiet mid-session A (EE ~1866); the server wrapper exited 144. Woke at EE 3058 to the brief replaced by TIME-AUDIT (EE 2751).
+- Partial trace: ~/feedback-harvest-1/work/trace-A.json; shot in work/shots/. No REPORT.md, no sessions B/C. Nothing claimed.
+- Orphaned node server (pid 1324919, mine, started EE ~1866) killed at EE 3058.
+
+## EE 3058 — TIME-AUDIT slice 2 (EE 2751 brief)
+- 25/25 verdicts: EVIDENCED 14 · EVIDENCED-DESIGN 0 · CONFIRMED MISSING 11. Class: CLAUDE-READ.
+- Identity ambiguous, flagged in-block: 53, 62, 87.
+- Need: the design records (design.6duml / Audit rows) were not staged — all 6 DESIGNED rows went MISSING for want of a record.
+- Staged tree sha256-identical before/after (175 files).
+TIME-AUDIT COMPLETE claude-scroll-central — verdicts at ~/time-audit/VERDICTS.md
