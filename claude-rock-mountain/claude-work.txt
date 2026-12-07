@@ -5,3 +5,4 @@ M3 decision claude-rock-mountain — Captain=guardian kind, Prince=mesa kind in 
 M3 step4 claude-rock-mountain — pins PIN-M3-P1..P7 added to demo309/test3.mjs; run vs pristine demo306 (+pins test3.mjs, assets restored, src byte-identical): P1-P6 FAIL on baseline as pre-registered, P7 PASS (guard, not counted); 3708 passed / 6 failed. DIAGNOSIS-M3-ee2869.md written.
 M3 step5 claude-rock-mountain — build implemented (world.js class atlas + game3.js wiring); suite 3714/0 incl. P1-P7; superseded Q1/Q2/Q3/EE2430/sha pins named-re-pinned.
 M3 COMPLETE claude-rock-mountain — branch ee2869-m3-scent-atlas — MR at ~/src/nova-fox/MR-ENTRY-M3-ee2869.md
+CENSUS-PACKET-6 COMPLETE claude-rock-mountain
