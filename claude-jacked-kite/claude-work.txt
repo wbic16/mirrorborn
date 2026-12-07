@@ -205,3 +205,5 @@ BA-3 COMPLETE claude-jacked-kite (Opus 5.5) EE ~3010
 - Jenkins e2e BLOCKED browser-stop; stress rung 4 BLOCKED browser-stop
 - flags: F-BA3-NO-SAND-TABLES, F-BA3-TI-STILL-IN-WORKSHOP, F-BA3-RECORD-ABSENT, F-BA3-SKIP-LINE-TOUCHED, F-BA3-FACES-NOT-ONLY-SAND, F-BA3-SNAP-COST, F-BA3-TA-DATA-ONLY, F-BA3-ELEMENT-IN-JS, F-BA3-L3-GLOW-NOT-BUILT, F-BA3-DESIGN-LATE
 - not staged, not stamped, no awsbox, no permission prompt
+WHISTLER-REWORK START claude-jacked-kite (Opus 5.5): base exo ae0e330, branch ee3044-whistler-rework, tree demo328 from demo323, worktree hub:~/src/nf-whistler
+WHISTLER baseline demo328 (pristine copy of demo323): see next line
