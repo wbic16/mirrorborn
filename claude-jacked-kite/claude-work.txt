@@ -214,3 +214,6 @@ WHISTLER-REWORK MERGE-READY claude-jacked-kite (Opus 5.5) EE ~3046
 - PIN-WHISTLER-1..5 hold (longest still run 0 ticks, bound 1 = 650 ms); demo324 FAILS PIN-WHISTLER-1/-3, HOLDS -2/-4
 - re-pins named in MR-ENTRY-WHISTLER-REWORK-ee3044.md (10); notch ring NOT built
 - Jenkins e2e + stress rung 4 BLOCKED (consumer gate); not staged, not stamped, no awsbox
+
+ROW-14-TI (EE 3272) — branch ee3272-row14-ti, tip c5448003ae2438b85a1c8eb5b366886f9b054802 (ls-remote match), base exo e52e4d53, tree builds/demo346 (from demo345). Clone ~/src/nf-row14 on jacked-kite. Unit 4072/0 -> 4078/0 x2. PIN-R14-1..5 hold; demo345 FAILS R14-1..3, HOLDS R14-4. Re-pins named in MR-ENTRY-ROW-14-TI-ee3272.md (BA2-1/2/4/6, KF-10, GUARDIAN-9). NF_SHIP_EE:3153 once, unstamped. Not played (no MCP play server reachable). Nothing staged/stamped; awsbox untouched; e2e/stress not fired.
+ROW-14-TI COMPLETE claude-jacked-kite
