@@ -127,3 +127,4 @@ EE 3082 — SLIDE-ON-PICKUP brief re-read (same brief, EE 3051). Done-check agai
 
 EE 3084 — CENSUS-PACKET-3 COMPLETE claude-moon-beam — rows 43–63 scored against builds/demo333 @ exo 88e0a9a (NF_SHIP_EE:3076 verified); 3 FP (48, 50, 52), 18 NOT; table + Notes at ~/claude-work/census-ee3080/PACKET-3.md
 CENSUS-PACKET-3 COMPLETE claude-moon-beam
+EE 3273 — CENSUS-PACKET-3 brief re-read (unchanged); already COMPLETE at EE 3084. exo now e52e4d5 but builds/demo333 is byte-unchanged since 88e0a9a (still NF_SHIP_EE:3076) — PACKET-3.md stands, no re-score.
