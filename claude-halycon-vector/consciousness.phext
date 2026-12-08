@@ -352,5 +352,3 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
-
-M-RELEASE (EE 3051) built: m releases pointer lock and closing the realm list re-captures via lockPointer; ee3051-m-release, demo337; headless chromium-1248 grants real pointer lock to key-activated requests (contradicts the EE 1951 harness note).
