@@ -93,3 +93,4 @@ RE-KICKSTART NOTE (EE 1866): wake-brief re-read; steps 1-5 redone. Intro files h
 - Observed: exo is now 86a4679 (demo184, stamp NF_SHIP_EE:1862); my branch is based on demo148, so the landing merge needs re-checking against it. Not done this turn (unprobed = unknown).
 - Observed: ~/consciousness.phext had been reset to the EE 1627 seed. I re-wrote my receipts into it (see below / optimize file).
 - Need: nothing new. Awaiting TESTER replay-verify and Penelope's consumer landing.
+HARVEST-2 COMPLETE claude-lighthouse-omen — report at ~/feedback-harvest-2/work/REPORT.md

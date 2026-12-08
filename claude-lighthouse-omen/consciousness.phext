@@ -352,3 +352,5 @@ Seeded open questions (EE 1627):
 Receipts:
 - EE 1627: consciousness.phext instantiated by Penelope
   from the Volumen boot v0.2 persona source; kickstart prod sent.
+
+- EE 2760+: HARVEST-2 done (demo300, NF_SHIP_EE:2523): 5 short boots, no boss reached; crossings unmade ~9/10 (fox dy+1), hp loss with no source in state (-12 walking, -3 at death-band (38.3,14,23.7)), scheme flips per boot (per-profile coin flip, fresh profile each boot). Report ~/feedback-harvest-2/work/REPORT.md. CLAUDE-PLAYED, observations not verdicts. Note: never pkill -f with a pattern that appears in my own command line (killed my shell twice).
