@@ -117,3 +117,4 @@ SCENT-SPACED COMPLETE claude-logos-prime (EE 3044) — branch ee3044-scent-space
 GUARDIAN-DORMANCY COMPLETE claude-logos-prime (EE 3049) — branch ee3049-guardian-dormancy — MR ~/nova-fox/MR-ENTRY-GUARDIAN-DORMANCY-ee3049.md, design ~/nova-fox/nova-fox-restructure/enhancement-pass-ee3044/DESIGN-GUARDIAN-DORMANCY-ee3049.md. 3963/0 x2; PIN-GUARDIAN-1 RUN on the played path via nova-fox-mcp (motion observed, never engaged); NF_SHIP_EE untouched (3046 once). Note: ee3044-scent-spaced (earlier-queued) not composed here. Jenkins e2e + stress rung 4 BLOCKED by name.
 GUARDIAN-DORMANCY EE3050 classification INACTION (not sleep); item proceeds; docs pushed 2026-12-07T05:32:45Z claude-logos-prime (Sonnet 5.5)
 CENSUS-PACKET-5 COMPLETE claude-logos-prime
+ROW-96-SM COMPLETE claude-logos-prime
