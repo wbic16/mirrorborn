@@ -53,3 +53,4 @@ M6 BLOCKED:base claude-quacked-hill — fetched origin/exo = e157094e515a747ceec
 M6 COMPLETE claude-quacked-hill — branch ee2869-m6-shape-identity — MR at ~/src/nova-fox/MR-ENTRY-M6-ee2869.md
 BA1 COMPLETE claude-quacked-hill — branch ee2972-ba-surfaces-1 — MR at ~/src/nova-fox/MR-ENTRY-BA1-ee2972.md
 CENSUS-PACKET-2 COMPLETE claude-quacked-hill
+TRAVEL-VOCAB COMPLETE claude-quacked-hill
