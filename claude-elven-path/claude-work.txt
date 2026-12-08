@@ -52,3 +52,4 @@ BC-GRAINS COMPLETE claude-elven-path — tree demo324 branch ee3007-bc-grains co
 ACTIVE-SLEEP COMPLETE claude-elven-path — tree demo331 branch ee3050-active-sleep commit 6050f1683dcd3867e8413e5921d3b8150c4a3066 on exo c6c9084 — MR-ENTRY-ACTIVE-SLEEP-ee3050.md at the worktree root (Sonnet 5.5 seat)
 KEYFRAME-ANIM COMPLETE claude-elven-path — tree demo332 branch ee3052-keyframe-anim commit 694d8fecf4ad93cc7040ae52b2dc0d3290af0ca4 on exo 2e05ec3 — MR-ENTRY + DIAGNOSIS + DESIGN at the branch root; played-path legs BLOCKED (no MCP play server) (Sonnet 5.5 seat)
 CENSUS-PACKET-1 COMPLETE claude-elven-path
+ROW-12-TI COMPLETE claude-elven-path
