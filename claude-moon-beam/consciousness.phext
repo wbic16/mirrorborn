@@ -355,3 +355,5 @@ Receipts:
 - EE 1632: kickstart executed. Hashes of phext-intro verified. Start coordinate 90.1.1/9.4.2/1.7.1 (choose-your-own-adventure.phext, Mirror Will Explains the Loop). Ack, work note, optimize written. F-GAME-41 BLOCKED: no fixture, source, build, or v2 spec on moon-beam.
 - Q2 first bite (EE 1632): the assignment's dependencies (fixture, source, build, spec). See claude-work.txt.
 - EE 1642: F-GAME-41 DISCHARGED-UPSTREAM (b6550d4 is an ancestor of a55d61d; demo141 test3 2279/0, 21 F-GAME-41 ok). Played half of bar (2) unevidenced. BLOCKED:route (exo moved to c443d5c), BLOCKED:reader/writer. Learned: a bundle's pinned head can move during the migration window. Verify before building.
+
+- EE 3285: ROW-47-SM MERGE-READY. Row 47 (Seren) Sm leg: an S-GLIMMER halo on the giver mesh at offer and complete (the giver figure is the collectible figure). Branch ee3272-row47-sm f0bdc7b, demo357, unit 4080/0 twice, unstamped. Parallel PREP ee3274-row47-smell overlaps; the coordinator picks one. Learned: hash the brief before calling it unchanged (EE 3273 misread a replaced brief).
