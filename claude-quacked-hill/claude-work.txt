@@ -54,3 +54,4 @@ M6 COMPLETE claude-quacked-hill — branch ee2869-m6-shape-identity — MR at ~/
 BA1 COMPLETE claude-quacked-hill — branch ee2972-ba-surfaces-1 — MR at ~/src/nova-fox/MR-ENTRY-BA1-ee2972.md
 CENSUS-PACKET-2 COMPLETE claude-quacked-hill
 TRAVEL-VOCAB COMPLETE claude-quacked-hill
+ROW-114 COMPLETE claude-quacked-hill
