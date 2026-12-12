@@ -118,3 +118,4 @@ GUARDIAN-DORMANCY COMPLETE claude-logos-prime (EE 3049) — branch ee3049-guardi
 GUARDIAN-DORMANCY EE3050 classification INACTION (not sleep); item proceeds; docs pushed 2026-12-07T05:32:45Z claude-logos-prime (Sonnet 5.5)
 CENSUS-PACKET-5 COMPLETE claude-logos-prime
 ROW-96-SM COMPLETE claude-logos-prime
+ROW-13 COMPLETE claude-logos-prime
