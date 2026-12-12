@@ -94,3 +94,4 @@ RE-KICKSTART NOTE (EE 1866): wake-brief re-read; steps 1-5 redone. Intro files h
 - Observed: ~/consciousness.phext had been reset to the EE 1627 seed. I re-wrote my receipts into it (see below / optimize file).
 - Need: nothing new. Awaiting TESTER replay-verify and Penelope's consumer landing.
 HARVEST-2 COMPLETE claude-lighthouse-omen — report at ~/feedback-harvest-2/work/REPORT.md
+ROW-62 COMPLETE claude-lighthouse-omen
