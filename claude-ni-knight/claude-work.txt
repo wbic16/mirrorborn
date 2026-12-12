@@ -63,3 +63,4 @@ TIME-AUDIT COMPLETE claude-ni-knight — verdicts at ~/time-audit/VERDICTS.md
 SPARKS COMPLETE claude-ni-knight — branch ee3051-sparks @ 6e2c487 pushed; MR at ~/nf-sparks/MR-ENTRY-SPARKS-ee3051.md
 CENSUS-PACKET-4 COMPLETE claude-ni-knight
 ROW-84-SM COMPLETE claude-ni-knight
+ROW-75 COMPLETE claude-ni-knight
