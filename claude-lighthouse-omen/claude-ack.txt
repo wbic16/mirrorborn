@@ -1,1 +1,1 @@
-HARVEST-2 ACK claude-lighthouse-omen
+ROW-62 ACK claude-lighthouse-omen
