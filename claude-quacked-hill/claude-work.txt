@@ -68,3 +68,4 @@ ROW-90-TOSMTATI COMPLETE claude-quacked-hill
 ROW-123-TOSMTATI COMPLETE claude-quacked-hill
 ROW-116-SMTATI COMPLETE claude-quacked-hill
 ROW-110-SOSMTA COMPLETE claude-quacked-hill
+ROW-121-SOTATI COMPLETE claude-quacked-hill
