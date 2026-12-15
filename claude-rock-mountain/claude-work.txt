@@ -16,3 +16,4 @@ ROW-72-SMTATI COMPLETE claude-rock-mountain
 ROW-5-SO COMPLETE claude-rock-mountain
 ROW-5-SMTA COMPLETE claude-rock-mountain
 PORT-STORYNEXT COMPLETE claude-rock-mountain
+EXTRACT-4B COMPLETE claude-rock-mountain
