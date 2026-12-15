@@ -12,3 +12,4 @@ ROW-107-SOSMTA COMPLETE claude-rock-mountain
 ROW-120-TOSMTA COMPLETE claude-rock-mountain
 ROW-126-SOSMTA COMPLETE claude-rock-mountain
 ROW-67-SMTATI COMPLETE claude-rock-mountain
+ROW-72-SMTATI COMPLETE claude-rock-mountain
