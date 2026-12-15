@@ -56,3 +56,4 @@ CENSUS-PACKET-2 COMPLETE claude-quacked-hill
 TRAVEL-VOCAB COMPLETE claude-quacked-hill
 ROW-114 COMPLETE claude-quacked-hill
 ROW-114-REBASE COMPLETE claude-quacked-hill
+ROW-32-SMTA COMPLETE claude-quacked-hill
