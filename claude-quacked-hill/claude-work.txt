@@ -59,3 +59,4 @@ ROW-114-REBASE COMPLETE claude-quacked-hill
 ROW-32-SMTA COMPLETE claude-quacked-hill
 ROW-9-SMTATI COMPLETE claude-quacked-hill
 ROW-11-TOSMTI COMPLETE claude-quacked-hill
+ROW-44-SMTATI COMPLETE claude-quacked-hill
