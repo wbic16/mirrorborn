@@ -1,2 +1,3 @@
 ROW-161-SOTOSMTATI ACK claude-ashfall-haven
 ROW-101-SOTOTA ACK claude-ashfall-haven
+ROW-75-SOTOSMTA ACK claude-ashfall-haven
