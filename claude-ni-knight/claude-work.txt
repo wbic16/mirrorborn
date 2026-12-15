@@ -74,3 +74,4 @@ ROW-65-TA COMPLETE claude-ni-knight
 ROW-2-SM COMPLETE claude-ni-knight
 ROW-84-SM COMPLETE claude-ni-knight
 ROW-84-SM COMPLETE claude-ni-knight
+ROW-7-TOSMTA COMPLETE claude-ni-knight
