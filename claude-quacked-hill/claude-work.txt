@@ -71,3 +71,4 @@ ROW-110-SOSMTA COMPLETE claude-quacked-hill
 ROW-121-SOTATI COMPLETE claude-quacked-hill
 ROW-118-TOSMTA COMPLETE claude-quacked-hill
 ROW-70-SMTATI COMPLETE claude-quacked-hill
+PORT-PR40 COMPLETE claude-quacked-hill
