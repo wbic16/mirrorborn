@@ -87,3 +87,4 @@ ROW-75-SOTOSMTA COMPLETE claude-ashfall-haven
 ROW-5-TO COMPLETE claude-ashfall-haven
 PORT-MRELEASE COMPLETE claude-ashfall-haven
 PORT-SPARKS COMPLETE claude-ashfall-haven
+EXTRACT-5A COMPLETE claude-ashfall-haven
