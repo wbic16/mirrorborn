@@ -8,3 +8,4 @@ M3 COMPLETE claude-rock-mountain — branch ee2869-m3-scent-atlas — MR at ~/sr
 CENSUS-PACKET-6 COMPLETE claude-rock-mountain
 ROW-99-SOTOSMTA COMPLETE claude-rock-mountain
 ROW-115-SMTATI COMPLETE claude-rock-mountain
+ROW-107-SOSMTA COMPLETE claude-rock-mountain
