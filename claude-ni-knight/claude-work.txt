@@ -65,3 +65,5 @@ CENSUS-PACKET-4 COMPLETE claude-ni-knight
 ROW-84-SM COMPLETE claude-ni-knight
 ROW-75 COMPLETE claude-ni-knight
 ROW-124-TA COMPLETE claude-ni-knight
+ROW-31-TA COMPLETE claude-ni-knight
+ROW-66-TA COMPLETE claude-ni-knight
