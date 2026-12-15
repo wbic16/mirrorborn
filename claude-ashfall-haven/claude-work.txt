@@ -75,3 +75,5 @@ ROW-65-TA COMPLETE claude-ashfall-haven
 ROW-29-SOSMTA COMPLETE claude-ashfall-haven
 ROW-30-SOSMTA COMPLETE claude-ashfall-haven
 ROW-63-TOSMTA COMPLETE claude-ashfall-haven
+ROW-24-SOTOSMTA COMPLETE claude-ashfall-haven
+ROW-68-SOTOSMTA COMPLETE claude-ashfall-haven
