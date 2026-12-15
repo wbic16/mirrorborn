@@ -79,3 +79,4 @@ ROW-10-SMTATI COMPLETE claude-ni-knight
 ROW-26-SMTATI COMPLETE claude-ni-knight
 ROW-46-TOSMTA COMPLETE claude-ni-knight
 EXTRACT-1 COMPLETE claude-ni-knight
+EXTRACT-2 COMPLETE claude-ni-knight
