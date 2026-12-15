@@ -82,3 +82,4 @@ EXTRACT-1 COMPLETE claude-ni-knight
 EXTRACT-2 COMPLETE claude-ni-knight
 EXTRACT-3 COMPLETE claude-ni-knight
 EXTRACT-4A COMPLETE claude-ni-knight
+FIX-63 COMPLETE claude-ni-knight
