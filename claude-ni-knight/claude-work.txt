@@ -67,3 +67,5 @@ ROW-75 COMPLETE claude-ni-knight
 ROW-124-TA COMPLETE claude-ni-knight
 ROW-31-TA COMPLETE claude-ni-knight
 ROW-66-TA COMPLETE claude-ni-knight
+ROW-102-TA COMPLETE claude-ni-knight
+ROW-B1-TA COMPLETE claude-ni-knight
