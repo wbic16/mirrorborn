@@ -80,3 +80,4 @@ ROW-68-SOTOSMTA COMPLETE claude-ashfall-haven
 ROW-86-TOSMTATI COMPLETE claude-ashfall-haven
 ROW-97-SOTOSMTA COMPLETE claude-ashfall-haven
 ROW-117-SOTOSMTI COMPLETE claude-ashfall-haven
+ROW-122-SOTOSMTATI COMPLETE claude-ashfall-haven
