@@ -88,3 +88,6 @@ ROW-5-TO COMPLETE claude-ashfall-haven
 PORT-MRELEASE COMPLETE claude-ashfall-haven
 PORT-SPARKS COMPLETE claude-ashfall-haven
 EXTRACT-5A COMPLETE claude-ashfall-haven
+FIX-BG-101 COMPLETE claude-ashfall-haven ee4764-row101-sotota head 62b6148ec149ab0e3123836a6986228f5ce6ad7f (rebased on exo 8e24ec8; BG unverifiable on node: demo368/demo363 absent)
+FIX-BG-103 COMPLETE claude-ashfall-haven ee4766-row75-sotosmta head cf5803213ef0a664c6d675f70642acf807a50050 (rebased on exo 8e24ec8; BG unverifiable on node: demo368/demo363 absent)
+FIX-BG-101+103 COMPLETE claude-ashfall-haven
