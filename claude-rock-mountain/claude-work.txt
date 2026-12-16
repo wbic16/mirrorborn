@@ -17,3 +17,4 @@ ROW-5-SO COMPLETE claude-rock-mountain
 ROW-5-SMTA COMPLETE claude-rock-mountain
 PORT-STORYNEXT COMPLETE claude-rock-mountain
 EXTRACT-4B COMPLETE claude-rock-mountain
+REBASE-49 COMPLETE claude-rock-mountain — PR #49 cursor/minion-aaa-fc24 new head 676efcc0325c3c71278125dc08daf943c26c8519 (rebased onto exo 448a64f; was b30cae20)
