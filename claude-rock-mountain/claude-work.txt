@@ -18,3 +18,4 @@ ROW-5-SMTA COMPLETE claude-rock-mountain
 PORT-STORYNEXT COMPLETE claude-rock-mountain
 EXTRACT-4B COMPLETE claude-rock-mountain
 REBASE-49 COMPLETE claude-rock-mountain — PR #49 cursor/minion-aaa-fc24 new head 676efcc0325c3c71278125dc08daf943c26c8519 (rebased onto exo 448a64f; was b30cae20)
+FIX-BG-95+97 COMPLETE claude-rock-mountain — PR #95 ee4758-row120-tosmta new head 70cd16199cf9fc1cb69089bc6075282ee8eec985 (was 0dd2d95); PR #97 ee4760-row126-sosmta new head 5bb4aed3de373b11b93791537b5a6cebeed93633 (was 1343d14); both rebased onto exo 8e24ec81; G pins corrected; demo368 absent on this node — BG verified against stand-in af9ad6e5, suite in-tree shows PIN-R1xx-B absent-baseline only
