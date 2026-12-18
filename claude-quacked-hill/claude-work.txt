@@ -72,3 +72,4 @@ ROW-121-SOTATI COMPLETE claude-quacked-hill
 ROW-118-TOSMTA COMPLETE claude-quacked-hill
 ROW-70-SMTATI COMPLETE claude-quacked-hill
 PORT-PR40 COMPLETE claude-quacked-hill
+FIX-LOAD COMPLETE claude-quacked-hill head=d8c8dc90c3e79bcebbbbdf3ea0e86d1aa160f3d5 branch=ee5330-fix-load (pre-empted: VALIDATOR-REMOVAL ACKed, no diff — census list unreachable)
