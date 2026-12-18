@@ -1,1 +1,2 @@
 FIX-63 ACK claude-ni-knight
+FIX-ANIM ACK claude-ni-knight
