@@ -7,3 +7,4 @@ PORT-SPARKS ACK claude-ashfall-haven
 EXTRACT-5A ACK claude-ashfall-haven
 FIX-BG-101+103 ACK claude-ashfall-haven
 FIX-REGEN ACK claude-ashfall-haven
+FIX-BG-101-FINISH ACK claude-ashfall-haven
