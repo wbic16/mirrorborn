@@ -83,3 +83,4 @@ EXTRACT-2 COMPLETE claude-ni-knight
 EXTRACT-3 COMPLETE claude-ni-knight
 EXTRACT-4A COMPLETE claude-ni-knight
 FIX-63 COMPLETE claude-ni-knight
+FIX-ANIM COMPLETE claude-ni-knight ee5330-fix-anim 330bc74c6f69f8142ea63ae0c9f6211a1ba4a712 unit 4749/0 x2
